@@ -155,7 +155,7 @@ enviar uma mudança para o GitHub, ela atualiza o site sozinha.
 5. Clique em **Deploy** e espere. Pode demorar alguns minutos, porque os jogos
    são grandes (cerca de 3 GB no total).
 6. No fim aparece uma tela de parabéns com o endereço do seu site, algo como
-   **https://sword-launcher.vercel.app** (ou parecido). Esse é o seu site no ar.
+   **https://swordlauncher.vercel.app** (ou parecido). Esse é o seu site no ar.
    Mande para os amigos!
 
 ### 3.3 Se o deploy der erro
@@ -322,7 +322,7 @@ Sem isso, o login por e-mail e senha já funciona. Com isso, aparece o botão
 3. Preencha:
    - nome do app: `Blocário`;
    - e-mail de suporte: o seu;
-   - domínio do site: o endereço da Vercel (ex.: `sword-launcher.vercel.app`);
+   - domínio do site: o endereço da Vercel (ex.: `swordlauncher.vercel.app`);
    - link da política de privacidade: `https://SEU-SITE/privacidade.html`;
    - e-mail de contato do desenvolvedor: o seu.
 4. Escopos: só os básicos (`openid`, `email`, `profile`). Não adicione outros.
