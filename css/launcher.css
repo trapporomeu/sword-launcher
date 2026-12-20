@@ -99,7 +99,7 @@ a{color:inherit;text-decoration:none}
 @media (prefers-reduced-motion:reduce){.bg canvas,.card,.drawer,.ibtn{transition:none}.spin{animation:none}.card:hover{transform:none}}
 @media(max-width:720px){
   body{overflow:auto}
-  .app{position:relative;inset:auto;min-height:100vh;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;border-radius:0}
+  .app{position:relative;inset:auto;min-height:100vh;min-height:100dvh;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;border-radius:0}
   .app{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
   .status{display:none}
   .user{margin-left:auto}
@@ -1266,8 +1266,12 @@ html.iosapp .modefield{display:none}
   [data-src]{min-height:42px!important}
   .tog::after{content:"";position:absolute;inset:-8px}
   .rkinds button{min-height:42px}
-  .srow a.nm{padding:8px 0}
-  input[type=range]{min-height:40px}
+  .srow a.nm{min-height:44px;display:inline-flex;align-items:center}
+  input[type=range],.gsRow input[type=range]{min-height:44px}
+  /* iPhone and iPad: every button at least 44px tall, as Apple asks */
+  .sjoin,.sdet,.spage .sjoin,.spage .sdet{min-height:44px}
+  body[data-page=home] .sacts .fav,.sacts > .fav,.spage .sacts > .fav{width:44px;height:44px}
+  .dtabs button{min-height:44px}
   html:has(:is(input:not([type=range],[type=checkbox],[type=radio],[type=file]),textarea):focus) .tabbar{visibility:hidden;transition:none}
   /* comes back a moment after typing, so it never slides under a finger that is tapping a button */
   .tabbar{transition:visibility 0s .4s}
@@ -1333,3 +1337,6 @@ html.gaming .main>section,html.gaming .main>footer{animation:none}
    .99: Safari fades fully solid selection colors, which made the text hard to read */
 ::selection{background:rgba(227,184,98,.99);color:#14171a;text-shadow:none}
 html[data-theme="oled"] ::selection{background:rgba(232,237,241,.99);color:#14171a}
+
+/* small iPhones (SE): the three Discover tabs fit without scrolling */
+@media(max-width:400px){.dtabs button{padding:0 13px}}
