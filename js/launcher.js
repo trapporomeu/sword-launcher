@@ -110,6 +110,7 @@ const ICON = {
   app:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg>',
   world:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 21 7v10l-9 5-9-5V7zm0 2.3L5.3 8 12 11.7 18.7 8zM5 9.7v6.1l6 3.4v-6.2zm14 0-6 3.3v6.2l6-3.4z"/></svg>',
   skin:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3h7l5.5 3.2-2 4.3-2.5-1.2V21h-9V9.3L5 10.5 3 6.2z"/></svg>',
+  builds:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2.5 9.4V11H5v10h5.2v-6h3.6v6H19V11h2.5V9.4l-3.2-2.5V3.2h-2.8v1.5z"/></svg>',
   friends:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="8" r="3.6"/><path d="M2 20c0-3.8 3.1-6 7-6s7 2.2 7 6z"/><circle cx="17" cy="9" r="2.8"/><path d="M17.6 13.1c2.7.3 4.4 2.1 4.4 4.9h-4.3c0-1.9-.7-3.6-2-4.7.6-.1 1.2-.2 1.9-.2"/></svg>',
   search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
   log:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m8 1.8V8h4.2zM7.5 11v2h9v-2zm0 4v2h9v-2zm0-8v2h5V7z"/></svg>',
@@ -133,6 +134,7 @@ app.insertAdjacentHTML("afterbegin", `
     </div>
     <div class="sgroup"><small>Customize</small>
       ${item("skins", "skin", "Skins", cur("skins"))}
+      ${item("builds", "builds", "Builds", cur("builds"))}
       ${item("discover", "discover", "Mods and packs", cur("discover"))}
     </div>
     <div class="sgroup"><small>Your stuff</small>
@@ -465,7 +467,7 @@ if (IOS && !APP) addEventListener("load", () => setTimeout(() => {
   img.src = "images/logo.png";
 }, 800));
 /* search (Ctrl K), What's new and Report a problem: js/extras.js */
-{ const sc = document.createElement("script"); sc.src = "js/extras.js?v=9"; document.head.appendChild(sc); }
+{ const sc = document.createElement("script"); sc.src = "js/extras.js?v=10"; document.head.appendChild(sc); }
 /* play counter (js/plays.js) */
 if (!window.L_countPlay) { const sc = document.createElement("script"); sc.src = "js/plays.js?v=4"; document.head.appendChild(sc); }
 /* friends and online status (js/friends.js) */

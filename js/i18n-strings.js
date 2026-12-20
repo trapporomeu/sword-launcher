@@ -26,6 +26,227 @@ If the game asks, tap Launch to start it on your phone. ¦ Se o jogo perguntar, 
 This version needs a newer browser. On iPhone and iPad, update to iOS 18.2 or later. ¦ Esta versão precisa de um navegador mais novo. No iPhone e iPad, atualize para o iOS 18.2 ou mais novo. ¦ Esta versión necesita un navegador más nuevo. En iPhone y iPad, actualiza a iOS 18.2 o posterior.
 Play 1.8.8 instead ¦ Jogar a 1.8.8 ¦ Jugar a la 1.8.8
 Try anyway ¦ Tentar mesmo assim ¦ Probar de todos modos
+Minecraft Builds ¦ Construções para Minecraft ¦ Construcciones para Minecraft
+Build guide ¦ Guia da construção ¦ Guía de construcción
+Pick something to build and follow it block by block in 3D. ¦ Escolha o que construir e siga bloco por bloco em 3D. ¦ Elige qué construir y síguelo bloque a bloque en 3D.
+Every build here was designed for SwordLauncher. ¦ Todas as construções daqui foram criadas para o SwordLauncher. ¦ Todas las construcciones se diseñaron para SwordLauncher.
+Search builds ¦ Buscar construções ¦ Buscar construcciones
+Type of build ¦ Tipo de construção ¦ Tipo de construcción
+Works in ¦ Funciona em ¦ Funciona en
+Difficulty ¦ Dificuldade ¦ Dificultad
+Style ¦ Estilo ¦ Estilo
+Place ¦ Lugar ¦ Lugar
+Our picks ¦ Nossa seleção ¦ Nuestra selección
+Smallest first ¦ Menores primeiro ¦ Más pequeñas primero
+Biggest first ¦ Maiores primeiro ¦ Más grandes primero
+Clear filters ¦ Limpar filtros ¦ Borrar filtros
+All builds ¦ Todas as construções ¦ Todas las construcciones
+3D model. Arrow keys turn it, plus and minus zoom. ¦ Modelo em 3D. As setas giram, mais e menos aproximam e afastam. ¦ Modelo en 3D. Las flechas lo giran, más y menos acercan y alejan.
+3D model controls ¦ Controles do modelo em 3D ¦ Controles del modelo en 3D
+Loading... ¦ Carregando... ¦ Cargando...
+Zoom in ¦ Aproximar ¦ Acercar
+Zoom out ¦ Afastar ¦ Alejar
+Reset view ¦ Voltar à vista inicial ¦ Volver a la vista inicial
+Turn by itself ¦ Girar sozinho ¦ Girar solo
+Show what's missing ¦ Mostrar o que falta ¦ Mostrar lo que falta
+Drag to turn ¦ Arraste para girar ¦ Arrastra para girar
+pinch or scroll to zoom ¦ pinça ou rolagem para zoom ¦ pellizca o usa la rueda para el zoom
+Start building ¦ Começar a construir ¦ Empezar a construir
+Start over ¦ Começar de novo ¦ Empezar de nuevo
+Next step ¦ Próximo passo ¦ Siguiente paso
+Finish ¦ Terminar ¦ Terminar
+Step ¦ Passo ¦ Paso
+Blocks for this step ¦ Blocos deste passo ¦ Bloques de este paso
+See it finished ¦ Ver pronta ¦ Verla terminada
+Everything you need ¦ Tudo o que você precisa ¦ Todo lo que necesitas
+Take it with you ¦ Leve com você ¦ Llévala contigo
+Open the game in another tab and keep this guide next to it. ¦ Abra o jogo em outra aba e deixe este guia ao lado. ¦ Abre el juego en otra pestaña y deja esta guía al lado.
+Open the game ¦ Abrir o jogo ¦ Abrir el juego
+Save ¦ Salvar ¦ Guardar
+Download .schem ¦ Baixar .schem ¦ Descargar .schem
+A .schem file for Minecraft Java 1.16 or newer with the WorldEdit mod. ¦ Um arquivo .schem para Minecraft Java 1.16 ou mais novo com o mod WorldEdit. ¦ Un archivo .schem para Minecraft Java 1.16 o posterior con el mod WorldEdit.
+The blocks of the current step glow. The faded ones are still to come. ¦ Os blocos do passo atual ficam acesos. Os apagados ainda vão entrar. ¦ Los bloques del paso actual brillan. Los apagados vienen después.
+Can't reach a spot? Put a temporary block there and break it later. ¦ Não alcança um lugar? Coloque um bloco provisório e quebre depois. ¦ ¿No llegas a un sitio? Pon un bloque temporal y rómpelo después.
+Your step is saved, so you can stop and come back any time. ¦ Seu passo fica salvo, então você pode parar e voltar quando quiser. ¦ Tu paso se guarda, así que puedes parar y volver cuando quieras.
+Swap any block for one you like more: wood, wool and stone are easy to trade. ¦ Troque qualquer bloco por outro de que goste mais: madeira, lã e pedra são fáceis de trocar. ¦ Cambia cualquier bloque por otro que te guste más: madera, lana y piedra son fáciles de cambiar.
+More like this ¦ Mais como esta ¦ Más como esta
+Houses ¦ Casas ¦ Casas
+Castles ¦ Castelos ¦ Castillos
+Towers ¦ Torres ¦ Torres
+Farms ¦ Fazendas ¦ Granjas
+Nether portals ¦ Portais do Nether ¦ Portales del Nether
+Outdoors ¦ Ao ar livre ¦ Al aire libre
+Statues ¦ Estátuas ¦ Estatuas
+Rustic ¦ Rústico ¦ Rústico
+Medieval ¦ Medieval ¦ Medieval
+Modern ¦ Moderno ¦ Moderno
+Fantasy ¦ Fantasia ¦ Fantasía
+Natural ¦ Natural ¦ Natural
+Japanese ¦ Japonês ¦ Japonés
+Desert style ¦ Estilo deserto ¦ Estilo desierto
+Ruined ¦ Em ruínas ¦ En ruinas
+Nether style ¦ Estilo Nether ¦ Estilo Nether
+Plains ¦ Planície ¦ Llanura
+Forest ¦ Floresta ¦ Bosque
+Desert ¦ Deserto ¦ Desierto
+Snow ¦ Neve ¦ Nieve
+Water ¦ Água ¦ Agua
+Nether ¦ Nether ¦ Nether
+Easy ¦ Fácil ¦ Fácil
+Medium ¦ Média ¦ Media
+Hard ¦ Difícil ¦ Difícil
+New versions (1.16+) ¦ Versões novas (1.16+) ¦ Versiones nuevas (1.16+)
+Any style ¦ Qualquer estilo ¦ Cualquier estilo
+Any place ¦ Qualquer lugar ¦ Cualquier lugar
+Any difficulty ¦ Qualquer dificuldade ¦ Cualquier dificultad
+Any version ¦ Qualquer versão ¦ Cualquier versión
+Save this build ¦ Salvar esta construção ¦ Guardar esta construcción
+Remove from saved builds ¦ Tirar das construções salvas ¦ Quitar de las construcciones guardadas
+Build saved ¦ Construção salva ¦ Construcción guardada
+Build removed from saved ¦ Construção tirada das salvas ¦ Construcción quitada de las guardadas
+No saved builds yet. ¦ Nenhuma construção salva ainda. ¦ Aún no hay construcciones guardadas.
+Tap the heart on a build, or start one, and it shows up here. ¦ Toque no coração de uma construção, ou comece uma, e ela aparece aqui. ¦ Toca el corazón de una construcción, o empieza una, y aparecerá aquí.
+No builds match. ¦ Nenhuma construção encontrada. ¦ No se encontró ninguna construcción.
+Try another word or clear the filters. ¦ Tente outra palavra ou limpe os filtros. ¦ Prueba otra palabra o borra los filtros.
+1 build ¦ 1 construção ¦ 1 construcción
+Build not found ¦ Construção não encontrada ¦ Construcción no encontrada
+This build doesn't exist or the link is wrong. ¦ Essa construção não existe ou o link está errado. ¦ Esta construcción no existe o el enlace es incorrecto.
+See all builds ¦ Ver todas as construções ¦ Ver todas las construcciones
+Foundation ¦ Base ¦ Base
+Floor ¦ Piso ¦ Suelo
+Wooden frame ¦ Estrutura de madeira ¦ Estructura de madera
+Walls ¦ Paredes ¦ Paredes
+Roof ¦ Telhado ¦ Techo
+Windows ¦ Janelas ¦ Ventanas
+Door ¦ Porta ¦ Puerta
+Doors ¦ Portas ¦ Puertas
+Chimney ¦ Chaminé ¦ Chimenea
+Furniture ¦ Móveis ¦ Muebles
+Garden ¦ Jardim ¦ Jardín
+Ground floor ¦ Térreo ¦ Planta baja
+Upper floor ¦ Andar de cima ¦ Piso superior
+Stairs and ladders ¦ Escadas ¦ Escaleras
+Deck ¦ Deque ¦ Cubierta
+Railing ¦ Grade ¦ Barandilla
+Pool ¦ Piscina ¦ Piscina
+Pillars ¦ Pilares ¦ Pilares
+Terrace ¦ Terraço ¦ Terraza
+Beams ¦ Vigas ¦ Vigas
+Awning ¦ Toldo ¦ Toldo
+Tree trunk ¦ Tronco da árvore ¦ Tronco del árbol
+Platform ¦ Plataforma ¦ Plataforma
+Leaves ¦ Folhas ¦ Hojas
+Front steps ¦ Degraus da entrada ¦ Escalones de entrada
+Trees ¦ Árvores ¦ Árboles
+Ceiling ¦ Teto ¦ Techo interior
+Hill ¦ Morro ¦ Colina
+Stilts ¦ Palafitas ¦ Pilotes
+Pier ¦ Píer ¦ Muelle
+Rowing boat ¦ Barco a remo ¦ Bote de remos
+Porch ¦ Varanda ¦ Porche
+Porch roof ¦ Telhado da varanda ¦ Techo del porche
+Gate ¦ Portão ¦ Portón
+Battlements ¦ Ameias ¦ Almenas
+Flags ¦ Bandeiras ¦ Banderas
+Courtyard ¦ Pátio ¦ Patio
+Lights ¦ Luzes ¦ Luces
+Moat ¦ Fosso ¦ Foso
+Arch ¦ Arco ¦ Arco
+Bridge ¦ Ponte ¦ Puente
+Supports ¦ Apoios ¦ Soportes
+Stone ring ¦ Anel de pedra ¦ Anillo de piedra
+Balcony ¦ Sacada ¦ Balcón
+Top room ¦ Quarto do alto ¦ Habitación superior
+Vines ¦ Trepadeiras ¦ Enredaderas
+Rocks ¦ Pedras ¦ Rocas
+Lamp room ¦ Sala da luz ¦ Sala de la lámpara
+Sails ¦ Pás do moinho ¦ Aspas
+Border ¦ Borda ¦ Borde
+Soil ¦ Terra ¦ Tierra
+Crops ¦ Plantação ¦ Cultivos
+Fence ¦ Cerca ¦ Valla
+Scarecrow ¦ Espantalho ¦ Espantapájaros
+Storage ¦ Depósito ¦ Almacén
+Hay loft ¦ Andar do feno ¦ Pajar
+Stalls ¦ Baias ¦ Establos
+Hay ¦ Feno ¦ Heno
+Portal frame ¦ Moldura do portal ¦ Marco del portal
+Light the portal ¦ Acenda o portal ¦ Enciende el portal
+Horns ¦ Chifres ¦ Cuernos
+Lava ¦ Lava ¦ Lava
+Posts ¦ Postes ¦ Postes
+Path ¦ Caminho ¦ Camino
+Lower basin ¦ Bacia de baixo ¦ Pila inferior
+Column ¦ Coluna ¦ Columna
+Upper basin ¦ Bacia de cima ¦ Pila superior
+Benches ¦ Bancos ¦ Bancos
+Bench ¦ Banco ¦ Banco
+Counter ¦ Balcão ¦ Mostrador
+Goods ¦ Mercadorias ¦ Mercancías
+Hull ¦ Casco ¦ Casco
+Mast ¦ Mastro ¦ Mástil
+Sail ¦ Vela ¦ Vela
+Cargo ¦ Carga ¦ Carga
+Blade ¦ Lâmina ¦ Hoja
+Guard ¦ Guarda da espada ¦ Guarda
+Handle ¦ Cabo ¦ Empuñadura
+Paws ¦ Patas ¦ Patas
+Body ¦ Corpo ¦ Cuerpo
+Head ¦ Cabeça ¦ Cabeza
+Snout ¦ Focinho ¦ Hocico
+Eyes ¦ Olhos ¦ Ojos
+Ears ¦ Orelhas ¦ Orejas
+Tail ¦ Rabo ¦ Cola
+Legs ¦ Pernas ¦ Piernas
+Neck ¦ Pescoço ¦ Cuello
+Wings ¦ Asas ¦ Alas
+Treasure ¦ Tesouro ¦ Tesoro
+Type ¦ Tipo ¦ Tipo
+Time ¦ Tempo ¦ Tiempo
+Size ¦ Tamanho ¦ Tamaño
+Blocks ¦ Blocos ¦ Bloques
+Goes well in ¦ Combina com ¦ Queda bien en
+Use flint and steel inside the frame ¦ Use pederneira e aço dentro da moldura ¦ Usa el mechero dentro del marco
+Build finished! Great job. ¦ Construção terminada! Mandou bem. ¦ ¡Construcción terminada! Buen trabajo.
+This browser is too old to make the file ¦ Este navegador é antigo demais para criar o arquivo ¦ Este navegador es demasiado antiguo para crear el archivo
+Schematic downloaded ¦ Arquivo .schem baixado ¦ Archivo .schem descargado
+Couldn't make the file ¦ Não foi possível criar o arquivo ¦ No se pudo crear el archivo
+Couldn't load this build. Check your connection and try again. ¦ Não foi possível carregar esta construção. Confira a internet e tente de novo. ¦ No se pudo cargar esta construcción. Revisa tu conexión e inténtalo de nuevo.
+This browser can't show 3D. The step list and materials still work. ¦ Este navegador não mostra 3D. Os passos e materiais continuam funcionando. ¦ Este navegador no puede mostrar 3D. Los pasos y materiales siguen funcionando.
+Your skin in 3D. Arrow keys turn it. ¦ Sua skin em 3D. As setas giram. ¦ Tu skin en 3D. Las flechas la giran.
+Skins drawn for this site. Tap one to wear it. ¦ Skins desenhadas para este site. Toque em uma para usar. ¦ Skins dibujadas para este sitio. Toca una para usarla.
+Show more skins ¦ Mostrar mais skins ¦ Mostrar más skins
+Search skins ¦ Buscar skins ¦ Buscar skins
+Color ¦ Cor ¦ Color
+Any color ¦ Qualquer cor ¦ Cualquier color
+Want even more? Players share theirs on ¦ Quer ainda mais? Os jogadores compartilham as deles no ¦ ¿Quieres aún más? Los jugadores comparten las suyas en
+. Download one there, then use Upload skin here. ¦ . Baixe uma lá e depois use Enviar skin aqui. ¦ . Descarga una allí y luego usa Subir skin aquí.
+1 skin ¦ 1 skin ¦ 1 skin
+No skins match. ¦ Nenhuma skin encontrada. ¦ No se encontró ninguna skin.
+Try another word, theme or color. ¦ Tente outra palavra, tema ou cor. ¦ Prueba otra palabra, tema o color.
+Street style ¦ Estilo de rua ¦ Estilo urbano
+Warriors ¦ Guerreiros ¦ Guerreros
+Animals ¦ Animais ¦ Animales
+Spooky ¦ Assustadoras ¦ De miedo
+Space and galaxy ¦ Espaço e galáxia ¦ Espacio y galaxia
+Jobs ¦ Profissões ¦ Profesiones
+Sports ¦ Esportes ¦ Deportes
+Cute ¦ Fofas ¦ Tiernas
+Red ¦ Vermelho ¦ Rojo
+Orange ¦ Laranja ¦ Naranja
+Yellow ¦ Amarelo ¦ Amarillo
+Green ¦ Verde ¦ Verde
+Blue ¦ Azul ¦ Azul
+Purple ¦ Roxo ¦ Morado
+Pink ¦ Rosa ¦ Rosa
+Brown ¦ Marrom ¦ Marrón
+Black ¦ Preto ¦ Negro
+White ¦ Branco ¦ Blanco
+Houses, castles, farms and more, step by step in 3D ¦ Casas, castelos, fazendas e mais, passo a passo em 3D ¦ Casas, castillos, granjas y más, paso a paso en 3D
+Builds and new skins ¦ Construções e skins novas ¦ Construcciones y skins nuevas
+New Builds page: 33 things to build, with a 3D guide step by step and the list of blocks. ¦ Nova página Construções: 33 ideias para construir, com guia em 3D passo a passo e a lista de blocos. ¦ Nueva página Construcciones: 33 ideas para construir, con guía en 3D paso a paso y la lista de bloques.
+121 new skins, with search and filters by theme and color. ¦ 121 skins novas, com busca e filtros por tema e cor. ¦ 121 skins nuevas, con búsqueda y filtros por tema y color.
+Your skin now shows in 3D: drag to turn it. ¦ Sua skin agora aparece em 3D: arraste para girar. ¦ Tu skin ahora se ve en 3D: arrastra para girarla.
 Customize ¦ Personalizar ¦ Personalizar
 Your stuff ¦ Suas coisas ¦ Tus cosas
 Mods and packs ¦ Mods e pacotes ¦ Mods y paquetes
@@ -177,7 +398,7 @@ New ¦ Novo ¦ Nuevo
 Installations ¦ Instalações ¦ Instalaciones
 Java edition ¦ Edição Java ¦ Edición Java
 Bedrock edition ¦ Edição Bedrock ¦ Edición Bedrock
-Builds ¦ Builds ¦ Builds
+Builds ¦ Construções ¦ Construcciones
 Offline ¦ Offline ¦ Sin conexión
 Download ¦ Baixar ¦ Descargar
 Game version ¦ Versão do jogo ¦ Versión del juego
@@ -463,7 +684,7 @@ Slim arms saved ¦ Braços finos salvos ¦ Brazos finos guardados
 Classic arms saved ¦ Braços clássicos salvos ¦ Brazos clásicos guardados
 Pick one skin for every client ¦ Uma skin para todos os clients ¦ Una skin para todos los clientes
 Front ¦ Frente ¦ Frente
-Back ¦ Costas ¦ Espalda
+Back ¦ Voltar ¦ Atrás
 click to turn ¦ clique para virar ¦ haz clic para girar
 Download ¦ Baixar ¦ Descargar
 Steve ¦ Steve ¦ Steve
@@ -840,6 +1061,15 @@ window.I18N_STRINGS = rows;
 
 /* patterns: [regex, Português, Español]; a function gets the parts (already translated when they can be) */
 window.I18N_RULES = [
+  [/^(\d+) builds$/, function (a, b) { return a + " construções"; }, function (a, b) { return a + " construcciones"; }],
+  [/^(\d+) blocks$/, function (a, b) { return a + " blocos"; }, function (a, b) { return a + " bloques"; }],
+  [/^(\d+) skins$/, function (a, b) { return a + " skins"; }, function (a, b) { return a + " skins"; }],
+  [/^About (\d+) min$/, function (a, b) { return "Cerca de " + a + " min"; }, function (a, b) { return "Unos " + a + " min"; }],
+  [/^Step (\d+) of (\d+)$/, function (a, b) { return "Passo " + a + " de " + b; }, function (a, b) { return "Paso " + a + " de " + b; }],
+  [/^Part (\d+) of (\d+)$/, function (a, b) { return "Parte " + a + " de " + b; }, function (a, b) { return "Parte " + a + " de " + b; }],
+  [/^([\d.]+) and newer$/, function (a, b) { return a + " ou mais nova"; }, function (a, b) { return a + " o más nueva"; }],
+  [/^Open ([\d.]+)$/, function (a, b) { return "Abrir " + a; }, function (a, b) { return "Abrir " + a; }],
+  [/^Continue from step (\d+)$/, function (a, b) { return "Continuar do passo " + a; }, function (a, b) { return "Continuar desde el paso " + a; }],
   [/^(\d+) builds, (\d+) versions$/, function (a, b) { return a + " builds, " + b + " versões"; }, function (a, b) { return a + " builds, " + b + " versiones"; }],
   [/^Ready: (.+)$/, function (a) { return "Pronto: " + a; }, function (a) { return "Listo: " + a; }],
   [/^Launching (.+)$/, function (a) { return "Abrindo " + a; }, function (a) { return "Abriendo " + a; }],

@@ -17,6 +17,11 @@ window.L_extras = true;
 const L = window.L, {$, $$, esc, slug, list, byId, state, store, build, bName, toast, favs, recent} = L;
 
 const NEWS = [
+  {id: "2026-12-20-builds", title: "Builds and new skins", items: [
+    "New Builds page: 33 things to build, with a 3D guide step by step and the list of blocks.",
+    "121 new skins, with search and filters by theme and color.",
+    "Your skin now shows in 3D: drag to turn it."
+  ]},
   {id: "2026-12-19-swordlauncher", title: "Welcome to SwordLauncher", items: [
     "CoalLauncher is now SwordLauncher: new name, new logo and a new look.",
     "The menu now shows the name of every page. On phones and tablets, tap Menu to see them all.",
@@ -68,11 +73,12 @@ document.addEventListener("click", e => {
 });
 
 /* ---------------- search everywhere ---------------- */
-let servers = null, mods = null, loading = null;
+let servers = null, mods = null, works = window.BUILDS || null, loading = null;
 function loadData(){
   if (loading) return loading;
   const j = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
-  loading = Promise.all([j("data/servers.json"), j("data/hylex-mods.json")]).then(([s, m]) => {
+  loading = Promise.all([j("data/servers.json"), j("data/hylex-mods.json"), works || fetch("js/builds-list.js?v=1").then(r => r.text()).then(t => JSON.parse(t.slice(t.indexOf("= [") + 2, t.lastIndexOf("]") + 1).replace(/,\s*\]$/, "]"))).catch(() => [])]).then(([s, m, w]) => {
+    works = w;
     const seen = new Set();
     servers = [...(window.SERVERS || []).map(x => ({name: x.name, address: x.address, desc: x.desc || "", tags: [], icon: x.icon || ""})), ...((s && s.servers) || [])]
       .filter(x => x && x.name && !seen.has(x.name.toLowerCase()) && seen.add(x.name.toLowerCase()));
@@ -93,6 +99,7 @@ const PAGES = [
   {t: "Friends", s: "Friends, online status and messages", h: "friends", k: "friends messages chat online"},
   {t: "Settings", s: "Profile, player name, theme, background, Performance mode", h: "settings#profile", k: "options profile name avatar picture theme oled background performance lite sign in google account email password"},
   {t: "Skins", s: "Pick one skin for every client", h: "skins", k: "skin profile character steve alex upload cape"},
+  {t: "Builds", s: "Houses, castles, farms and more, step by step in 3D", h: "builds", k: "build tutorial construction blueprint schematic how to build castle tower portal statue construções construcciones casa castelo"},
   {t: "World backups", s: "Back up singleplayer worlds to your account", h: "worlds", k: "worlds world backup restore save saves singleplayer cloud drive export import"},
   {t: "Play stats", s: "Which clients get played most", h: "stats", k: "statistics popular counter"},
   {t: "About and help", s: "Blank screens, offline play, where worlds are saved", h: "about", k: "help faq wasm js offline worlds"},
@@ -110,6 +117,7 @@ function score(q, name, more){
   }
   return sc + (n === q ? 10 : 0);
 }
+const bl = Math.max(0, ["en", "pt", "es"].indexOf((window.I18N || {}).lang));
 let rows = [], sel = 0;
 const srch = $("#srch"), srq = $("#srq");
 function thumb(r){
@@ -117,7 +125,7 @@ function thumb(r){
   if (r.icon) return `<img src="${esc(r.icon)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:${esc(JSON.stringify(r.t.charAt(0)))}}))">`;
   return `<span>${r.glyph || esc(r.t.charAt(0))}</span>`;
 }
-const vRow = (v, sub) => ({g: "Versions and clients", t: v.name, s: sub || [EDN[v.edition || "java"] || "Java", v.catalog && !L.installs.has(v.id) ? "on Installations" : "", v.builds.length > 1 ? v.builds.length + " builds" : ""].filter(Boolean).join(" · "), h: "client#" + slug(v.id), v, fav: {k: "v", id: v.id}});
+const vRow = (v, sub) => ({g: "Versions and clients", t: v.name, s: sub || [EDN[v.edition || "java"] || "Java", v.catalog && !L.installs.has(v.id) ? "on Installations" : "", v.builds.length > 1 ? v.builds.length + " builds inside" : ""].filter(Boolean).join(" · "), h: "client#" + slug(v.id), v, fav: {k: "v", id: v.id}});
 const sRow = (sv, sub) => ({g: "Servers", t: sv.name, s: sub || [sv.players != null ? sv.players.toLocaleString() + " online" : "", (sv.tags || []).slice(0, 2).join(", ")].filter(Boolean).join(" · ") || "Server", h: "discover?q=" + encodeURIComponent(sv.name) + "#servers", icon: sv.icon, fav: sv.address ? {k: "s", name: sv.name, address: sv.address, icon: sv.icon || ""} : null});
 function run(){
   const q = norm(srq.value).trim();
@@ -132,6 +140,7 @@ function run(){
     add("Versions and clients", list.map(v => ({sc: Math.max(score(q, v.name, v.title + " " + v.desc + " " + (v.edition || "java") + " " + (v.credit || "") + " " + v.builds.map(b => [b.ver, b.label].join(" ")).join(" ")), score(q, nice(v), "")), row: vRow(v)})), 8);
     if (servers) add("Servers", servers.map(sv => ({sc: score(q, sv.name, sv.desc + " " + sv.address + " " + (sv.tags || []).join(" ")), row: sRow(sv)})), 6);
     if (mods) add("Mods", mods.map(m => ({sc: score(q, m.name, [m.author, m.description, m.category].join(" ")), row: {t: m.name, s: ["Mod", m.author ? "by " + m.author : "", m.category].filter(Boolean).join(" · "), h: "discover?q=" + encodeURIComponent(m.name) + "#mods", icon: m.image}})), 6);
+    if (works) add("Builds", works.map(w => ({sc: score(q, w.n[bl] || w.n[0], w.n.join(" ") + " " + w.d.join(" ") + " " + w.type + " " + w.style), row: {t: w.n[bl] || w.n[0], s: w.d[bl] || w.d[0], h: "build?b=" + w.id, icon: "images/builds/" + w.id + ".webp"}})), 5);
     add("Go to", PAGES.map(p => ({sc: score(q, p.t, p.s + " " + p.k), row: Object.assign({glyph: "→"}, p)})), 4);
   }
   sel = 0;

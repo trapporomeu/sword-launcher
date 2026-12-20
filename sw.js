@@ -6,16 +6,17 @@
      so a version you've played works without the internet. A quick check (ETag) fetches a new copy when a game is updated.
    - /api/... (accounts, friends, servers...) always goes to the network and is never saved.
    Bump VERSION to drop the saved launcher files (saved games are kept). */
-const VERSION = "7";
+const VERSION = "8";
 const SHELL = "coal-shell-v" + VERSION, GAMES = "coal-games-v1";
 const CORE = ["./", "versions", "installations", "client", "play", "launch", "discover", "settings", "about",
-  "stats", "friends", "skins", "worlds", "servers", "open-worlds", "manifest.webmanifest",
-  "css/launcher.css", "css/extras.css", "js/i18n-strings.js?v=3", "js/i18n.js?v=2", "js/clients.js", "js/launcher.js", "js/dropdown.js", "js/client-sizes.js", "js/gameload.js", "js/offline.js", "js/servers.js",
-  "js/topservers.js", "js/servers-page.js", "js/hylex.js", "js/plays.js", "js/friends.js", "js/skins.js", "js/gamesettings.js", "js/worlds.js", "js/worlds-cloud.js",
+  "stats", "friends", "skins", "builds", "build", "worlds", "servers", "open-worlds", "manifest.webmanifest",
+  "css/launcher.css", "css/extras.css", "css/builds.css", "js/i18n-strings.js?v=4", "js/i18n.js?v=2", "js/clients.js", "js/launcher.js", "js/dropdown.js", "js/client-sizes.js", "js/gameload.js", "js/offline.js", "js/servers.js",
+  "js/topservers.js", "js/servers-page.js", "js/hylex.js", "js/plays.js", "js/friends.js", "js/skins.js", "assets/js/skins-gerador.js", "js/skins-new.js", "js/skin3d.js", "js/builds-list.js", "js/builds-blocks.js", "js/builds-view.js", "js/builds.js", "js/gamesettings.js", "js/worlds.js", "js/worlds-cloud.js",
   "js/extras.js", "js/account.js", "data/servers.json", "data/hylex-mods.json",
   "assets/fonts/satoshi-variable.woff2", "assets/fonts/pixel-bold.woff2",
   "images/logo.png", "images/apple-touch-icon.png", "images/favicon.png", "images/pill-icon.png", "images/sword-hero.svg", "images/home-bg.png", "images/bg/classic-soft.jpg",
-  "images/app/icon-192.png", "images/app/icon-512.png"];
+  "images/app/icon-192.png", "images/app/icon-512.png",
+  "images/skins/alex.png", "images/skins/ari.png", "images/skins/efe.png", "images/skins/kai.png", "images/skins/makena.png", "images/skins/noor.png", "images/skins/steve.png", "images/skins/sunny.png", "images/skins/zuri.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));

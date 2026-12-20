@@ -6,7 +6,10 @@
     "dev": "node dev-server.mjs",
     "db:schema": "node scripts/aplicar-schema.mjs",
     "lista": "node scripts/gerar-lista.mjs && node scripts/gerar-versoes.mjs",
-    "versoes": "node scripts/gerar-versoes.mjs"
+    "versoes": "node scripts/gerar-versoes.mjs",
+    "construcoes": "node scripts/gerar-construcoes.mjs",
+    "construcoes:fotos": "node scripts/fotos-construcoes.mjs",
+    "construcoes:testar": "node scripts/testar-construcoes.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.0"

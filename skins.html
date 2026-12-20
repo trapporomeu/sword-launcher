@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=3"></script><script src="js/i18n.js?v=2"></script>
+<script src="js/i18n-strings.js?v=4"></script><script src="js/i18n.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eaglercraft Skins · SwordLauncher</title>
 <!-- seo -->
@@ -32,6 +32,7 @@
 <meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="css/launcher.css?v=56">
+<link rel="stylesheet" href="css/builds.css?v=1">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 <style>
 body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
@@ -39,10 +40,11 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
 .skgrid .panel{margin-bottom:0}
 .skcol{display:grid;gap:16px}
 .skmine{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.skstage{position:relative;width:200px;height:260px;flex:none;border-radius:8px;border:1px solid var(--line);background:radial-gradient(120% 90% at 50% 20%,#ffffff14,#0000 70%),#111419;display:grid;place-items:center;cursor:pointer}
-.skstage canvas{image-rendering:pixelated;width:112px;height:224px;margin-bottom:18px}
+.skstage{position:relative;width:200px;height:270px;flex:none;border-radius:8px;border:1px solid var(--line);background:radial-gradient(120% 90% at 50% 20%,#ffffff14,#0000 70%),#111419;display:grid;place-items:center;cursor:pointer}
+.skstage{touch-action:none;cursor:grab;overflow:clip;-webkit-user-select:none;user-select:none}
+.sk3d{display:block;margin-bottom:18px;pointer-events:none}
 .skstage small{position:absolute;bottom:8px;left:0;right:0;text-align:center;color:var(--mute);font-size:12px}
-.skstage.empty canvas{opacity:.25;filter:grayscale(1)}
+.skstage.empty .sk3d{opacity:.25;filter:grayscale(1)}
 .skinfo{flex:1;min-width:200px;display:grid;gap:12px}
 .skinfo b.nm{font-size:20px;font-weight:800;overflow-wrap:anywhere}
 .skinfo .ok{color:var(--acc2);font-size:14px;font-weight:600;margin:0}
@@ -50,11 +52,17 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
 .skrow{display:flex;gap:8px}
 .skrow input{flex:1;min-width:0}
 .skpre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.skpre button[hidden]{display:none}
 .skpre button{border:1px solid var(--line);background:#111419;border-radius:8px;padding:10px 6px 8px;cursor:pointer;display:grid;justify-items:center;gap:6px;color:inherit;font:inherit}
 .skpre button:hover,.skpre button:focus-visible{border-color:var(--acc2)}
 .skpre button[aria-pressed=true]{border-color:var(--acc2);box-shadow:0 0 0 2px var(--acc2) inset}
 .skpre canvas{image-rendering:pixelated;width:48px;height:96px}
-.skpre span{font-size:13px;font-weight:600}
+.skpre span{font-size:13px;font-weight:600;overflow-wrap:anywhere;line-height:1.25}
+#skOurs{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}
+.skall{margin-top:16px}.skfind{display:grid;gap:12px;margin:14px 0}
+.skfind .row{display:flex;gap:10px;flex-wrap:wrap}.skfind .vsearch{background:#12161b;border:1px solid #ffffff22}.skfind .dd{min-height:50px;padding:0 14px;border:1px solid #ffffff22;border-radius:8px;background:#12161b;min-width:170px}
+@media(max-width:560px){#skOurs{grid-template-columns:repeat(3,minmax(0,1fr))}.skfind .dd{width:100%}.skfind .row>*{flex:1 1 100%}}
+.skcount{color:var(--mute);font-size:14px}.skmorelink{margin-top:16px!important;font-size:14px;color:var(--mute)!important}.skmorelink a{text-decoration:underline}
 .skwhere h3{font-size:15px;margin:16px 0 8px;display:flex;align-items:center;gap:8px}
 .skwhere h3:first-of-type{margin-top:8px}
 .skwhere h3 i{width:10px;height:10px;border-radius:50%;background:#4ade80;flex:none}
@@ -79,7 +87,7 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
           <div class="panel">
             <h2>Your skin</h2>
             <div class="skmine">
-              <div class="skstage empty" id="skStage" role="button" tabindex="0" aria-label="Turn the skin around"><canvas id="skBig" width="16" height="32"></canvas><small id="skSide">Front · click to turn</small></div>
+              <div class="skstage empty" id="skStage" role="button" tabindex="0" aria-label="Your skin in 3D. Arrow keys turn it."><small id="skSide">Drag to turn</small></div>
               <div class="skinfo">
                 <b class="nm" id="skName">No skin picked yet</b>
                 <p class="ok" id="skOk" hidden></p>
@@ -120,23 +128,32 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
             <p class="lead" style="font-size:15px;margin-bottom:14px">Pick one to start with. Or upload your own: any 64x64 or 64x32 skin works.</p>
             <div class="skpre" id="skPre"></div>
           </div>
-          <div class="panel">
-            <h2>SwordLauncher skins</h2>
-            <p class="lead" style="font-size:15px;margin-bottom:14px">50 skins drawn for this site, from knights and ninjas to a capoeira player and a gaúcho.</p>
-            <div class="skpre" id="skOurs"></div>
-          </div>
-          <div class="panel skwhere" id="skWhere">
-            <h2>Where your skin shows up</h2>
-          </div>
         </div>
       </div>
+      <div class="panel skall">
+        <h2>SwordLauncher skins</h2>
+        <p class="lead" style="font-size:15px;margin-bottom:0">Skins drawn for this site. Tap one to wear it.</p>
+        <div class="skfind">
+          <div class="row"><label class="vsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="skQ" type="search" placeholder="Search skins" aria-label="Search skins" autocomplete="off" enterkeyhint="search"></label><select id="skColor" aria-label="Color"></select></div>
+          <div class="bchips" id="skThemes" role="group" aria-label="Theme"></div>
+          <span class="skcount" id="skCount" role="status"></span>
+        </div>
+        <div class="skpre" id="skOurs"></div>
+        <button class="btn ghost" type="button" id="skMore" style="margin-top:14px" hidden>Show more skins</button>
+        <p class="skmorelink">Want even more? Players share theirs on <a href="https://builditapp.com/free-minecraft-skins/" target="_blank" rel="noopener">Build It</a>. Download one there, then use Upload skin here.</p>
+      </div>
+      <div class="panel skwhere skall" id="skWhere">
+            <h2>Where your skin shows up</h2>
+          </div>
     </section>
   </div>
 </div>
 <script src="js/clients.js"></script>
 <script src="js/skins.js?v=3"></script>
 <script src="assets/js/skins-gerador.js?v=3"></script>
-<script src="js/launcher.js?v=46"></script>
+<script src="js/skins-new.js?v=1"></script>
+<script src="js/skin3d.js?v=1"></script>
+<script src="js/launcher.js?v=47"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {
@@ -178,8 +195,16 @@ const starterSrc = s => `images/skins/${s.id}.png`;
 /* our own skins (ex-Blocário) are drawn by code from a recipe: assets/js/skins-gerador.js */
 const OUR_NAMES = ["Knight", "Ninja", "Robot", "Pirate", "Wizard", "Farmer", "Astronaut", "Zombie", "Skeleton", "Doctor", "Chef", "Explorer", "Neon hacker", "Firefighter", "Police officer", "King", "Queen", "Vampire", "Ghost", "Goalkeeper", "Surfer", "Capoeira player", "Gaúcho", "Cangaceiro", "Fisher", "Lumberjack", "Miner", "Scientist", "Teacher", "Student", "Skater", "Gamer", "DJ", "Detective", "Soldier", "Sailor", "Pilot", "Secret agent", "Princess", "Witch", "Elf", "Blacksmith", "Viking", "Samurai", "Cowboy", "Diver", "Santa", "Clown", "Superhero", "Mail carrier"];
 const B = window.BlocarioSkins;
-const OURS = B ? B.lista.map((r, i) => ({id: "c-" + i, name: OUR_NAMES[i] || r.nome, gen: r})) : [];
-const starter = (s, slim) => s.gen ? Promise.resolve(B.gerar(s.gen)) : S.fromSrc(starterSrc(s, slim));
+/* a theme and a main color for each of those 50, in the same order */
+const T50 = "warrior warrior space warrior fantasy job space horror horror job job job street job job fantasy fantasy horror horror sport sport sport job warrior job job job job job street street street street job warrior job job job fantasy fantasy fantasy job warrior warrior job sport cute cute fantasy job".split(" ");
+const near = hex => { const m = /^#(..)(..)(..)$/.exec(hex.length === 4 ? "#" + [...hex.slice(1)].map(c => c + c).join("") : hex), [r, g, b] = m ? m.slice(1).map(x => parseInt(x, 16)) : [128, 128, 128], hi = Math.max(r, g, b), lo = Math.min(r, g, b), d = hi - lo;
+  if (hi < 62) return "black"; if (d < 38) return hi > 165 ? "white" : "black";
+  const h = (hi === r ? (g - b) / d + 6 : hi === g ? (b - r) / d + 2 : (r - g) / d + 4) % 6 * 60; return h < 14 || h > 340 ? "red" : h < 42 ? hi < 170 ? "brown" : "orange" : h < 66 ? "yellow" : h < 170 ? "green" : h < 255 ? "blue" : h < 292 ? "purple" : "pink"; };
+const N = window.NewSkins, li = Math.max(0, ["en", "pt", "es"].indexOf((window.I18N || {}).lang));
+const tr = s => window.I18N ? window.I18N.t(s) : s;
+const OURS = (N ? N.list.map(s => ({id: s.id, name: s.n[li], words: s.n.join(" "), theme: s.theme, color: s.color, make: () => N.draw(s)})) : [])
+  .concat(B ? B.lista.map((r, i) => ({id: "c-" + i, name: tr(OUR_NAMES[i] || r.nome), words: OUR_NAMES[i] + " " + r.nome, theme: T50[i], color: near(r.camisa), make: () => B.gerar(r)})) : []);
+const starter = (s, slim) => s.make ? Promise.resolve(s.make()) : S.fromSrc(starterSrc(s, slim));
 
 /* ---------- the page ---------- */
 /* slim (3px) arm skins leave the last 2 columns of the right arm's back (x 54-55) empty */
@@ -189,13 +214,13 @@ function isSlim(c, img) {
   for (let i = 3; i < px.length; i += 4) if (px[i] !== 0) return false;
   return true;
 }
-let cur = null, curImg = null, back = false;
-const big = $("#skBig");
+let cur = null, curImg = null;
+const model = window.SK_VIEW = window.Skin3D($("#skStage"), 6);
 async function show() {
   cur = S.saved();
   curImg = cur ? await S.fromSrc(cur.png).catch(() => null) : null;
   $("#skStage").classList.toggle("empty", !curImg);
-  drawSkin(big, curImg || await starter(STARTERS[0], false).catch(() => null), cur ? cur.slim : false, back);
+  model.set(curImg || await starter(STARTERS[0], false).catch(() => null), !!(cur && cur.slim));
   $("#skName").textContent = cur ? (cur.name || "Your skin") : "No skin picked yet";
   $("#skOk").hidden = !cur;
   if (cur) $("#skOk").textContent = `✓ In ${works.length} clients on this site`;
@@ -208,11 +233,9 @@ async function use(canvas, opt, msg) {
   try {
     const rec = await S.setSkin(canvas, opt);
     if (opt.starter) { rec.starter = opt.starter; localStorage.setItem("eag.skin", JSON.stringify(rec)); }
-    back = false; await show(); toast(msg || "Skin saved");
+    model.front(); await show(); toast(msg || "Skin saved");
   } catch (e) { toast(e.message || "Couldn't save that skin"); }
 }
-$("#skStage").addEventListener("click", () => { back = !back; $("#skSide").textContent = (back ? "Back" : "Front") + " · click to turn"; show(); });
-$("#skStage").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); $("#skStage").click(); } });
 $("#skModel").addEventListener("click", async e => {
   const t = e.target.closest("[data-slim]"); if (!t) return;
   if (!cur || !curImg) { toast("Pick a skin first"); return; }
@@ -229,7 +252,7 @@ $("#skFile").addEventListener("change", async e => {
   } catch (err) { toast(err.message || "Couldn't open that skin"); }
   URL.revokeObjectURL(url);
 });
-$("#skDel").addEventListener("click", async () => { await S.clearSkin(); back = false; await show(); toast("Skin removed from the clients"); });
+$("#skDel").addEventListener("click", async () => { await S.clearSkin(); model.front(); await show(); toast("Skin removed from the clients"); });
 $("#skLook").addEventListener("submit", async e => {
   e.preventDefault();
   const name = $("#skUser").value.trim();
@@ -255,9 +278,28 @@ $("#skLook").addEventListener("submit", async e => {
 
 /* starter skin buttons */
 $("#skPre").innerHTML = STARTERS.map(s => `<button type="button" data-id="${s.id}" aria-pressed="false"><canvas width="16" height="32"></canvas><span>${esc(s.name)}</span></button>`).join("");
-STARTERS.forEach(async s => { const b = $(`#skPre [data-id="${s.id}"]`); drawSkin(b.querySelector("canvas"), await starter(s, s.slim), s.slim, false); });
-$("#skOurs").innerHTML = OURS.map(s => `<button type="button" data-id="${s.id}" aria-pressed="false"><canvas width="16" height="32"></canvas><span>${esc(s.name)}</span></button>`).join("");
-OURS.forEach(async s => drawSkin($(`#skOurs [data-id="${s.id}"]`).querySelector("canvas"), await starter(s), false, false));
+STARTERS.forEach(async s => { const b = $(`#skPre [data-id="${s.id}"]`); const c = await starter(s, s.slim).catch(() => null); if (c) drawSkin(b.querySelector("canvas"), c, s.slim, false); });
+$("#skOurs").innerHTML = OURS.map(s => `<button type="button" data-id="${s.id}" aria-pressed="false"><canvas width="16" height="32"></canvas><span translate="no">${esc(s.name)}</span></button>`).join("");
+/* each one is painted when it comes near the screen */
+const byBtn = new Map(OURS.map(s => [s.id, s])), seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { seen.unobserve(e.target); drawSkin(e.target.querySelector("canvas"), byBtn.get(e.target.dataset.id).make(), false, false); } }), {rootMargin: "300px"});
+$$("#skOurs [data-id]").forEach(b => seen.observe(b));
+/* search and filters */
+let room = 36;   /* how many show before "Show more skins" */
+const F = {t: "", c: "", q: ""}, plain = x => String(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+$("#skThemes").innerHTML = Object.entries({"": "All", ...(N ? N.THEMES : {})}).map(([k, n]) => `<button type="button" data-t="${k}" aria-pressed="${!k}">${n}</button>`).join("");
+$("#skColor").innerHTML = '<option value="">Any color</option>' + (N ? Object.entries(N.COLORS).map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join("") : "");
+function filter(keep) {
+  if (!keep) room = 36;
+  const q = plain(F.q).split(/\s+/).filter(Boolean); let n = 0;
+  OURS.forEach(s => { const on = (!F.t || s.theme === F.t) && (!F.c || s.color === F.c) && q.every(w => plain(s.name + " " + s.words).includes(w)); $(`#skOurs [data-id="${s.id}"]`).hidden = !on || n >= room; n += on; });
+  $("#skCount").textContent = n ? n === 1 ? "1 skin" : `${n} skins` : "No skins match. Try another word, theme or color.";
+  $$("#skThemes button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.t === F.t))); $("#skMore").hidden = n <= room;
+}
+$("#skThemes").addEventListener("click", e => { const b = e.target.closest("[data-t]"); if (b) { F.t = b.dataset.t; filter(); } });
+$("#skColor").addEventListener("change", e => { F.c = e.target.value; filter(); });
+$("#skMore").addEventListener("click", () => { room += 72; filter(true); });
+$("#skQ").addEventListener("input", e => { F.q = e.target.value; filter(); });
+filter();
 [$("#skPre"), $("#skOurs")].forEach(grid => grid.addEventListener("click", async e => {
   const b = e.target.closest("[data-id]"); if (!b) return;
   const s = STARTERS.concat(OURS).find(x => x.id === b.dataset.id);

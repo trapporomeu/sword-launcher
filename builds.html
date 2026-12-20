@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="js/i18n-strings.js?v=4"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minecraft Builds · SwordLauncher</title>
+<!-- seo -->
+<meta name="description" content="Houses, castles, towers, farms and portals to build in Minecraft and Eaglercraft, with a 3D guide step by step and the list of blocks.">
+<link rel="canonical" href="https://coal-launcher.vercel.app/builds">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SwordLauncher">
+<meta property="og:title" content="Minecraft Builds · SwordLauncher">
+<meta property="og:description" content="Houses, castles, towers, farms and portals to build in Minecraft and Eaglercraft, with a 3D guide step by step and the list of blocks.">
+<meta property="og:url" content="https://coal-launcher.vercel.app/builds">
+<meta property="og:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="760">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Minecraft Builds · SwordLauncher">
+<meta name="twitter:description" content="Houses, castles, towers, farms and portals to build in Minecraft and Eaglercraft, with a 3D guide step by step and the list of blocks.">
+<meta name="twitter:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
+<link rel="preload" href="assets/fonts/satoshi-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/launcher.css?v=56">
+<link rel="stylesheet" href="css/builds.css?v=1">
+<script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
+</head>
+<body data-page="builds" data-bg="images/home-bg.png">
+<div class="app">
+  <div class="main">
+    <section class="page">
+      <h1 class="h">Builds</h1>
+      <p class="lead">Pick something to build and follow it block by block in 3D. Every build here was designed for SwordLauncher.</p>
+      <div class="bfind">
+        <label class="vsearch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="bQ" type="search" placeholder="Search builds" aria-label="Search builds" autocomplete="off" enterkeyhint="search"></label>
+        <div class="bchips" id="bTypes" role="group" aria-label="Type of build"></div>
+        <div class="bpick">
+          <label>Works in<select id="bVer"></select></label>
+          <label>Difficulty<select id="bDiff"></select></label>
+          <label>Style<select id="bStyle"></select></label>
+          <label>Place<select id="bBiome"></select></label>
+          <label>Sort<select id="bSort"><option value="">Our picks</option><option value="easy">Smallest first</option><option value="big">Biggest first</option><option value="name">Name</option></select></label>
+        </div>
+        <div class="bfoot"><span id="bCount" role="status"></span><button class="btn ghost sm" type="button" id="bClear" hidden>Clear filters</button></div>
+      </div>
+      <div class="bgrid" id="bGrid"></div>
+    </section>
+  </div>
+</div>
+<script src="js/clients.js"></script>
+<script src="js/launcher.js?v=47"></script>
+<script src="js/dropdown.js?v=1"></script>
+<script src="js/builds-list.js?v=1"></script>
+<script src="js/builds.js?v=1"></script>
+</body>
+</html>

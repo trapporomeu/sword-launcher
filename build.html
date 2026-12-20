@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="js/i18n-strings.js?v=4"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Build guide · SwordLauncher</title>
+<!-- seo -->
+<meta name="description" content="Follow this Minecraft build step by step in 3D, with the list of blocks you need.">
+<link rel="canonical" href="https://coal-launcher.vercel.app/builds">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SwordLauncher">
+<meta property="og:title" content="Build guide · SwordLauncher">
+<meta property="og:description" content="Follow this Minecraft build step by step in 3D, with the list of blocks you need.">
+<meta property="og:url" content="https://coal-launcher.vercel.app/builds">
+<meta property="og:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="760">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Build guide · SwordLauncher">
+<meta name="twitter:description" content="Follow this Minecraft build step by step in 3D, with the list of blocks you need.">
+<meta name="twitter:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
+<link rel="preload" href="assets/fonts/satoshi-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/launcher.css?v=56">
+<link rel="stylesheet" href="css/builds.css?v=1">
+<script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
+</head>
+<body data-page="builds" data-bg="images/home-bg.png">
+<div class="app">
+  <div class="main">
+    <section class="page" id="bPage">
+      <a class="bback" href="builds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>All builds</span></a>
+      <h1 class="h" id="bName" translate="no"></h1>
+      <p class="lead" id="bDesc" translate="no"></p>
+      <div class="bone">
+        <div class="bleft">
+          <div class="bview">
+            <canvas id="bCv" tabindex="0" role="img" aria-label="3D model. Arrow keys turn it, plus and minus zoom."></canvas>
+            <div class="msg" id="bMsg">Loading...</div>
+            <div class="btools" role="group" aria-label="3D model controls">
+              <button type="button" id="bIn" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+              <button type="button" id="bOut" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+              <button type="button" id="bHome" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+              <button type="button" id="bSpin" aria-pressed="false" aria-label="Turn by itself" title="Turn by itself"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 3v5h-5"/></svg></button>
+              <button type="button" id="bGhost" aria-pressed="false" aria-label="Show what's missing" title="Show what's missing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg></button>
+            </div>
+            <span class="bhint" id="bHint">Drag to turn · pinch or scroll to zoom</span>
+          </div>
+        </div>
+        <div class="bright">
+          <div class="panel bstep" id="bIntro">
+            <button class="btn play bstart" type="button" id="bGo" disabled>Start building</button>
+            <button class="btn ghost bstart" type="button" id="bRestart" hidden>Start over</button>
+            <dl class="bfacts" id="bFacts"></dl>
+          </div>
+          <div class="panel bstep" id="bGuide" hidden>
+            <div role="status"><h2 id="bStepT"></h2><p class="sub" id="bStepS"></p></div>
+            <div class="bnav"><button class="btn ghost" type="button" id="bPrev">Back</button><button class="btn play" type="button" id="bNext">Next step</button></div>
+            <input class="brange" id="bRange" type="range" min="1" max="1" step="1" aria-label="Step">
+            <div><p class="sub" style="margin:0 0 6px">Blocks for this step</p><ul class="bmat" id="bStepM"></ul></div>
+            <button class="btn ghost sm bstart" type="button" id="bDone">See it finished</button>
+          </div>
+        </div>
+        <div class="bleft">
+          <div class="panel"><h2>Everything you need</h2><ul class="bmat" id="bAll" style="margin-top:10px"></ul></div>
+        </div>
+        <div class="bright">
+          <div class="panel"><h2>Take it with you</h2>
+            <p>Open the game in another tab and keep this guide next to it.</p>
+            <div class="bacts"><a class="btn play sm" id="bPlay" href="versions" target="_blank" rel="noopener">Open the game</a><button class="btn ghost sm" type="button" id="bFav" data-bfav="" aria-pressed="false">Save</button><button class="btn ghost sm" type="button" id="bSchem" data-tip="A .schem file for Minecraft Java 1.16 or newer with the WorldEdit mod.">Download .schem</button></div>
+          </div>
+          <div class="panel"><h2>Good to know</h2>
+            <ul class="btips">
+              <li>The blocks of the current step glow. The faded ones are still to come.</li>
+              <li>Can't reach a spot? Put a temporary block there and break it later.</li>
+              <li>Your step is saved, so you can stop and come back any time.</li>
+              <li>Swap any block for one you like more: wood, wool and stone are easy to trade.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="bmore"><h2>More like this</h2><div class="bgrid" id="bMore"></div></div>
+    </section>
+  </div>
+</div>
+<script src="js/clients.js"></script>
+<script src="js/launcher.js?v=47"></script>
+<script src="js/dropdown.js?v=1"></script>
+<script src="js/builds-list.js?v=1"></script>
+<script src="js/builds-blocks.js?v=1"></script>
+<script src="js/builds-view.js?v=1"></script>
+<script src="js/builds.js?v=1"></script>
+</body>
+</html>
