@@ -34,7 +34,7 @@ const NEWS = [
     "New: Eaglercraft 26.4 is the main version, and 11 more versions arrived, like 1.19.4, 1.21.11 and Pocket Edition."
   ]}
 ];
-const REPORT_REPO = "trapporomeu/coal-launcher";
+const REPORT_REPO = "trapporomeu/sword-launcher";
 const page = document.body.dataset.page || "";
 const close = d => d.close ? d.close() : d.removeAttribute("open");
 const open = d => { if (!d.open) d.showModal ? d.showModal() : d.setAttribute("open", ""); };

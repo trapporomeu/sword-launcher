@@ -4,4 +4,4 @@ Allow: /
 Disallow: /clients/
 Disallow: /api/
 
-Sitemap: https://coal-launcher.vercel.app/sitemap.xml
+Sitemap: https://sword-launcher.vercel.app/sitemap.xml
