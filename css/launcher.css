@@ -1329,3 +1329,7 @@ html.gfs .gout:active{opacity:1}
 .xbtn svg{width:18px;height:18px;flex:none}
 /* animations are paused while a game runs, so the page must not start its fade-in again then */
 html.gaming .main>section,html.gaming .main>footer{animation:none}
+/* selected text, in the launcher's brass (pale steel in the OLED theme).
+   .99: Safari fades fully solid selection colors, which made the text hard to read */
+::selection{background:rgba(227,184,98,.99);color:#14171a;text-shadow:none}
+html[data-theme="oled"] ::selection{background:rgba(232,237,241,.99);color:#14171a}
