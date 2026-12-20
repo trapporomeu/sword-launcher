@@ -10,7 +10,7 @@ const VERSION = "8";
 const SHELL = "coal-shell-v" + VERSION, GAMES = "coal-games-v1";
 const CORE = ["./", "versions", "installations", "client", "play", "launch", "discover", "settings", "about",
   "stats", "friends", "skins", "builds", "build", "worlds", "servers", "open-worlds", "manifest.webmanifest",
-  "css/launcher.css", "css/extras.css", "css/builds.css", "js/i18n-strings.js?v=4", "js/i18n.js?v=2", "js/clients.js", "js/launcher.js", "js/dropdown.js", "js/client-sizes.js", "js/gameload.js", "js/offline.js", "js/servers.js",
+  "css/launcher.css", "css/extras.css", "css/builds.css", "js/i18n-strings.js?v=5", "js/i18n.js?v=2", "js/clients.js", "js/launcher.js", "js/dropdown.js", "js/client-sizes.js", "js/gameload.js", "js/offline.js", "js/servers.js",
   "js/topservers.js", "js/servers-page.js", "js/hylex.js", "js/plays.js", "js/friends.js", "js/skins.js", "assets/js/skins-gerador.js", "js/skins-new.js", "js/skin3d.js", "js/builds-list.js", "js/builds-blocks.js", "js/builds-view.js", "js/builds.js", "js/gamesettings.js", "js/worlds.js", "js/worlds-cloud.js",
   "js/extras.js", "js/account.js", "data/servers.json", "data/hylex-mods.json",
   "assets/fonts/satoshi-variable.woff2", "assets/fonts/pixel-bold.woff2",
