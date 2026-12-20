@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/i18n-strings.js?v=3"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SwordLauncher</title>
 <!-- seo -->
 <meta name="robots" content="noindex">
@@ -11,8 +11,13 @@
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=54">
+<link rel="stylesheet" href="css/launcher.css?v=55">
 <script>try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled")}catch(e){}</script>
 <style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#game{position:fixed;inset:0}</style>
 </head>
@@ -22,7 +27,7 @@
 <div id="game"></div>
 <script src="js/clients.js"></script>
 <script src="js/client-sizes.js"></script>
-<script src="js/gameload.js"></script>
+<script src="js/gameload.js?v=3"></script>
 <script src="js/plays.js?v=4"></script>
 <script src="js/friends.js?v=2"></script>
 <script>
@@ -41,7 +46,7 @@
   const src = join && /^wss?:\/\//i.test(join) ? b.local + "?joinServer=" + encodeURIComponent(join) : b.local;
   const wrap = document.getElementById("game");
   L_countPlay(v, b);
-  const frame = L_mountGame(wrap, {name: v.name, sub: [b.ver, b.label].filter(Boolean).join(" "), src});
+  const frame = L_mountGame(wrap, {name: v.name, sub: [b.ver, b.label].filter(Boolean).join(" "), src, wasm: /WASM/.test(b.label || "")});
   /* keep the keyboard on the game */
   const focusGame = () => { try { frame.contentWindow.focus(); } catch (e) { frame.focus(); } };
   frame.addEventListener("load", () => {

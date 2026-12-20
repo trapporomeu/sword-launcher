@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/i18n-strings.js?v=3"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Client · SwordLauncher</title>
 <!-- seo -->
 <meta name="robots" content="noindex">
@@ -12,8 +12,13 @@
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=54">
+<link rel="stylesheet" href="css/launcher.css?v=55">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 </head>
 <body data-page="client" data-bg="images/home-bg.png">
@@ -38,7 +43,7 @@
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=45"></script>
+<script src="js/launcher.js?v=46"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script src="js/client-sizes.js"></script>
 <script src="js/offline.js"></script>
@@ -54,7 +59,7 @@ function render(){
   $("#cCredit").innerHTML = (v.credit || v.site ? `${v.credit ? "By " + esc(v.credit) : ""}${v.credit && v.site ? " · " : ""}${v.site ? `<a href="${esc(v.site)}" target="_blank" rel="noopener">${esc(v.site.replace(/^https?:\/\/|\/$/g, ""))}</a>` : ""}` : ""); $("#cCredit").hidden = !(v.credit || v.site);
   $("#cBuilds").innerHTML = `<h2>${v.builds.length > 1 ? "Builds" : "Play"}</h2>` + v.builds.map(b => `
     <div class="brow">
-      <div class="bn">${b.ver ? esc(b.ver) + " " : ""}${b.label ? esc(b.label) + " build" : b.ver ? "build" : "Standard build"}<small>${/^WASM/.test(b.label || "") ? "Faster on recent Chrome, Edge and Firefox" : /^JS/.test(b.label || "") ? "Works on more browsers and older devices" : "Runs in any modern browser"}</small></div>
+      <div class="bn">${b.ver ? esc(b.ver) + " " : ""}${b.label ? esc(b.label) + " build" : b.ver ? "build" : "Standard build"}<small>${/^WASM/.test(b.label || "") ? "Faster on up-to-date Chrome, Edge, Firefox and Safari" : /^JS/.test(b.label || "") ? "Works on more browsers and older devices" : "Runs in any modern browser"}</small></div>
       <a class="btn play sm" href="${esc(playHref(v, b))}" target="_blank" rel="noopener" data-launch="${v.builds.indexOf(b)}">${ICON.play}Play</a>
       ${b.local || !b.play ? "" : `<button class="btn ghost sm" type="button" data-here="${v.builds.indexOf(b)}">Play here</button>`}
       ${L_offline.can(b) ? `<button class="btn ghost sm" type="button" data-dl="${v.builds.indexOf(b)}">${L_offline.isZip && L_offline.isZip(b) ? "Download offline (zip)" : "Download offline"}</button>` : '<span class="missing">Online only</span>'}

@@ -84,6 +84,18 @@ const page = document.body.dataset.page;
 /* running as the installed app (its own window), see manifest.webmanifest and sw.js */
 const APP = matchMedia("(display-mode: standalone), (display-mode: window-controls-overlay), (display-mode: minimal-ui)").matches || navigator.standalone === true;
 
+/* iPhone and iPad (an iPad says it's a Mac, but a Mac has no touch screen) */
+const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || /Mac/.test(navigator.platform || "") && navigator.maxTouchPoints > 1;
+/* Opened from the iPhone's Home Screen there are no tabs: a new one would open outside the app, where the worlds and
+   settings saved here don't exist. So games always open in this window there, and links to our own pages stay here. */
+if (IOS && APP){
+  state.mode = "page"; document.documentElement.classList.add("iosapp");
+  document.addEventListener("click", e => { const a = e.target.closest && e.target.closest("a[target=_blank]"); if (a && a.origin === location.origin) a.removeAttribute("target"); }, true);
+}
+if (APP && navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+/* after typing, iOS can leave the whole window pushed up by the keyboard */
+if (IOS) document.addEventListener("focusout", () => setTimeout(() => { const t = document.activeElement; if (!t || !/^(INPUT|TEXTAREA)$/.test(t.tagName)) scrollTo(0, 0); }, 60));
+
 /* ---------- shell markup ---------- */
 const ICON = {
   user:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6z"/></svg>',
@@ -400,7 +412,7 @@ renderUser(); setBg(state.home.scene); setStatus(state.home, build(state.home));
 document.documentElement.classList.remove("boot");
 $("#railOut").addEventListener("click", () => window.EAG_ACCOUNT && window.EAG_ACCOUNT.signOut());
 /* Google sign-in + settings sync (does nothing until js/account-config.js is filled in) */
-{ const sc = document.createElement("script"); sc.type = "module"; sc.src = "js/account.js?v=15"; document.head.appendChild(sc); }
+{ const sc = document.createElement("script"); sc.type = "module"; sc.src = "js/account.js?v=16"; document.head.appendChild(sc); }
 /* the app: saves the launcher and the games you play so they work offline (sw.js), and the "Install app" button */
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(e => console.warn("[app]", e));
 let installPrompt = null;
@@ -417,11 +429,41 @@ if ($("#instApp")) $("#instApp").addEventListener("click", async () => {
   const arc = !!getComputedStyle(document.documentElement).getPropertyValue("--arc-palette-title").trim();
   const cant = "This browser can't install apps. Open the site in Chrome or Edge to install it";
   if (store.get(INST)) slow("SwordLauncher is already installed. Open it from your apps");
-  else if (/iPhone|iPad|iPod/.test(ua)) slow("Tap the Share button, then Add to Home Screen");
+  else if (IOS) iosSteps();
   else if (/Safari/.test(ua) && !/Chrome|Chromium|Edg|OPR/.test(ua)) slow("In Safari, open the File menu and pick Add to Dock");
   else if (arc || /OPR\/|Opera|Firefox|FxiOS/.test(ua)) slow(cant);
   else slow("Use the install icon in the address bar, or the browser menu's Install option. If your browser has neither, open the site in Chrome or Edge");
 });
+/* iPhone and iPad have no install button of their own: show the steps */
+function iosSteps(){
+  let d = $("#iosdlg");
+  if (!d){
+    document.body.insertAdjacentHTML("beforeend", `<dialog class="xdlg iosdlg" id="iosdlg" aria-labelledby="iosT">
+      <div class="xhead"><h2 id="iosT">Put it on your Home Screen</h2><button class="xclose" type="button" data-x aria-label="Close">×</button></div>
+      <ol>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M8 10H6v11h12V10h-2"/></svg><span><b>Tap Share</b><small>In Safari it's in the bar with the address. If you don't see it, tap ••• first.</small></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M12 8v8m-4-4h8"/></svg><span><b>Pick Add to Home Screen</b><small>Scroll down the list to find it, then tap Add.</small></span></li>
+        <li><img src="images/apple-touch-icon.png" alt=""><span><b>Open it from your Home Screen</b><small>It fills the whole screen, with no browser bars.</small></span></li>
+      </ol>
+      <p>The app keeps its own saves, apart from Safari. Sign in to your account in both and your friends, settings and world backups come along.</p>
+      <button class="sjoin" type="button" data-x>Got it</button></dialog>`);
+    d = $("#iosdlg");
+    d.addEventListener("click", e => { if (e.target === d || e.target.closest("[data-x]")) d.close(); });
+  }
+  d.showModal();
+}
+/* the picture iOS shows while the Home Screen app opens (without it the screen is blank), drawn for this screen's size */
+if (IOS && !APP) addEventListener("load", () => setTimeout(() => {
+  const img = new Image();
+  img.onload = () => [[screen.width, screen.height, "portrait"], [screen.height, screen.width, "landscape"]].forEach(([a, b, way]) => {
+    const w = way === "portrait" ? Math.min(a, b) : Math.max(a, b), h = way === "portrait" ? Math.max(a, b) : Math.min(a, b), r = devicePixelRatio || 2;
+    const c = document.createElement("canvas"); c.width = w * r; c.height = h * r;
+    const g = c.getContext("2d"), z = 128 * r; g.fillStyle = "#171b1f"; g.fillRect(0, 0, c.width, c.height);
+    g.imageSmoothingEnabled = false; g.drawImage(img, (c.width - z) / 2, (c.height - z) / 2, z, z);
+    const l = document.createElement("link"); l.rel = "apple-touch-startup-image"; l.media = `(orientation: ${way})`; l.href = c.toDataURL("image/png"); document.head.appendChild(l);
+  });
+  img.src = "images/logo.png";
+}, 800));
 /* search (Ctrl K), What's new and Report a problem: js/extras.js */
 { const sc = document.createElement("script"); sc.src = "js/extras.js?v=9"; document.head.appendChild(sc); }
 /* play counter (js/plays.js) */

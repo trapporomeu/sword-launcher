@@ -68,7 +68,7 @@ createServer(async (req, res) => {
     const pasta = existsSync(caminho) && statSync(caminho).isDirectory();
     if (existsSync(caminho + ".html") && (!existsSync(caminho) || (pasta && !url.pathname.endsWith("/")))) caminho += ".html";
     else if (existsSync(caminho) && statSync(caminho).isDirectory()) caminho = join(caminho, "index.html");
-    if (!existsSync(caminho)) return res.status(404).end("404");
+    if (!existsSync(caminho)) { res.status(404).setHeader("Content-Type", "text/html; charset=utf-8"); return res.end(readFileSync(join(RAIZ, "404.html"))); }
     const st = statSync(caminho);
     res.setHeader("Content-Type", TIPOS[extname(caminho).toLowerCase()] || "application/octet-stream");
     res.setHeader("Content-Length", st.size);

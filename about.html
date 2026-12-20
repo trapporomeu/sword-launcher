@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/i18n-strings.js?v=3"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>About SwordLauncher: Eaglercraft Help and FAQ</title>
 <!-- seo -->
 <meta name="description" content="What SwordLauncher is, how to play Eaglercraft offline, WASM vs JS builds, where your Eaglercraft worlds are saved, and how to fix a blank screen.">
@@ -25,8 +25,13 @@
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=54">
+<link rel="stylesheet" href="css/launcher.css?v=55">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 </head>
 <body data-page="about" data-bg="images/home-bg.png">
@@ -38,7 +43,7 @@
       <div class="panels">
         <div class="panel"><h2>What is Eaglercraft?</h2><p>Eaglercraft is a fan-made port of Minecraft Java Edition that runs in a web browser, so you can play singleplayer and join Eaglercraft servers for free, with no download. SwordLauncher collects every Eaglercraft version and client in one place.</p></div>
         <div class="panel"><h2>Does it work on a Chromebook?</h2><p>Yes. Everything runs in the browser, so it works on Chromebooks, Windows, Mac, Linux and most phones and tablets. If a WASM build won't start, use the JS build.</p></div>
-        <div class="panel"><h2>WASM or JS?</h2><p>WASM builds run faster on recent Chrome, Edge and Firefox. If one shows a blank screen or won't start, try the JS build of the same version, which works on more browsers.</p></div>
+        <div class="panel"><h2>WASM or JS?</h2><p>WASM builds run faster on up-to-date Chrome, Edge, Firefox and Safari. If one shows a blank screen or won't start, try the JS build of the same version, which works on more browsers.</p></div>
         <div class="panel"><h2>Playing offline</h2><p>Press <b>Install app</b> at the top of any page to install SwordLauncher as an app. It opens in its own window, and every version you play is saved on your device, so it works without the internet next time. Servers, Discover, friends and sign-in still need the internet.</p></div>
         <div class="panel"><h2>Your worlds</h2><p>Singleplayer worlds are saved by your browser for this site. Clearing the site's data deletes them, so back up worlds first on the <a href="worlds" style="text-decoration:underline">Worlds</a> page (to your account, or as a file).</p></div>
         <div class="panel"><h2>Your account</h2><p>Free, with Google or an email and password. It gives you <a href="friends" style="text-decoration:underline">friends and messages</a>, cloud world backups, and lets you vote for and add <a href="servers" style="text-decoration:underline">servers</a> and share <a href="open-worlds" style="text-decoration:underline">open worlds</a>. Everything else works without one.</p></div>
@@ -56,7 +61,7 @@
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=45"></script>
+<script src="js/launcher.js?v=46"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {

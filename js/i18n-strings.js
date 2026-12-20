@@ -7,6 +7,25 @@ Recently played ¦ Jogados recentemente ¦ Jugados recientemente
 Pinned ¦ Fixados ¦ Fijados
 Popular servers ¦ Servidores populares ¦ Servidores populares
 Sign in for friends, world backups and servers. ¦ Entre para ter amigos, backups de mundos e servidores. ¦ Inicia sesión para tener amigos, copias de mundos y servidores.
+Go back ¦ Voltar ¦ Volver
+Go to Home ¦ Ir para o Início ¦ Ir al Inicio
+Page not found ¦ Página não encontrada ¦ Página no encontrada
+Page not found · SwordLauncher ¦ Página não encontrada · SwordLauncher ¦ Página no encontrada · SwordLauncher
+This page doesn't exist, or it moved to another address. ¦ Esta página não existe ou mudou de endereço. ¦ Esta página no existe o cambió de dirección.
+Put it on your Home Screen ¦ Coloque na Tela de Início ¦ Ponlo en tu pantalla de inicio
+Tap Share ¦ Toque em Compartilhar ¦ Toca Compartir
+In Safari it's in the bar with the address. If you don't see it, tap ••• first. ¦ No Safari, fica na barra do endereço. Se não aparecer, toque em ••• antes. ¦ En Safari está en la barra de la dirección. Si no lo ves, toca ••• primero.
+Pick Add to Home Screen ¦ Escolha Adicionar à Tela de Início ¦ Elige Añadir a pantalla de inicio
+Scroll down the list to find it, then tap Add. ¦ Desça a lista até achar e depois toque em Adicionar. ¦ Baja por la lista hasta encontrarlo y luego toca Añadir.
+Open it from your Home Screen ¦ Abra pela Tela de Início ¦ Ábrelo desde la pantalla de inicio
+It fills the whole screen, with no browser bars. ¦ Ele ocupa a tela toda, sem as barras do navegador. ¦ Ocupa toda la pantalla, sin las barras del navegador.
+The app keeps its own saves, apart from Safari. Sign in to your account in both and your friends, settings and world backups come along. ¦ O app guarda os dados dele separados do Safari. Entre na sua conta nos dois e seus amigos, configurações e backups de mundos vão junto. ¦ La app guarda sus datos aparte de Safari. Inicia sesión en los dos y tus amigos, ajustes y copias de mundos te acompañan.
+Show the launcher ¦ Mostrar o launcher ¦ Mostrar el launcher
+Turn your phone sideways for a bigger picture. ¦ Vire o celular de lado para ver maior. ¦ Gira el móvil para ver más grande.
+If the game asks, tap Launch to start it on your phone. ¦ Se o jogo perguntar, toque em Launch para abrir no celular. ¦ Si el juego pregunta, toca Launch para abrirlo en el móvil.
+This version needs a newer browser. On iPhone and iPad, update to iOS 18.2 or later. ¦ Esta versão precisa de um navegador mais novo. No iPhone e iPad, atualize para o iOS 18.2 ou mais novo. ¦ Esta versión necesita un navegador más nuevo. En iPhone y iPad, actualiza a iOS 18.2 o posterior.
+Play 1.8.8 instead ¦ Jogar a 1.8.8 ¦ Jugar a la 1.8.8
+Try anyway ¦ Tentar mesmo assim ¦ Probar de todos modos
 Customize ¦ Personalizar ¦ Personalizar
 Your stuff ¦ Suas coisas ¦ Tus cosas
 Mods and packs ¦ Mods e pacotes ¦ Mods y paquetes
@@ -393,7 +412,7 @@ Friend added ¦ Amigo adicionado ¦ Amigo agregado
 Friends couldn't load ¦ Não deu para carregar os amigos ¦ No se pudieron cargar los amigos
 Couldn't add them. Try again. ¦ Não deu para adicionar. Tente de novo. ¦ No se pudo agregar. Inténtalo de nuevo.
 Couldn't send the message ¦ Não deu para enviar a mensagem ¦ No se pudo enviar el mensaje
-No friends yet. Add a friend's player name on the right. ¦ Nenhum amigo ainda. Adicione o nome de jogador de um amigo à direita. ¦ Ningún amigo todavía. Agrega el nombre de jugador de un amigo a la derecha.
+No friends yet. Add one by their player name. ¦ Nenhum amigo ainda. Adicione um pelo nome de jogador. ¦ Ningún amigo todavía. Agrega uno por su nombre de jugador.
 No messages yet. Say hi! ¦ Nenhuma mensagem ainda. Diga oi! ¦ Ningún mensaje todavía. ¡Saluda!
 Request cancelled ¦ Pedido cancelado ¦ Solicitud cancelada
 Request declined ¦ Pedido recusado ¦ Solicitud rechazada
@@ -651,7 +670,7 @@ Eaglercraft is a fan-made port of Minecraft Java Edition that runs in a web brow
 Does it work on a Chromebook? ¦ Funciona no Chromebook? ¦ ¿Funciona en un Chromebook?
 Yes. Everything runs in the browser, so it works on Chromebooks, Windows, Mac, Linux and most phones and tablets. If a WASM build won't start, use the JS build. ¦ Sim. Tudo roda no navegador, então funciona em Chromebooks, Windows, Mac, Linux e na maioria dos celulares e tablets. Se um build WASM não abrir, use o build JS. ¦ Sí. Todo funciona en el navegador, así que va en Chromebooks, Windows, Mac, Linux y la mayoría de móviles y tabletas. Si un build WASM no arranca, usa el build JS.
 WASM or JS? ¦ WASM ou JS? ¦ ¿WASM o JS?
-WASM builds run faster on recent Chrome, Edge and Firefox. If one shows a blank screen or won't start, try the JS build of the same version, which works on more browsers. ¦ Builds WASM rodam mais rápido no Chrome, Edge e Firefox recentes. Se um mostrar tela em branco ou não abrir, tente o build JS da mesma versão, que funciona em mais navegadores. ¦ Los builds WASM van más rápido en Chrome, Edge y Firefox recientes. Si uno muestra pantalla en blanco o no arranca, prueba el build JS de la misma versión, que funciona en más navegadores.
+WASM builds run faster on up-to-date Chrome, Edge, Firefox and Safari. If one shows a blank screen or won't start, try the JS build of the same version, which works on more browsers. ¦ Builds WASM rodam mais rápido no Chrome, Edge, Firefox e Safari atualizados. Se um mostrar tela em branco ou não abrir, tente o build JS da mesma versão, que funciona em mais navegadores. ¦ Los builds WASM van más rápido en Chrome, Edge, Firefox y Safari actualizados. Si uno muestra pantalla en blanco o no arranca, prueba el build JS de la misma versión, que funciona en más navegadores.
 Playing offline ¦ Jogar offline ¦ Jugar sin conexión
 Press ¦ Clique em ¦ Pulsa
 at the top of any page to install SwordLauncher as an app. It opens in its own window, and every version you play is saved on your device, so it works without the internet next time. Servers, Discover, friends and sign-in still need the internet. ¦ no topo de qualquer página para instalar o SwordLauncher como app. Ele abre em uma janela própria, e toda versão que você joga fica salva no aparelho, então funciona sem internet na próxima vez. Servidores, Descobrir, amigos e login ainda precisam de internet. ¦ arriba en cualquier página para instalar SwordLauncher como app. Se abre en su propia ventana, y cada versión que juegas se guarda en el dispositivo, así que funciona sin internet la próxima vez. Servidores, Descubrir, amigos e inicio de sesión siguen necesitando internet.
@@ -735,7 +754,7 @@ Email: ¦ E-mail: ¦ Correo:
 WASM build ¦ Build WASM ¦ Build WASM
 WASM 2 build ¦ Build WASM 2 ¦ Build WASM 2
 JS build ¦ Build JS ¦ Build JS
-Faster on recent Chrome, Edge and Firefox ¦ Mais rápido no Chrome, Edge e Firefox recentes ¦ Más rápido en Chrome, Edge y Firefox recientes
+Faster on up-to-date Chrome, Edge, Firefox and Safari ¦ Mais rápido no Chrome, Edge, Firefox e Safari atualizados ¦ Más rápido en Chrome, Edge, Firefox y Safari actualizados
 Works in more browsers ¦ Funciona em mais navegadores ¦ Funciona en más navegadores
 Counts are for the last 30 days. A launch counts once per browser tab. ¦ As contagens são dos últimos 30 dias. Cada abertura conta uma vez por aba do navegador. ¦ Los conteos son de los últimos 30 días. Cada apertura cuenta una vez por pestaña del navegador.
 Getting the latest numbers... ¦ Buscando os números mais recentes... ¦ Obteniendo los números más recientes...

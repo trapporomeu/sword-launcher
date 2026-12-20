@@ -11,6 +11,14 @@
     "Press F11 or use Fullscreen for the best view.",
     "Stuck on a black screen? Click inside the game once to give it the keyboard."
   ];
+  const PHONE_TIPS = [
+    TIPS[0], TIPS[1],
+    "Turn your phone sideways for a bigger picture.",
+    "If the game asks, tap Launch to start it on your phone."
+  ];
+  const coarse = matchMedia("(pointer:coarse)").matches;
+  /* WASM builds need a newer browser (on iPhone, iOS 18.2 or later). Without it they stay on their loading screen forever. */
+  const canWasm = () => { try { return WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0])); } catch (e) { return false; } };
   /* shown instead in Performance mode (slower devices) */
   const LITE_TIP = "Slower device? In the game's Options > Video Settings, set Render Distance to 2-4 chunks and Graphics to Fast.";
 
@@ -63,7 +71,7 @@
         ${opt.sub ? `<div class="gl-sub">${esc(opt.sub)}</div>` : ""}
         <div class="gl-bar${total ? "" : " busy"}"><i></i></div>
         <div class="gl-text">Getting the game ready...</div>
-        <div class="gl-tip">${esc(document.documentElement.classList.contains("lite") ? LITE_TIP : TIPS[Math.floor(Math.random() * TIPS.length)])}</div>
+        <div class="gl-tip">${esc(document.documentElement.classList.contains("lite") ? LITE_TIP : (coarse ? PHONE_TIPS : TIPS)[Math.floor(Math.random() * 4)])}</div>
       </div>`;
     wrap.appendChild(box);
     const bar = box.querySelector(".gl-bar"), fill = bar.querySelector("i"), text = box.querySelector(".gl-text");
@@ -92,8 +100,18 @@
       } else frame.src = opt.src;
     };
 
+    /* a WASM build this browser can't run: say so, and offer one it can */
+    const ready = !opt.wasm || canWasm() ? Promise.resolve() : new Promise(ok => {
+      bar.hidden = true;
+      text.textContent = "This version needs a newer browser. On iPhone and iPad, update to iOS 18.2 or later.";
+      const tip = box.querySelector(".gl-tip"), here = /play$/.test(location.pathname) ? "play" : "launch";
+      tip.innerHTML = `<a class="sjoin" href="${here}#1-8-8-js">Play 1.8.8 instead</a><button class="sdet" type="button">Try anyway</button>`;
+      tip.classList.add("gl-alt");
+      tip.querySelector("button").addEventListener("click", () => { bar.hidden = false; tip.classList.remove("gl-alt"); tip.textContent = ""; ok(); });
+    });
     /* download the page first so the bar can show real progress; the iframe then reads it from the cache */
     (async () => {
+      await ready;
       try {
         /* clients whose assets are split into parts (CLIENT_FILES[src].epw) download those too, so the game finds them cached */
         const page = opt.src.split("?")[0], extra = ((window.CLIENT_FILES || {})[page] || {}).epw || [];

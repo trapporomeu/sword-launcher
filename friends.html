@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/i18n-strings.js?v=3"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Friends · SwordLauncher</title>
 <!-- seo -->
 <meta name="robots" content="noindex">
@@ -12,8 +12,13 @@
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=54">
+<link rel="stylesheet" href="css/launcher.css?v=55">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 <style>
 .fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
@@ -54,7 +59,7 @@ html[data-theme="oled"] .ftxt small.playing{color:#93c5fd}
 .code output{font-family:Blade,monospace;font-size:30px;letter-spacing:.14em;background:#111419;border:1px solid var(--line);border-radius:8px;padding:6px 16px;min-width:6.5ch;text-align:center}
 html[data-theme="oled"] .code output{background:#000}
 .addf{display:flex;gap:10px;flex-wrap:wrap}
-.addf input{flex:1;min-width:150px;min-height:48px;border-radius:6px;border:1px solid #ffffff22;background:#111419;padding:0 14px;font-size:18px;text-transform:uppercase;letter-spacing:.12em}
+.addf input{flex:1;min-width:150px;min-height:48px;border-radius:6px;border:1px solid #ffffff22;background:#111419;padding:0 14px;font-size:16px}
 html[data-theme="oled"] .addf input{background:#000}
 .panel>p{color:var(--mute);margin:6px 0 0;font-size:14px}
 .fmsg{margin:12px 0 0!important;font-weight:600;font-size:14px}
@@ -91,7 +96,7 @@ html[data-theme="oled"] .addf input{background:#000}
             <div class="fhead"><h2 id="chatT">Messages</h2><button class="xbtn" type="button" id="chatX" aria-label="Close messages" title="Close"></button></div>
             <div class="chatlog" id="chatLog" aria-live="polite"></div>
             <form class="addf" id="chatF" autocomplete="off">
-              <input id="chatIn" maxlength="500" placeholder="Write a message" aria-label="Message">
+              <input id="chatIn" enterkeyhint="send" maxlength="500" placeholder="Write a message" aria-label="Message">
               <button class="btn play sm" type="submit">Send</button>
             </form>
           </div>
@@ -110,7 +115,7 @@ html[data-theme="oled"] .addf input{background:#000}
           <div class="panel">
             <h2><label for="addIn">Add a friend</label></h2>
             <form class="addf" id="addF" autocomplete="off">
-              <input id="addIn" maxlength="16" placeholder="Player name" spellcheck="false" aria-describedby="addMsg">
+              <input id="addIn" autocomplete="off" autocorrect="off" autocapitalize="none" maxlength="16" placeholder="Player name" spellcheck="false" aria-describedby="addMsg">
               <button class="btn play sm" type="submit" id="addBtn">Add</button>
             </form>
             <p class="fmsg" id="addMsg" role="status" hidden></p>
@@ -121,7 +126,7 @@ html[data-theme="oled"] .addf input{background:#000}
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=45"></script>
+<script src="js/launcher.js?v=46"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {
@@ -153,7 +158,7 @@ function render(){
   $("#fLead").textContent = d.friends.length ? `${on} of ${d.friends.length} ${d.friends.length === 1 ? "friend" : "friends"} online.` : "See which friends are online, what they're playing, and send them messages.";
   $("#frN").textContent = d.friends.length ? `${on} online` : "";
   $("#frList").innerHTML = d.friends.length ? d.friends.map(f => row(f, "friend")).join("")
-    : `<p class="fempty">No friends yet. Add a friend's player name on the right.</p>`;
+    : `<p class="fempty">No friends yet. Add one by their player name.</p>`;
   $("#reqPanel").hidden = !d.requests.length; $("#reqN").textContent = d.requests.length || "";
   $("#reqList").innerHTML = d.requests.map(p => row(p, "req")).join("");
   $("#sentPanel").hidden = !d.sent.length; $("#sentN").textContent = d.sent.length || "";

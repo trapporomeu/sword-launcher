@@ -73,7 +73,7 @@ window.VERSIONS = [
   "name": "Eaglercraft 26.4",
   "group": "vanilla",
   "tag": "Newest",
-  "desc": "The newest Eaglercraft update, with the latest blocks, mobs and features, right in your browser. WASM only, so use a recent Chrome, Edge or Firefox.",
+  "desc": "The newest Eaglercraft update, with the latest blocks, mobs and features, right in your browser. WASM only, so use an up-to-date browser (on iPhone, iOS 18.2 or later).",
   "scene": {
    "sky": "#e85b8a",
    "sky2": "#3a1e5a",
@@ -241,7 +241,7 @@ window.VERSIONS = [
   "name": "EaglercraftX 1.20.6",
   "group": "vanilla",
   "tag": "New",
-  "desc": "Minecraft 1.20.6 in your browser, with armadillos, wolf armor, trial chambers and the crafter. WASM only, so it needs a recent Chrome, Edge or Firefox.",
+  "desc": "Minecraft 1.20.6 in your browser, with armadillos, wolf armor, trial chambers and the crafter. WASM only, so it needs an up-to-date browser (on iPhone, iOS 18.2 or later).",
   "scene": {
    "sky": "#7ec8f5",
    "sky2": "#2f6fbf",
@@ -2709,7 +2709,7 @@ window.VERSIONS = [
   "group": "modded",
   "edition": "ported",
   "tag": "New",
-  "desc": "An unofficial port of OneClient to Minecraft 26.2, made by the Chromium Client team, with 69 mods built in. WASM only, so use a recent Chrome, Edge or Firefox.",
+  "desc": "An unofficial port of OneClient to Minecraft 26.2, made by the Chromium Client team, with 69 mods built in. WASM only, so use an up-to-date browser (on iPhone, iOS 18.2 or later).",
   "credit": "Chromium Client",
   "site": "https://chromiumclient.com/",
   "scene": {
@@ -2742,7 +2742,7 @@ window.VERSIONS = [
   "group": "modded",
   "edition": "ported",
   "tag": "New",
-  "desc": "An unofficial port of Lunar Client to Minecraft 26.2, made by the Chromium Client team. WASM only, so use a recent Chrome, Edge or Firefox.",
+  "desc": "An unofficial port of Lunar Client to Minecraft 26.2, made by the Chromium Client team. WASM only, so use an up-to-date browser (on iPhone, iOS 18.2 or later).",
   "credit": "Chromium Client",
   "site": "https://chromiumclient.com/",
   "scene": {
@@ -2775,7 +2775,7 @@ window.VERSIONS = [
   "group": "modded",
   "edition": "ported",
   "tag": "New",
-  "desc": "An unofficial port of Dawn Client to Minecraft 26.2, made by the Chromium Client team. WASM only, so use a recent Chrome, Edge or Firefox.",
+  "desc": "An unofficial port of Dawn Client to Minecraft 26.2, made by the Chromium Client team. WASM only, so use an up-to-date browser (on iPhone, iOS 18.2 or later).",
   "credit": "Chromium Client",
   "site": "https://chromiumclient.com/",
   "scene": {

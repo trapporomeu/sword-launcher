@@ -63,8 +63,8 @@ acct.signIn = (mode) => {
         <p class="sisub"></p>
         <button class="btn ghost sigoogle" type="button" data-g><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.8-.1-1.4-.2-2H12v3.9h6c-.1 1-.8 2.5-2.2 3.5v2.8h3.6c2.1-1.9 3.2-4.8 3.2-8.2z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9C3.8 20.5 7.6 23 12 23z"/><path fill="#FBBC05" d="M5.7 14c-.2-.7-.4-1.3-.4-2s.1-1.4.4-2V7.1H2C1.3 8.6.9 10.2.9 12s.4 3.4 1.1 4.9L5.7 14z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2C17.5 2.1 15 1 12 1 7.6 1 3.8 3.5 2 7.1L5.7 10c.9-2.6 3.4-4.6 6.3-4.6z"/></svg>Continue with Google</button>
         <div class="sior"><span>or</span></div>
-        <div class="field sinew"><label for="siName">Player name</label><input id="siName" autocomplete="username" maxlength="16" spellcheck="false"><p>3 to 16 letters, numbers or _. Other players see it.</p></div>
-        <div class="field"><label for="siLogin"></label><input id="siLogin" autocomplete="email" maxlength="254" spellcheck="false"></div>
+        <div class="field sinew"><label for="siName">Player name</label><input id="siName" autocapitalize="none" autocorrect="off" autocomplete="username" maxlength="16" spellcheck="false"><p>3 to 16 letters, numbers or _. Other players see it.</p></div>
+        <div class="field"><label for="siLogin"></label><input id="siLogin" autocapitalize="none" autocorrect="off" autocomplete="email" maxlength="254" spellcheck="false"></div>
         <div class="field"><label for="siPass">Password</label><input id="siPass" type="password" maxlength="200"></div>
         <p class="simsg" role="alert" hidden></p>
         <div class="cbtns"><button class="btn ghost sm" type="button" data-c>Cancel</button><button class="btn play sm" type="submit" data-go></button></div>

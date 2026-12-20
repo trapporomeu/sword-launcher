@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/i18n-strings.js?v=3"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Play stats · SwordLauncher</title>
 <!-- seo -->
 <meta name="robots" content="noindex">
@@ -12,8 +12,13 @@
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=54">
+<link rel="stylesheet" href="css/launcher.css?v=55">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 <style>
 .srow{display:grid;grid-template-columns:2.2em minmax(140px,1.2fr) 3fr 4.5em;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
@@ -41,7 +46,7 @@
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=45"></script>
+<script src="js/launcher.js?v=46"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 (async () => {
@@ -60,7 +65,7 @@ try {
   const top = Math.max(1, rows[0] ? rows[0].n : 1), total = rows.reduce((t, c) => t + c.n, 0), now = (d.total || {}).agora || 0;
   $("#sLead").textContent = `${total.toLocaleString()} launch${total === 1 ? "" : "es"} in the last 30 days${now ? `, ${now} playing right now` : ""}. Most played first.`;
   box.innerHTML = rows.map((c, i) => {
-    const split = c.v.builds.length > 1 && c.n ? c.builds.filter(x => x.n).sort((a, b) => b.n - a.n).map(x => `${esc(x.b || "Standard")} ${x.n.toLocaleString()}`).join(" · ") : "";
+    const split = c.v.builds.length > 1 && c.n ? c.builds.filter(x => x.n).sort((a, b) => b.n - a.n).map(x => `${esc(x.b || "Standard")}: ${x.n.toLocaleString()}`).join(" · ") : "";
     return `<div class="srow${c.n ? "" : " zero"}">
       <span class="rk">${i + 1}</span>
       <a class="nm" href="client#${slug(c.v.id)}">${esc(c.v.name)}${split || c.now ? `<small>${[c.now ? c.now + " playing now" : "", split].filter(Boolean).join(" · ")}</small>` : ""}</a>

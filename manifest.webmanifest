@@ -3,7 +3,7 @@
   "short_name": "SwordLauncher",
   "description": "Every Eaglercraft version in one launcher.",
   "id": "./",
-  "start_url": "././",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#171b1f",

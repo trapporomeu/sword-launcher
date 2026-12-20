@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="js/i18n-strings.js?v=3"></script><script src="js/i18n.js?v=2"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Settings · SwordLauncher</title>
 <!-- seo -->
 <meta name="robots" content="noindex">
@@ -12,8 +12,13 @@
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#171b1f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SwordLauncher">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=54">
+<link rel="stylesheet" href="css/launcher.css?v=55">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 </head>
 <body data-page="settings" data-bg="images/home-bg.png">
@@ -43,7 +48,7 @@
             <label class="btn ghost sm" for="pfpIn">Upload picture</label><input id="pfpIn" type="file" accept="image/*" class="sr">
             <button class="btn ghost sm" type="button" id="pfpDel">Remove</button></div>
           <p>PNG, JPG or GIF. It's cropped to a square and saved in this browser (and to your account when you're signed in).</p></div>
-        <div class="field"><label for="nameIn">Player name</label><input id="nameIn" maxlength="16" autocomplete="off" spellcheck="false"><p>Shown in the launcher. Set your in-game name inside the game itself.</p></div>
+        <div class="field"><label for="nameIn">Player name</label><input id="nameIn" autocorrect="off" autocapitalize="none" maxlength="16" autocomplete="off" spellcheck="false"><p>Shown in the launcher. Set your in-game name inside the game itself.</p></div>
       </div>
       <div class="panel">
         <div class="field" style="margin-bottom:0"><label class="lab" for="homeQ">Home version</label>
@@ -106,7 +111,7 @@
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=45"></script>
+<script src="js/launcher.js?v=46"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {
