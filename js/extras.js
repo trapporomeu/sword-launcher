@@ -17,6 +17,11 @@ window.L_extras = true;
 const L = window.L, {$, $$, esc, slug, list, byId, state, store, build, bName, toast, favs, recent} = L;
 
 const NEWS = [
+  {id: "2026-12-19-swordlauncher", title: "Welcome to SwordLauncher", items: [
+    "CoalLauncher is now SwordLauncher: new name, new logo and a new look.",
+    "The menu now shows the name of every page. On phones and tablets, tap Menu to see them all.",
+    "Your account, friends, worlds, skins and settings are all still here."
+  ]},
   {id: "2026-12-14-coallauncher", title: "Welcome to CoalLauncher", items: [
     "Blocário is now CoalLauncher: a new launcher look, with every version and client on the Versions page.",
     "Your account, friends, messages and servers are all still here. Sign in with Google or your email like before.",
@@ -53,7 +58,7 @@ document.body.insertAdjacentHTML("beforeend", `
       <label class="xfield"><span>Anything else? <em>(optional)</em></span><textarea id="repD" rows="3" maxlength="1200" placeholder="What did you do, and what did you see? Error messages help a lot."></textarea></label>
       <p class="rinfo" id="repInfo"></p>
       <div class="xacts"><button class="sdet" type="button" id="repCopy">Copy report</button><button class="sjoin" type="submit" id="repSend">Send report</button></div>
-      <p class="rnote" id="repNote">No account needed. Reports go straight to the CoalLauncher team.</p>
+      <p class="rnote" id="repNote">No account needed. Reports go straight to the SwordLauncher team.</p>
     </form>
   </dialog>`);
 document.addEventListener("click", e => {
@@ -91,7 +96,7 @@ const PAGES = [
   {t: "World backups", s: "Back up singleplayer worlds to your account", h: "worlds", k: "worlds world backup restore save saves singleplayer cloud drive export import"},
   {t: "Play stats", s: "Which clients get played most", h: "stats", k: "statistics popular counter"},
   {t: "About and help", s: "Blank screens, offline play, where worlds are saved", h: "about", k: "help faq wasm js offline worlds"},
-  {t: "What's new", s: "Latest changes to CoalLauncher", act: "news", k: "changelog updates news"},
+  {t: "What's new", s: "Latest changes to SwordLauncher", act: "news", k: "changelog updates news"},
   {t: "Report a problem", s: "Tell us when something's broken", act: "report", k: "bug broken feedback issue help contact"}
 ];
 const norm = x => String(x || "").toLowerCase().replace(/['’]/g, "");
@@ -234,7 +239,7 @@ function openReport(id){
 }
 window.L_report = openReport;
 document.addEventListener("click", e => { const t = e.target.closest("[data-report]"); if (t){ e.preventDefault(); openReport(t.dataset.report); } });
-/* reports go to a GitHub issue (or Copy report): CoalLauncher has no reports database */
+/* reports go to a GitHub issue (or Copy report): SwordLauncher has no reports database */
 async function sendReport(){ throw new Error("reports go to GitHub"); }
 const githubUrl = r => `https://github.com/${REPORT_REPO}/issues/new?labels=bug&title=${encodeURIComponent(r.title)}&body=${encodeURIComponent(r.body)}`;
 function failed(on){

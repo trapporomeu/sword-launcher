@@ -1,4 +1,4 @@
-/* CoalLauncher loading screen for hosted games.
+/* SwordLauncher loading screen for hosted games.
    L_mountGame(wrap, {name, sub, src}) shows the loading screen in `wrap`, downloads the game page
    with a progress bar, then puts the game in an iframe (served from the browser's cache) and fades
    the loading screen out once the game page has loaded. Returns the iframe. */
@@ -58,7 +58,7 @@
     box.className = "gload";
     box.setAttribute("role", "status");
     box.innerHTML = `<div class="gl-card">
-        <div class="gl-logo"><img src="images/coal-hero.svg" alt=""></div>
+        <div class="gl-logo"><img src="images/sword-hero.svg" alt=""></div>
         <div class="gl-name">${esc(opt.name)}</div>
         ${opt.sub ? `<div class="gl-sub">${esc(opt.sub)}</div>` : ""}
         <div class="gl-bar${total ? "" : " busy"}"><i></i></div>

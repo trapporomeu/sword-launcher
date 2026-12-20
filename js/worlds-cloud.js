@@ -1,4 +1,4 @@
-/* CoalLauncher cloud world backups: keeps packed worlds (js/worlds.js) in the player's CoalLauncher account
+/* SwordLauncher cloud world backups: keeps packed worlds (js/worlds.js) in the player's SwordLauncher account
    (api/saves.js, our database). Each backup is one world, sent in parts of 2.5 MB (base64), with its name,
    version and size in "meta". The newest KEEP backups of each world are kept, and up to 60 in all per account.
    window.FCloud = {SCOPE, KEEP, token, list, upload, download, remove}: the same shape the Worlds page expects. */

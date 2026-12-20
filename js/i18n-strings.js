@@ -2,6 +2,21 @@
    Text broken up by links is translated piece by piece. */
 (function () {
 var T = `
+Every Eaglercraft version, one click away ¦ Todas as versões do Eaglercraft a um clique ¦ Todas las versiones de Eaglercraft a un clic
+Recently played ¦ Jogados recentemente ¦ Jugados recientemente
+Pinned ¦ Fixados ¦ Fijados
+Popular servers ¦ Servidores populares ¦ Servidores populares
+Sign in for friends, world backups and servers. ¦ Entre para ter amigos, backups de mundos e servidores. ¦ Inicia sesión para tener amigos, copias de mundos y servidores.
+Customize ¦ Personalizar ¦ Personalizar
+Your stuff ¦ Suas coisas ¦ Tus cosas
+Mods and packs ¦ Mods e pacotes ¦ Mods y paquetes
+Menu ¦ Menu ¦ Menú
+Main pages ¦ Páginas principais ¦ Páginas principales
+Search versions, servers and mods ¦ Buscar versões, servidores e mods ¦ Buscar versiones, servidores y mods
+Welcome to CoalLauncher ¦ Bem-vindo ao CoalLauncher ¦ Bienvenido a CoalLauncher
+CoalLauncher is now SwordLauncher: new name, new logo and a new look. ¦ O CoalLauncher agora é o SwordLauncher: nome novo, logo nova e visual novo. ¦ CoalLauncher ahora es SwordLauncher: nuevo nombre, nuevo logo y nuevo aspecto.
+The menu now shows the name of every page. On phones and tablets, tap Menu to see them all. ¦ O menu agora mostra o nome de cada página. No celular e no tablet, toque em Menu para ver todas. ¦ El menú ahora muestra el nombre de cada página. En el móvil y la tableta, toca Menú para verlas todas.
+Your account, friends, worlds, skins and settings are all still here. ¦ Sua conta, amigos, mundos, skins e configurações continuam aqui. ¦ Tu cuenta, amigos, mundos, skins y ajustes siguen aquí.
 Eaglercraft clients ¦ Clients de Eaglercraft ¦ Clientes de Eaglercraft
 Ready ¦ Pronto ¦ Listo
 Runs in this launcher ¦ Roda neste launcher ¦ Se ejecuta en este launcher
@@ -44,12 +59,12 @@ Copy address ¦ Copiar endereço ¦ Copiar dirección
 Address copied ¦ Endereço copiado ¦ Dirección copiada
 (address copied too) ¦ (endereço copiado também) ¦ (dirección copiada también)
 No address listed ¦ Sem endereço informado ¦ Sin dirección
-ABOUT COALLAUNCHER ¦ SOBRE O COALLAUNCHER ¦ SOBRE COALLAUNCHER
+About SwordLauncher ¦ Sobre o SwordLauncher ¦ Acerca de SwordLauncher
 A free Eaglercraft launcher that runs in your browser. ¦ Um launcher de Eaglercraft grátis que roda no navegador. ¦ Un launcher de Eaglercraft gratis que funciona en el navegador.
 What is Eaglercraft? ¦ O que é o Eaglercraft? ¦ ¿Qué es Eaglercraft?
 Eaglercraft is a fan-made port of Minecraft Java Edition that runs in a web browser. You can build in singleplayer worlds and join Eaglercraft servers without installing anything. It's free to play, works on school Chromebooks and older laptops, and keeps your worlds saved in your browser. ¦ Eaglercraft é uma versão do Minecraft Java Edition feita por fãs que roda no navegador. Você pode construir em mundos singleplayer e entrar em servidores de Eaglercraft sem instalar nada. É grátis, funciona em Chromebooks da escola e notebooks antigos, e guarda seus mundos no navegador. ¦ Eaglercraft es una versión de Minecraft Java Edition hecha por fans que funciona en el navegador. Puedes construir en mundos de un jugador y entrar a servidores de Eaglercraft sin instalar nada. Es gratis, funciona en Chromebooks de la escuela y portátiles viejos, y guarda tus mundos en el navegador.
-What is CoalLauncher? ¦ O que é o CoalLauncher? ¦ ¿Qué es CoalLauncher?
-CoalLauncher is an Eaglercraft launcher: one site with every Eaglercraft version, including Eaglercraft 26.4, 26.3, 1.21.11, 1.20.6, 1.19.4, 1.16.5, 1.12.2, 1.8.8, 1.5.2, Beta 1.7.3, Indev, Classic, Pre-Classic and Pocket Edition. Pick a version on ¦ O CoalLauncher é um launcher de Eaglercraft: um site com todas as versões de Eaglercraft, incluindo Eaglercraft 26.4, 26.3, 1.21.11, 1.20.6, 1.19.4, 1.16.5, 1.12.2, 1.8.8, 1.5.2, Beta 1.7.3, Indev, Classic, Pre-Classic e Pocket Edition. Escolha uma versão em ¦ CoalLauncher es un launcher de Eaglercraft: un sitio con todas las versiones de Eaglercraft, incluidas Eaglercraft 26.4, 26.3, 1.21.11, 1.20.6, 1.19.4, 1.16.5, 1.12.2, 1.8.8, 1.5.2, Beta 1.7.3, Indev, Classic, Pre-Classic y Pocket Edition. Elige una versión en
+What is SwordLauncher? ¦ O que é o SwordLauncher? ¦ ¿Qué es SwordLauncher?
+SwordLauncher is an Eaglercraft launcher: one site with every Eaglercraft version, including Eaglercraft 26.4, 26.3, 1.21.11, 1.20.6, 1.19.4, 1.16.5, 1.12.2, 1.8.8, 1.5.2, Beta 1.7.3, Indev, Classic, Pre-Classic and Pocket Edition. Pick a version on ¦ O SwordLauncher é um launcher de Eaglercraft: um site com todas as versões de Eaglercraft, incluindo Eaglercraft 26.4, 26.3, 1.21.11, 1.20.6, 1.19.4, 1.16.5, 1.12.2, 1.8.8, 1.5.2, Beta 1.7.3, Indev, Classic, Pre-Classic e Pocket Edition. Escolha uma versão em ¦ SwordLauncher es un launcher de Eaglercraft: un sitio con todas las versiones de Eaglercraft, incluidas Eaglercraft 26.4, 26.3, 1.21.11, 1.20.6, 1.19.4, 1.16.5, 1.12.2, 1.8.8, 1.5.2, Beta 1.7.3, Indev, Classic, Pre-Classic y Pocket Edition. Elige una versión en
 and it starts in seconds. ¦ e ela começa em segundos. ¦ y empieza en segundos.
 Friends, servers and worlds ¦ Amigos, servidores e mundos ¦ Amigos, servidores y mundos
 Make a free account to add friends, send messages and see what they're playing. Vote for servers on ¦ Crie uma conta grátis para adicionar amigos, mandar mensagens e ver o que eles estão jogando. Vote em servidores em ¦ Crea una cuenta gratis para agregar amigos, enviar mensajes y ver a qué juegan. Vota por servidores en
@@ -58,8 +73,8 @@ Servers ¦ Servidores ¦ Servidores
 Open worlds ¦ Mundos abertos ¦ Mundos abiertos
 , play clients like Tuff, Eclipse and Precision, and back up your worlds to your account. ¦ , jogue clients como Tuff, Eclipse e Precision, e faça backup dos seus mundos na sua conta. ¦ , juega clientes como Tuff, Eclipse y Precision, y respalda tus mundos en tu cuenta.
 Is it free? Is it official? ¦ É grátis? É oficial? ¦ ¿Es gratis? ¿Es oficial?
-CoalLauncher is free, with nothing to download, and you only need an account for friends, servers and backups. It's a fan project, not official Minecraft: it isn't made by or affiliated with Mojang or Microsoft. If you enjoy it, think about buying Minecraft. ¦ O CoalLauncher é grátis, sem nada para baixar, e você só precisa de conta para amigos, servidores e backups. É um projeto de fã, não é Minecraft oficial: não é feito pela Mojang nem pela Microsoft, nem ligado a elas. Se você gostar, pense em comprar o Minecraft. ¦ CoalLauncher es gratis, sin nada que descargar, y solo necesitas una cuenta para amigos, servidores y copias de seguridad. Es un proyecto de fans, no es Minecraft oficial: no está hecho por Mojang ni Microsoft ni afiliado a ellas. Si te gusta, piensa en comprar Minecraft.
-CoalLauncher is built on ¦ O CoalLauncher é feito a partir do ¦ CoalLauncher está hecho a partir de
+SwordLauncher is free, with nothing to download, and you only need an account for friends, servers and backups. It's a fan project, not official Minecraft: it isn't made by or affiliated with Mojang or Microsoft. If you enjoy it, think about buying Minecraft. ¦ O SwordLauncher é grátis, sem nada para baixar, e você só precisa de conta para amigos, servidores e backups. É um projeto de fã, não é Minecraft oficial: não é feito pela Mojang nem pela Microsoft, nem ligado a elas. Se você gostar, pense em comprar o Minecraft. ¦ SwordLauncher es gratis, sin nada que descargar, y solo necesitas una cuenta para amigos, servidores y copias de seguridad. Es un proyecto de fans, no es Minecraft oficial: no está hecho por Mojang ni Microsoft ni afiliado a ellas. Si te gusta, piensa en comprar Minecraft.
+SwordLauncher is built on ¦ O SwordLauncher é feito a partir do ¦ SwordLauncher está hecho a partir de
 's open launcher, with its own games, accounts and community. Created by ¦ , um launcher aberto, com jogos, contas e comunidade próprios. Criado por ¦ , un launcher abierto, con sus propios juegos, cuentas y comunidad. Creado por
 . Not affiliated with Mojang or Microsoft. ¦ . Sem ligação com a Mojang ou a Microsoft. ¦ . Sin relación con Mojang ni Microsoft.
 Created by ¦ Criado por ¦ Creado por
@@ -90,7 +105,7 @@ Copy report ¦ Copiar relato ¦ Copiar reporte
 Send report ¦ Enviar relato ¦ Enviar reporte
 Report copied ¦ Relato copiado ¦ Reporte copiado
 Report on GitHub ¦ Relatar no GitHub ¦ Reportar en GitHub
-No account needed. Reports go straight to the CoalLauncher team. ¦ Não precisa de conta. Os relatos vão direto para a equipe do CoalLauncher. ¦ No hace falta cuenta. Los reportes van directo al equipo de CoalLauncher.
+No account needed. Reports go straight to the SwordLauncher team. ¦ Não precisa de conta. Os relatos vão direto para a equipe do SwordLauncher. ¦ No hace falta cuenta. Los reportes van directo al equipo de SwordLauncher.
 What did you do, and what did you see? Error messages help a lot. ¦ O que você fez e o que apareceu? Mensagens de erro ajudam muito. ¦ ¿Qué hiciste y qué viste? Los mensajes de error ayudan mucho.
 Thanks! Your report was sent ¦ Valeu! Seu relato foi enviado ¦ ¡Gracias! Tu reporte se envió
 Thanks! Press Submit on GitHub to send it ¦ Valeu! Clique em Submit no GitHub para enviar ¦ ¡Gracias! Pulsa Submit en GitHub para enviarlo
@@ -99,7 +114,7 @@ Opens a pre-filled report on GitHub (needs a free account). Or press Copy report
 Report it on GitHub (needs a free account), or press Copy report and send it to us another way. ¦ Relate no GitHub (precisa de conta grátis), ou clique em Copiar relato e mande para a gente de outro jeito. ¦ Repórtalo en GitHub (necesita una cuenta gratis), o pulsa Copiar reporte y envíanoslo de otra forma.
 reports go to GitHub ¦ os relatos vão para o GitHub ¦ los reportes van a GitHub
 Launcher ¦ Launcher ¦ Launcher
-CoalLauncher home ¦ Início do CoalLauncher ¦ Inicio de CoalLauncher
+SwordLauncher home ¦ Início do SwordLauncher ¦ Inicio de SwordLauncher
 Settings ¦ Configurações ¦ Ajustes
 Search (Ctrl K) ¦ Buscar (Ctrl K) ¦ Buscar (Ctrl K)
 Search · Ctrl K ¦ Buscar · Ctrl K ¦ Buscar · Ctrl K
@@ -115,8 +130,8 @@ Sign out? ¦ Sair? ¦ ¿Cerrar sesión?
 About and help ¦ Sobre e ajuda ¦ Acerca de y ayuda
 Search versions, clients, servers and mods ¦ Buscar versões, clients, servidores e mods ¦ Buscar versiones, clientes, servidores y mods
 Search versions, clients, servers and mods... ¦ Buscar versões, clients, servidores e mods... ¦ Buscar versiones, clientes, servidores y mods...
-Install app: CoalLauncher in its own window, and versions you've played work offline ¦ Instalar app: o CoalLauncher numa janela própria, e as versões que você jogou funcionam offline ¦ Instalar app: CoalLauncher en su propia ventana, y las versiones que jugaste funcionan sin conexión
-Installs CoalLauncher as an app on this device. It opens in its own window, like a normal app. Every version you play is saved, so it works without the internet next time. ¦ Instala o CoalLauncher como app neste aparelho. Ele abre em uma janela própria, como um app normal. Toda versão que você joga fica salva, então funciona sem internet na próxima vez. ¦ Instala CoalLauncher como app en este dispositivo. Se abre en su propia ventana, como una app normal. Cada versión que juegas queda guardada, así que funciona sin internet la próxima vez.
+Install app: SwordLauncher in its own window, and versions you've played work offline ¦ Instalar app: o SwordLauncher numa janela própria, e as versões que você jogou funcionam offline ¦ Instalar app: SwordLauncher en su propia ventana, y las versiones que jugaste funcionan sin conexión
+Installs SwordLauncher as an app on this device. It opens in its own window, like a normal app. Every version you play is saved, so it works without the internet next time. ¦ Instala o SwordLauncher como app neste aparelho. Ele abre em uma janela própria, como um app normal. Toda versão que você joga fica salva, então funciona sem internet na próxima vez. ¦ Instala SwordLauncher como app en este dispositivo. Se abre en su propia ventana, como una app normal. Cada versión que juegas queda guardada, así que funciona sin internet la próxima vez.
 Edit profile ¦ Editar perfil ¦ Editar perfil
 Launcher stats ¦ Estatísticas do launcher ¦ Estadísticas del launcher
 Pinned and recently played ¦ Fixados e jogados recentemente ¦ Fijados y jugados recientemente
@@ -165,7 +180,7 @@ Copy play link ¦ Copiar link do jogo ¦ Copiar enlace del juego
 Play link copied ¦ Link do jogo copiado ¦ Enlace del juego copiado
 Uninstall ¦ Desinstalar ¦ Desinstalar
 Click to uninstall ¦ Clique para desinstalar ¦ Haz clic para desinstalar
-Every Eaglercraft version in CoalLauncher ¦ Todas as versões de Eaglercraft no CoalLauncher ¦ Todas las versiones de Eaglercraft en CoalLauncher
+Every Eaglercraft version in SwordLauncher ¦ Todas as versões de Eaglercraft no SwordLauncher ¦ Todas las versiones de Eaglercraft en SwordLauncher
 Play any of these free in your browser. Most run right inside the launcher; pick WASM for speed or JS for older browsers. ¦ Jogue qualquer uma de graça no navegador. A maioria roda dentro do launcher; escolha WASM para velocidade ou JS para navegadores mais antigos. ¦ Juega cualquiera gratis en el navegador. La mayoría funciona dentro del launcher; elige WASM para velocidad o JS para navegadores más viejos.
 Eaglercraft Java versions ¦ Versões Java de Eaglercraft ¦ Versiones Java de Eaglercraft
 Eaglercraft 26.4, 26.3, 26.2, 1.21.11, 1.20.6, 1.19.4, 1.17, 1.16.5, 1.15.2, 1.14.4, 1.13.2, 1.12.2, 1.11.2, 1.9.4, 1.8.8, 1.7.10, 1.6.4, 1.5.2, 1.4.7, 1.2.5, 1.0, Beta 1.8.1, Beta 1.7.3, Alpha 1.2.6, Infdev and Indev. More on the ¦ Eaglercraft 26.4, 26.3, 26.2, 1.21.11, 1.20.6, 1.19.4, 1.17, 1.16.5, 1.15.2, 1.14.4, 1.13.2, 1.12.2, 1.11.2, 1.9.4, 1.8.8, 1.7.10, 1.6.4, 1.5.2, 1.4.7, 1.2.5, 1.0, Beta 1.8.1, Beta 1.7.3, Alpha 1.2.6, Infdev e Indev. Mais na ¦ Eaglercraft 26.4, 26.3, 26.2, 1.21.11, 1.20.6, 1.19.4, 1.17, 1.16.5, 1.15.2, 1.14.4, 1.13.2, 1.12.2, 1.11.2, 1.9.4, 1.8.8, 1.7.10, 1.6.4, 1.5.2, 1.4.7, 1.2.5, 1.0, Beta 1.8.1, Beta 1.7.3, Alpha 1.2.6, Infdev e Indev. Más en la
@@ -249,7 +264,7 @@ Name A to Z ¦ Nome de A a Z ¦ Nombre de la A a la Z
 Hylex's order ¦ Ordem do Hylex ¦ Orden de Hylex
 Mod source ¦ Fonte dos mods ¦ Fuente de los mods
 All of these mods are made by their authors and published on ¦ Todos estes mods são feitos pelos autores e publicados no ¦ Todos estos mods los hacen sus autores y se publican en
-by the Hylex Clients team. CoalLauncher only lists them: downloads go to Hylex's own links. Need help installing, or made a mod? Ask in the ¦ pela equipe Hylex Clients. O CoalLauncher só lista: os downloads vão para os links do próprio Hylex. Precisa de ajuda para instalar, ou fez um mod? Pergunte no ¦ por el equipo de Hylex Clients. CoalLauncher solo los lista: las descargas van a los enlaces del propio Hylex. ¿Necesitas ayuda para instalar o hiciste un mod? Pregunta en el
+by the Hylex Clients team. SwordLauncher only lists them: downloads go to Hylex's own links. Need help installing, or made a mod? Ask in the ¦ pela equipe Hylex Clients. O SwordLauncher só lista: os downloads vão para os links do próprio Hylex. Precisa de ajuda para instalar, ou fez um mod? Pergunte no ¦ por el equipo de Hylex Clients. SwordLauncher solo los lista: las descargas van a los enlaces del propio Hylex. ¿Necesitas ayuda para instalar o hiciste un mod? Pregunta en el
 upload it to Hylex ¦ envie para o Hylex ¦ súbelo a Hylex
 Client Mod ¦ Mod de client ¦ Mod de cliente
 GET ¦ BAIXAR ¦ OBTENER
@@ -258,7 +273,7 @@ Category ¦ Categoria ¦ Categoría
 All categories ¦ Todas as categorias ¦ Todas las categorías
 Most installed ¦ Mais instalados ¦ Más instalados
 These mods are made by their authors and published on ¦ Estes mods são feitos pelos autores e publicados no ¦ Estos mods los hacen sus autores y se publican en
-, read live from Eaglerinth's own mod list. CoalLauncher doesn't host or change them. They're import-code mods for Eaglercraft 26.2 and 26.3: press COPY to copy a mod's code, then paste it into the game's mod import. Mod pages, reviews and publishing are on ¦ , lidos ao vivo da lista de mods do próprio Eaglerinth. O CoalLauncher não hospeda nem altera os mods. São mods por código de importação para Eaglercraft 26.2 e 26.3: clique em COPIAR para copiar o código de um mod e cole na importação de mods do jogo. Páginas, avaliações e publicação ficam no ¦ , leídos en vivo de la lista de mods del propio Eaglerinth. CoalLauncher no los aloja ni los cambia. Son mods por código de importación para Eaglercraft 26.2 y 26.3: pulsa COPIAR para copiar el código de un mod y pégalo en la importación de mods del juego. Las páginas, reseñas y publicación están en
+, read live from Eaglerinth's own mod list. SwordLauncher doesn't host or change them. They're import-code mods for Eaglercraft 26.2 and 26.3: press COPY to copy a mod's code, then paste it into the game's mod import. Mod pages, reviews and publishing are on ¦ , lidos ao vivo da lista de mods do próprio Eaglerinth. O SwordLauncher não hospeda nem altera os mods. São mods por código de importação para Eaglercraft 26.2 e 26.3: clique em COPIAR para copiar o código de um mod e cole na importação de mods do jogo. Páginas, avaliações e publicação ficam no ¦ , leídos en vivo de la lista de mods del propio Eaglerinth. SwordLauncher no los aloja ni los cambia. Son mods por código de importación para Eaglercraft 26.2 y 26.3: pulsa COPIAR para copiar el código de un mod y pégalo en la importación de mods del juego. Las páginas, reseñas y publicación están en
 Loading mods from Eaglerinth... ¦ Carregando mods do Eaglerinth... ¦ Cargando mods de Eaglerinth...
 Loading mods from Hylex... ¦ Carregando mods do Hylex... ¦ Cargando mods de Hylex...
 Search texture packs ¦ Buscar pacotes de textura ¦ Buscar paquetes de texturas
@@ -268,7 +283,7 @@ Most followed ¦ Mais seguidos ¦ Más seguidos
 Best match ¦ Mais relevantes ¦ Más relevantes
 Only packs that work in Eaglercraft are shown: ¦ Só aparecem pacotes que funcionam no Eaglercraft: ¦ Solo se muestran paquetes que funcionan en Eaglercraft:
 each one is made for the version you pick, and packs that need OptiFine, shaders, connected textures, custom models or mods are left out. Packs and downloads come straight from ¦ cada um é feito para a versão que você escolhe, e pacotes que precisam de OptiFine, shaders, texturas conectadas, modelos personalizados ou mods ficam de fora. Os pacotes e downloads vêm direto do ¦ cada uno está hecho para la versión que elijas, y se dejan fuera los paquetes que necesitan OptiFine, shaders, texturas conectadas, modelos personalizados o mods. Los paquetes y descargas vienen directo de
-. CoalLauncher doesn't host or change them. To use one: download the .zip, then in Eaglercraft open Options, Resource Packs (Texture Packs on Beta and older), and add it. ¦ . O CoalLauncher não hospeda nem altera os pacotes. Para usar um: baixe o .zip, depois no Eaglercraft abra Opções, Pacotes de recursos (Pacotes de textura no Beta e anteriores), e adicione. ¦ . CoalLauncher no los aloja ni los cambia. Para usar uno: descarga el .zip, luego en Eaglercraft abre Opciones, Paquetes de recursos (Paquetes de texturas en Beta y anteriores), y añádelo.
+. SwordLauncher doesn't host or change them. To use one: download the .zip, then in Eaglercraft open Options, Resource Packs (Texture Packs on Beta and older), and add it. ¦ . O SwordLauncher não hospeda nem altera os pacotes. Para usar um: baixe o .zip, depois no Eaglercraft abra Opções, Pacotes de recursos (Pacotes de textura no Beta e anteriores), e adicione. ¦ . SwordLauncher no los aloja ni los cambia. Para usar uno: descarga el .zip, luego en Eaglercraft abre Opciones, Paquetes de recursos (Paquetes de texturas en Beta y anteriores), y añádelo.
 Loading texture packs from Modrinth... ¦ Carregando pacotes de textura do Modrinth... ¦ Cargando paquetes de texturas de Modrinth...
 Looking for more packs... ¦ Procurando mais pacotes... ¦ Buscando más paquetes...
 Load more ¦ Carregar mais ¦ Cargar más
@@ -351,7 +366,7 @@ Shared by ¦ Compartilhado por ¦ Compartido por
 Code copied. In the game: Multiplayer › Direct Connect › Join Shared World ¦ Código copiado. No jogo: Multiplayer › Conexão direta › Entrar em mundo compartilhado ¦ Código copiado. En el juego: Multijugador › Conexión directa › Unirse a mundo compartido
 Join worlds other players opened to LAN ¦ Entre em mundos que outros jogadores abriram na LAN ¦ Entra a mundos que otros jugadores abrieron en LAN
 Sign in to add friends ¦ Entre para adicionar amigos ¦ Inicia sesión para agregar amigos
-Friends use your CoalLauncher account, so they can find you on any device. Only your friends see when you're online. ¦ Os amigos usam sua conta do CoalLauncher, então eles te acham em qualquer aparelho. Só seus amigos veem quando você está online. ¦ Los amigos usan tu cuenta de CoalLauncher, así que te encuentran en cualquier dispositivo. Solo tus amigos ven cuándo estás en línea.
+Friends use your SwordLauncher account, so they can find you on any device. Only your friends see when you're online. ¦ Os amigos usam sua conta do SwordLauncher, então eles te acham em qualquer aparelho. Só seus amigos veem quando você está online. ¦ Los amigos usan tu cuenta de SwordLauncher, así que te encuentran en cualquier dispositivo. Solo tus amigos ven cuándo estás en línea.
 Sign in ¦ Entrar ¦ Iniciar sesión
 Friend requests ¦ Pedidos de amizade ¦ Solicitudes de amistad
 Your friends ¦ Seus amigos ¦ Tus amigos
@@ -388,7 +403,7 @@ Cancel ¦ Cancelar ¦ Cancelar
 You won't see each other's status or send messages any more. You can add them again later. ¦ Vocês não vão mais ver o status um do outro nem trocar mensagens. Dá para adicionar de novo depois. ¦ Ya no verán el estado del otro ni podrán enviarse mensajes. Puedes agregarlo de nuevo más tarde.
 See which friends are online, what they're playing, and send them messages. ¦ Veja quais amigos estão online, o que estão jogando, e mande mensagens. ¦ Mira qué amigos están en línea, a qué juegan, y envíales mensajes.
 Friends, online status and messages ¦ Amigos, status online e mensagens ¦ Amigos, estado en línea y mensajes
-Pick a skin once and CoalLauncher puts it in every client that supports skins. In the game it shows up as ¦ Escolha uma skin uma vez e o CoalLauncher coloca em todos os clients que aceitam skins. No jogo ela aparece como ¦ Elige una skin una vez y CoalLauncher la pone en todos los clientes que admiten skins. En el juego aparece como
+Pick a skin once and SwordLauncher puts it in every client that supports skins. In the game it shows up as ¦ Escolha uma skin uma vez e o SwordLauncher coloca em todos os clients que aceitam skins. No jogo ela aparece como ¦ Elige una skin una vez y SwordLauncher la pone en todos los clientes que admiten skins. En el juego aparece como
 in Edit Profile. ¦ em Editar perfil. ¦ en Editar perfil.
 Your skin ¦ Sua skin ¦ Tu skin
 No skin picked yet ¦ Nenhuma skin escolhida ainda ¦ Ninguna skin elegida todavía
@@ -407,7 +422,7 @@ Signed in? Your skin follows you to your other devices. ¦ Conectado? Sua skin v
 On servers, other players see your skin if the server supports Eaglercraft skins. ¦ Nos servidores, outros jogadores veem sua skin se o servidor aceitar skins do Eaglercraft. ¦ En los servidores, otros jugadores ven tu skin si el servidor admite skins de Eaglercraft.
 Starter skins ¦ Skins iniciais ¦ Skins iniciales
 Pick one to start with. Or upload your own: any 64x64 or 64x32 skin works. ¦ Escolha uma para começar. Ou envie a sua: qualquer skin 64x64 ou 64x32 serve. ¦ Elige una para empezar. O sube la tuya: sirve cualquier skin de 64x64 o 64x32.
-CoalLauncher skins ¦ Skins do CoalLauncher ¦ Skins de CoalLauncher
+SwordLauncher skins ¦ Skins do SwordLauncher ¦ Skins de SwordLauncher
 50 skins drawn for this site, from knights and ninjas to a capoeira player and a gaúcho. ¦ 50 skins desenhadas para este site, de cavaleiros e ninjas a um capoeirista e um gaúcho. ¦ 50 skins dibujadas para este sitio, desde caballeros y ninjas hasta un capoeirista y un gaucho.
 Where your skin shows up ¦ Onde sua skin aparece ¦ Dónde aparece tu skin
 These keep skins in their own way. Use Add Skin inside the game; you can download your skin above to upload it there. ¦ Estes guardam skins do jeito deles. Use Adicionar skin dentro do jogo; você pode baixar sua skin acima para enviar lá. ¦ Estos guardan las skins a su manera. Usa Añadir skin dentro del juego; puedes descargar tu skin arriba para subirla allí.
@@ -476,21 +491,21 @@ Clown ¦ Palhaço ¦ Payaso
 Superhero ¦ Super-herói ¦ Superhéroe
 Mail carrier ¦ Carteira ¦ Cartera
 Worlds ¦ Mundos ¦ Mundos
-Back up your singleplayer worlds to your CoalLauncher account, then get them back on any device, or after clearing your browser. ¦ Faça backup dos seus mundos singleplayer na sua conta do CoalLauncher e recupere em qualquer aparelho, ou depois de limpar o navegador. ¦ Respalda tus mundos de un jugador en tu cuenta de CoalLauncher y recupéralos en cualquier dispositivo, o después de borrar el navegador.
+Back up your singleplayer worlds to your SwordLauncher account, then get them back on any device, or after clearing your browser. ¦ Faça backup dos seus mundos singleplayer na sua conta do SwordLauncher e recupere em qualquer aparelho, ou depois de limpar o navegador. ¦ Respalda tus mundos de un jugador en tu cuenta de SwordLauncher y recupéralos en cualquier dispositivo, o después de borrar el navegador.
 On this device ¦ Neste aparelho ¦ En este dispositivo
-No singleplayer worlds here yet. Make one in any version that runs in CoalLauncher and it shows up here. ¦ Nenhum mundo singleplayer aqui ainda. Crie um em qualquer versão que roda no CoalLauncher e ele aparece aqui. ¦ Ningún mundo de un jugador aquí todavía. Crea uno en cualquier versión que funcione en CoalLauncher y aparecerá aquí.
+No singleplayer worlds here yet. Make one in any version that runs in SwordLauncher and it shows up here. ¦ Nenhum mundo singleplayer aqui ainda. Crie um em qualquer versão que roda no SwordLauncher e ele aparece aqui. ¦ Ningún mundo de un jugador aquí todavía. Crea uno en cualquier versión que funcione en SwordLauncher y aparecerá aquí.
 Close any game tab before backing up or restoring. Worlds from clients that open on eaglercraft.com or another site are saved there, so they don't show up here. ¦ Feche as abas de jogo antes de fazer ou restaurar um backup. Mundos de clients que abrem no eaglercraft.com ou em outro site ficam salvos lá, então não aparecem aqui. ¦ Cierra las pestañas de juego antes de respaldar o restaurar. Los mundos de clientes que se abren en eaglercraft.com u otro sitio se guardan allí, así que no aparecen aquí.
 Why? ¦ Por quê? ¦ ¿Por qué?
-Your browser keeps each website's saves separate. This page can see the worlds of every client that runs inside CoalLauncher on ¦ Seu navegador guarda os saves de cada site separados. Esta página vê os mundos de todos os clients que rodam dentro do CoalLauncher em ¦ Tu navegador guarda por separado los datos de cada sitio. Esta página ve los mundos de todos los clientes que funcionan dentro de CoalLauncher en
+Your browser keeps each website's saves separate. This page can see the worlds of every client that runs inside SwordLauncher on ¦ Seu navegador guarda os saves de cada site separados. Esta página vê os mundos de todos os clients que rodam dentro do SwordLauncher em ¦ Tu navegador guarda por separado los datos de cada sitio. Esta página ve los mundos de todos los clientes que funcionan dentro de SwordLauncher en
 . Worlds on another website are separate too, and a cloud backup is the easy way to move them over. ¦ . Mundos de outro site também ficam separados, e um backup na nuvem é o jeito fácil de passar eles para cá. ¦ . Los mundos de otro sitio también están separados, y una copia en la nube es la forma fácil de pasarlos.
 In your account ¦ Na sua conta ¦ En tu cuenta
 Checking your account... ¦ Verificando sua conta... ¦ Comprobando tu cuenta...
 Back up any world in one click ¦ Backup de qualquer mundo com um clique ¦ Respalda cualquier mundo con un clic
 Get it back on any computer or Chromebook ¦ Recupere em qualquer computador ou Chromebook ¦ Recupéralo en cualquier computadora o Chromebook
-Free, saved in your CoalLauncher account ¦ Grátis, salvo na sua conta do CoalLauncher ¦ Gratis, guardado en tu cuenta de CoalLauncher
+Free, saved in your SwordLauncher account ¦ Grátis, salvo na sua conta do SwordLauncher ¦ Gratis, guardado en tu cuenta de SwordLauncher
 The same account as your friends and servers ¦ A mesma conta dos seus amigos e servidores ¦ La misma cuenta que tus amigos y servidores
 No backups yet. Click Back up next to a world. ¦ Nenhum backup ainda. Clique em Fazer backup ao lado de um mundo. ¦ Ninguna copia todavía. Pulsa Respaldar junto a un mundo.
-Backups are kept in your CoalLauncher account, up to 60 MB each. The newest 3 backups of each world are kept, and 60 in all. ¦ Os backups ficam na sua conta do CoalLauncher, até 60 MB cada. Ficam os 3 backups mais novos de cada mundo, e 60 no total. ¦ Las copias se guardan en tu cuenta de CoalLauncher, hasta 60 MB cada una. Se guardan las 3 copias más nuevas de cada mundo, y 60 en total.
+Backups are kept in your SwordLauncher account, up to 60 MB each. The newest 3 backups of each world are kept, and 60 in all. ¦ Os backups ficam na sua conta do SwordLauncher, até 60 MB cada. Ficam os 3 backups mais novos de cada mundo, e 60 no total. ¦ Las copias se guardan en tu cuenta de SwordLauncher, hasta 60 MB cada una. Se guardan las 3 copias más nuevas de cada mundo, y 60 en total.
 Restore from a file ¦ Restaurar de um arquivo ¦ Restaurar desde un archivo
 Back up ¦ Fazer backup ¦ Respaldar
 Backed up ¦ Backup feito ¦ Respaldado
@@ -502,10 +517,10 @@ Loading your backups... ¦ Carregando seus backups... ¦ Cargando tus copias...
 Sign in to back up your worlds ¦ Entre para fazer backup dos seus mundos ¦ Inicia sesión para respaldar tus mundos
 Sign in to back up worlds to your account. Or use File to save one on this device. ¦ Entre para fazer backup dos mundos na sua conta. Ou use Arquivo para salvar um neste aparelho. ¦ Inicia sesión para respaldar mundos en tu cuenta. O usa Archivo para guardar uno en este dispositivo.
 Cloud backups aren't available ¦ Backups na nuvem não estão disponíveis ¦ Las copias en la nube no están disponibles
-Sign-in is turned off on this copy of CoalLauncher. You can still save worlds as files. ¦ O login está desligado nesta cópia do CoalLauncher. Você ainda pode salvar mundos como arquivos. ¦ El inicio de sesión está desactivado en esta copia de CoalLauncher. Aún puedes guardar mundos como archivos.
+Sign-in is turned off on this copy of SwordLauncher. You can still save worlds as files. ¦ O login está desligado nesta cópia do SwordLauncher. Você ainda pode salvar mundos como arquivos. ¦ El inicio de sesión está desactivado en esta copia de SwordLauncher. Aún puedes guardar mundos como archivos.
 If you use an ad blocker, turn it off for this site and reload. You can still save worlds as files. ¦ Se você usa bloqueador de anúncios, desligue para este site e recarregue. Você ainda pode salvar mundos como arquivos. ¦ Si usas un bloqueador de anuncios, desactívalo para este sitio y recarga. Aún puedes guardar mundos como archivos.
 That backup isn't there any more. ¦ Esse backup não está mais lá. ¦ Esa copia ya no está.
-That isn't a CoalLauncher world backup. ¦ Isso não é um backup de mundo do CoalLauncher. ¦ Eso no es una copia de mundo de CoalLauncher.
+That isn't a SwordLauncher world backup. ¦ Isso não é um backup de mundo do SwordLauncher. ¦ Eso no es una copia de mundo de SwordLauncher.
 That world is empty. ¦ Esse mundo está vazio. ¦ Ese mundo está vacío.
 That world isn't on this device any more. ¦ Esse mundo não está mais neste aparelho. ¦ Ese mundo ya no está en este dispositivo.
 Back up singleplayer worlds to your account ¦ Faça backup dos mundos singleplayer na sua conta ¦ Respalda los mundos de un jugador en tu cuenta
@@ -631,15 +646,15 @@ Advancements ¦ Progressos ¦ Progresos
 Reset to defaults ¦ Voltar ao padrão ¦ Restablecer
 Game settings saved ¦ Configurações do jogo salvas ¦ Ajustes del juego guardados
 Game settings reset ¦ Configurações do jogo restauradas ¦ Ajustes del juego restablecidos
-CoalLauncher gathers every Eaglercraft version and client in one place, and they all run right here in the launcher. It used to be called Blocário. ¦ O CoalLauncher reúne todas as versões e clients de Eaglercraft num lugar só, e todos rodam aqui no launcher. Ele se chamava Blocário. ¦ CoalLauncher reúne todas las versiones y clientes de Eaglercraft en un solo lugar, y todos funcionan aquí en el launcher. Antes se llamaba Blocário.
-Eaglercraft is a fan-made port of Minecraft Java Edition that runs in a web browser, so you can play singleplayer and join Eaglercraft servers for free, with no download. CoalLauncher collects every Eaglercraft version and client in one place. ¦ Eaglercraft é uma versão do Minecraft Java Edition feita por fãs que roda no navegador, então você joga singleplayer e entra em servidores de Eaglercraft de graça, sem baixar nada. O CoalLauncher junta todas as versões e clients de Eaglercraft num lugar só. ¦ Eaglercraft es una versión de Minecraft Java Edition hecha por fans que funciona en el navegador, así que puedes jugar solo y entrar a servidores de Eaglercraft gratis, sin descargar nada. CoalLauncher reúne todas las versiones y clientes de Eaglercraft en un solo lugar.
+SwordLauncher gathers every Eaglercraft version and client in one place, and they all run right here in the launcher. It used to be called Blocário. ¦ O SwordLauncher reúne todas as versões e clients de Eaglercraft num lugar só, e todos rodam aqui no launcher. Ele se chamava Blocário. ¦ SwordLauncher reúne todas las versiones y clientes de Eaglercraft en un solo lugar, y todos funcionan aquí en el launcher. Antes se llamaba Blocário.
+Eaglercraft is a fan-made port of Minecraft Java Edition that runs in a web browser, so you can play singleplayer and join Eaglercraft servers for free, with no download. SwordLauncher collects every Eaglercraft version and client in one place. ¦ Eaglercraft é uma versão do Minecraft Java Edition feita por fãs que roda no navegador, então você joga singleplayer e entra em servidores de Eaglercraft de graça, sem baixar nada. O SwordLauncher junta todas as versões e clients de Eaglercraft num lugar só. ¦ Eaglercraft es una versión de Minecraft Java Edition hecha por fans que funciona en el navegador, así que puedes jugar solo y entrar a servidores de Eaglercraft gratis, sin descargar nada. SwordLauncher reúne todas las versiones y clientes de Eaglercraft en un solo lugar.
 Does it work on a Chromebook? ¦ Funciona no Chromebook? ¦ ¿Funciona en un Chromebook?
 Yes. Everything runs in the browser, so it works on Chromebooks, Windows, Mac, Linux and most phones and tablets. If a WASM build won't start, use the JS build. ¦ Sim. Tudo roda no navegador, então funciona em Chromebooks, Windows, Mac, Linux e na maioria dos celulares e tablets. Se um build WASM não abrir, use o build JS. ¦ Sí. Todo funciona en el navegador, así que va en Chromebooks, Windows, Mac, Linux y la mayoría de móviles y tabletas. Si un build WASM no arranca, usa el build JS.
 WASM or JS? ¦ WASM ou JS? ¦ ¿WASM o JS?
 WASM builds run faster on recent Chrome, Edge and Firefox. If one shows a blank screen or won't start, try the JS build of the same version, which works on more browsers. ¦ Builds WASM rodam mais rápido no Chrome, Edge e Firefox recentes. Se um mostrar tela em branco ou não abrir, tente o build JS da mesma versão, que funciona em mais navegadores. ¦ Los builds WASM van más rápido en Chrome, Edge y Firefox recientes. Si uno muestra pantalla en blanco o no arranca, prueba el build JS de la misma versión, que funciona en más navegadores.
 Playing offline ¦ Jogar offline ¦ Jugar sin conexión
 Press ¦ Clique em ¦ Pulsa
-at the top of any page to install CoalLauncher as an app. It opens in its own window, and every version you play is saved on your device, so it works without the internet next time. Servers, Discover, friends and sign-in still need the internet. ¦ no topo de qualquer página para instalar o CoalLauncher como app. Ele abre em uma janela própria, e toda versão que você joga fica salva no aparelho, então funciona sem internet na próxima vez. Servidores, Descobrir, amigos e login ainda precisam de internet. ¦ arriba en cualquier página para instalar CoalLauncher como app. Se abre en su propia ventana, y cada versión que juegas se guarda en el dispositivo, así que funciona sin internet la próxima vez. Servidores, Descubrir, amigos e inicio de sesión siguen necesitando internet.
+at the top of any page to install SwordLauncher as an app. It opens in its own window, and every version you play is saved on your device, so it works without the internet next time. Servers, Discover, friends and sign-in still need the internet. ¦ no topo de qualquer página para instalar o SwordLauncher como app. Ele abre em uma janela própria, e toda versão que você joga fica salva no aparelho, então funciona sem internet na próxima vez. Servidores, Descobrir, amigos e login ainda precisam de internet. ¦ arriba en cualquier página para instalar SwordLauncher como app. Se abre en su propia ventana, y cada versión que juegas se guarda en el dispositivo, así que funciona sin internet la próxima vez. Servidores, Descubrir, amigos e inicio de sesión siguen necesitando internet.
 Your worlds ¦ Seus mundos ¦ Tus mundos
 Singleplayer worlds are saved by your browser for this site. Clearing the site's data deletes them, so back up worlds first on the ¦ Os mundos singleplayer ficam salvos pelo navegador para este site. Limpar os dados do site apaga eles, então faça backup antes na página ¦ Los mundos de un jugador los guarda tu navegador para este sitio. Borrar los datos del sitio los elimina, así que respalda primero en la página
 page (to your account, or as a file). ¦ (na sua conta, ou como arquivo). ¦ (en tu cuenta, o como archivo).
@@ -665,16 +680,16 @@ was created by Markus Persson and is developed by Mojang Studios. Music and soun
 by lax1dude with ayunami2000; the 1.12.2 port by PeytonPlayz585. The clients, older versions and the rest of the list were made by people in the Eaglercraft community: each one's credit goes to whoever made it. ¦ de lax1dude com ayunami2000; a versão 1.12.2 de PeytonPlayz585. Os clients, as versões antigas e o resto da lista foram feitos por pessoas da comunidade Eaglercraft: o crédito de cada um é de quem fez. ¦ de lax1dude con ayunami2000; la versión 1.12.2 de PeytonPlayz585. Los clientes, las versiones antiguas y el resto de la lista los hizo gente de la comunidad de Eaglercraft: el crédito de cada uno es de quien lo hizo.
 The launcher ¦ O launcher ¦ El launcher
 is built on ¦ é feito a partir do ¦ está hecho a partir de
-by the Eaglercraft Launchers team, used with permission. Fonts: Outfit and Silkscreen. TeaVM by Alexey Andreev turns the game's Java code into JavaScript and WebAssembly. ¦ da equipe Eaglercraft Launchers, usado com permissão. Fontes: Outfit e Silkscreen. O TeaVM, de Alexey Andreev, transforma o código Java do jogo em JavaScript e WebAssembly. ¦ del equipo Eaglercraft Launchers, usado con permiso. Fuentes: Outfit y Silkscreen. TeaVM, de Alexey Andreev, convierte el código Java del juego en JavaScript y WebAssembly.
+by the Eaglercraft Launchers team, used with permission. Fonts: Satoshi and a pixel font. TeaVM by Alexey Andreev turns the game's Java code into JavaScript and WebAssembly. ¦ da equipe Eaglercraft Launchers, usado com permissão. Fontes: Satoshi e uma fonte pixel. O TeaVM, de Alexey Andreev, transforma o código Java do jogo em JavaScript e WebAssembly. ¦ del equipo Eaglercraft Launchers, usado con permiso. Fuentes: Satoshi y una fuente pixel. TeaVM, de Alexey Andreev, convierte el código Java del juego en JavaScript y WebAssembly.
 (site, accounts, friends, servers and backups) by ¦ (site, contas, amigos, servidores e backups) por ¦ (sitio, cuentas, amigos, servidores y copias) por
 . The code is on ¦ . O código está no ¦ . El código está en
-CoalLauncher is a fan-made page. Not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB. ¦ O CoalLauncher é uma página feita por fã. Sem ligação com a Mojang ou a Microsoft. Minecraft é marca registrada da Mojang Synergies AB. ¦ CoalLauncher es una página hecha por fans. Sin relación con Mojang ni Microsoft. Minecraft es una marca registrada de Mojang Synergies AB.
-CoalLauncher is a fan-made site. Not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB. ¦ O CoalLauncher é um site feito por fã. Sem ligação com a Mojang ou a Microsoft. Minecraft é marca registrada da Mojang Synergies AB. ¦ CoalLauncher es un sitio hecho por fans. Sin relación con Mojang ni Microsoft. Minecraft es una marca registrada de Mojang Synergies AB.
+SwordLauncher is a fan-made page. Not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB. ¦ O SwordLauncher é uma página feita por fã. Sem ligação com a Mojang ou a Microsoft. Minecraft é marca registrada da Mojang Synergies AB. ¦ SwordLauncher es una página hecha por fans. Sin relación con Mojang ni Microsoft. Minecraft es una marca registrada de Mojang Synergies AB.
+SwordLauncher is a fan-made site. Not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB. ¦ O SwordLauncher é um site feito por fã. Sem ligação com a Mojang ou a Microsoft. Minecraft é marca registrada da Mojang Synergies AB. ¦ SwordLauncher es un sitio hecho por fans. Sin relación con Mojang ni Microsoft. Minecraft es una marca registrada de Mojang Synergies AB.
 Blank screens, offline play, where worlds are saved ¦ Tela em branco, jogar offline, onde ficam os mundos ¦ Pantalla en blanco, jugar sin conexión, dónde se guardan los mundos
 Terms of use ¦ Termos de uso ¦ Términos de uso
-Last updated: December 14, 2026. By using CoalLauncher you agree to these rules. They are simple, and they apply to everyone. ¦ Última atualização: 14 de dezembro de 2026. Ao usar o CoalLauncher você concorda com estas regras. Elas são simples e valem para todo mundo. ¦ Última actualización: 14 de diciembre de 2026. Al usar CoalLauncher aceptas estas reglas. Son sencillas y valen para todos.
-What CoalLauncher is ¦ O que é o CoalLauncher ¦ Qué es CoalLauncher
-CoalLauncher brings together community-made versions of Minecraft (such as Eaglercraft) that you can play in your browser for free. It is not affiliated with Mojang or Microsoft, and it doesn't sell anything inside the games. ¦ O CoalLauncher reúne versões de Minecraft feitas pela comunidade (como o Eaglercraft) para jogar no navegador de graça. Ele não tem ligação com a Mojang nem com a Microsoft, e não vende nada dentro dos jogos. ¦ CoalLauncher reúne versiones de Minecraft hechas por la comunidad (como Eaglercraft) para jugar gratis en el navegador. No está afiliado a Mojang ni a Microsoft, y no vende nada dentro de los juegos.
+Last updated: December 14, 2026. By using SwordLauncher you agree to these rules. They are simple, and they apply to everyone. ¦ Última atualização: 14 de dezembro de 2026. Ao usar o SwordLauncher você concorda com estas regras. Elas são simples e valem para todo mundo. ¦ Última actualización: 14 de diciembre de 2026. Al usar SwordLauncher aceptas estas reglas. Son sencillas y valen para todos.
+What SwordLauncher is ¦ O que é o SwordLauncher ¦ Qué es SwordLauncher
+SwordLauncher brings together community-made versions of Minecraft (such as Eaglercraft) that you can play in your browser for free. It is not affiliated with Mojang or Microsoft, and it doesn't sell anything inside the games. ¦ O SwordLauncher reúne versões de Minecraft feitas pela comunidade (como o Eaglercraft) para jogar no navegador de graça. Ele não tem ligação com a Mojang nem com a Microsoft, e não vende nada dentro dos jogos. ¦ SwordLauncher reúne versiones de Minecraft hechas por la comunidad (como Eaglercraft) para jugar gratis en el navegador. No está afiliado a Mojang ni a Microsoft, y no vende nada dentro de los juegos.
 Pick a player name that doesn't offend anyone and doesn't pretend to be someone else. ¦ Escolha um nome de jogador que não ofenda ninguém e não se passe por outra pessoa. ¦ Elige un nombre de jugador que no ofenda a nadie y no se haga pasar por otra persona.
 You look after your password. If you think someone got into your account, change your password or contact us. ¦ Você cuida da sua senha. Se achar que alguém entrou na sua conta, troque a senha ou fale com a gente. ¦ Tú cuidas tu contraseña. Si crees que alguien entró a tu cuenta, cambia la contraseña o contáctanos.
 If you are under 18, use the site with your parents' or guardians' knowledge. ¦ Se você tem menos de 18 anos, use o site com o conhecimento dos seus pais ou responsáveis. ¦ Si tienes menos de 18 años, usa el sitio con el conocimiento de tus padres o tutores.
@@ -682,7 +697,7 @@ Servers, open worlds and messages ¦ Servidores, mundos abertos e mensagens ¦ S
 Only share servers and worlds that are yours or that you have permission to share. ¦ Só divulgue servidores e mundos que são seus ou que você tem permissão para divulgar. ¦ Comparte solo servidores y mundos que sean tuyos o que tengas permiso para compartir.
 Don't post inappropriate content, scams, dangerous links or insults, and don't use messages to harass anyone. ¦ Não publique conteúdo impróprio, golpes, links perigosos ou ofensas, e não use as mensagens para assediar ninguém. ¦ No publiques contenido inapropiado, estafas, enlaces peligrosos ni insultos, y no uses los mensajes para acosar a nadie.
 We may remove listings and accounts that break these rules, without notice. ¦ Podemos remover anúncios e contas que quebrem estas regras, sem aviso. ¦ Podemos quitar publicaciones y cuentas que rompan estas reglas, sin aviso.
-The servers and worlds on the lists belong to other people: CoalLauncher doesn't control what happens inside them. ¦ Os servidores e mundos das listas são de outras pessoas: o CoalLauncher não controla o que acontece dentro deles. ¦ Los servidores y mundos de las listas son de otras personas: CoalLauncher no controla lo que pasa dentro de ellos.
+The servers and worlds on the lists belong to other people: SwordLauncher doesn't control what happens inside them. ¦ Os servidores e mundos das listas são de outras pessoas: o SwordLauncher não controla o que acontece dentro deles. ¦ Los servidores y mundos de las listas son de otras personas: SwordLauncher no controla lo que pasa dentro de ellos.
 The games ¦ Os jogos ¦ Los juegos
 The games are offered as they are, with no promise that they work on every device or that worlds will never be lost. Back up the worlds that matter to you (World backups saves them to your account). ¦ Os jogos são oferecidos como estão, sem garantia de que funcionem em todo aparelho ou de que os mundos nunca se percam. Faça backup dos mundos que importam para você (Backups de mundos salva eles na sua conta). ¦ Los juegos se ofrecen tal como están, sin garantía de que funcionen en todos los dispositivos ni de que los mundos nunca se pierdan. Respalda los mundos que te importan (Copias de mundos los guarda en tu cuenta).
 Content from other people ¦ Conteúdo de outras pessoas ¦ Contenido de otras personas
@@ -737,7 +752,7 @@ Create an account ¦ Criar uma conta ¦ Crear una cuenta
 Create your account ¦ Crie sua conta ¦ Crea tu cuenta
 Already have an account? ¦ Já tem uma conta? ¦ ¿Ya tienes una cuenta?
 New here? ¦ Novo por aqui? ¦ ¿Eres nuevo?
-Welcome to CoalLauncher ¦ Bem-vindo ao CoalLauncher ¦ Bienvenido a CoalLauncher
+Welcome to SwordLauncher ¦ Bem-vindo ao SwordLauncher ¦ Bienvenido a SwordLauncher
 Signed in ¦ Conectado ¦ Sesión iniciada
 Signed in as ¦ Conectado como ¦ Sesión iniciada como
 Sign in first. ¦ Entre primeiro. ¦ Inicia sesión primero.
@@ -757,7 +772,7 @@ That didn't work. Try again. ¦ Não funcionou. Tente de novo. ¦ No funcionó. 
 Try again ¦ Tentar de novo ¦ Intentar de nuevo
 Couldn't copy. Select the text and copy it yourself ¦ Não deu para copiar. Selecione o texto e copie você mesmo ¦ No se pudo copiar. Selecciona el texto y cópialo tú
 Unknown browser ¦ Navegador desconhecido ¦ Navegador desconocido
-Latest changes to CoalLauncher ¦ Últimas mudanças no CoalLauncher ¦ Últimos cambios en CoalLauncher
+Latest changes to SwordLauncher ¦ Últimas mudanças no SwordLauncher ¦ Últimos cambios en SwordLauncher
 Tell us when something's broken ¦ Avise quando algo estiver quebrado ¦ Avísanos cuando algo esté roto
 Every version and client ¦ Todas as versões e clients ¦ Todas las versiones y clientes
 Versions and clients ¦ Versões e clients ¦ Versiones y clientes
@@ -770,7 +785,7 @@ Games open inside the launcher ¦ Os jogos abrem dentro do launcher ¦ Los juego
 Blocário is now CoalLauncher: a new launcher look, with every version and client on the Versions page. ¦ O Blocário agora é o CoalLauncher: um visual novo de launcher, com todas as versões e clients na página Versões. ¦ Blocário ahora es CoalLauncher: un nuevo aspecto de launcher, con todas las versiones y clientes en la página Versiones.
 New: Eaglercraft 26.4 is the main version, and 11 more versions arrived, like 1.19.4, 1.21.11 and Pocket Edition. ¦ Novo: o Eaglercraft 26.4 é a versão principal, e chegaram mais 11 versões, como 1.19.4, 1.21.11 e Pocket Edition. ¦ Nuevo: Eaglercraft 26.4 es la versión principal, y llegaron 11 versiones más, como 1.19.4, 1.21.11 y Pocket Edition.
 World backups now keep each world on its own: back up and restore one world at a time on the Worlds page. ¦ Os backups de mundos agora guardam cada mundo separado: faça backup e restaure um mundo por vez na página Mundos. ¦ Las copias de mundos ahora guardan cada mundo por separado: respalda y restaura un mundo a la vez en la página Mundos.
-CoalLauncher is already installed. Open it from your apps ¦ O CoalLauncher já está instalado. Abra pelos seus apps ¦ CoalLauncher ya está instalado. Ábrelo desde tus apps
+SwordLauncher is already installed. Open it from your apps ¦ O SwordLauncher já está instalado. Abra pelos seus apps ¦ SwordLauncher ya está instalado. Ábrelo desde tus apps
 This browser can't install apps. Open the site in Chrome or Edge to install it ¦ Este navegador não instala apps. Abra o site no Chrome ou no Edge para instalar ¦ Este navegador no puede instalar apps. Abre el sitio en Chrome o Edge para instalarlo
 Use the install icon in the address bar, or the browser menu's Install option. If your browser has neither, open the site in Chrome or Edge ¦ Use o ícone de instalar na barra de endereço, ou a opção Instalar do menu do navegador. Se o seu navegador não tiver nenhum dos dois, abra o site no Chrome ou no Edge ¦ Usa el icono de instalar en la barra de direcciones, o la opción Instalar del menú del navegador. Si tu navegador no tiene ninguno, abre el sitio en Chrome o Edge
 In Safari, open the File menu and pick Add to Dock ¦ No Safari, abra o menu Arquivo e escolha Adicionar ao Dock ¦ En Safari, abre el menú Archivo y elige Añadir al Dock
@@ -784,21 +799,21 @@ EaglercraftX 1.8.8, Eaglercraft 26.x and their clients ¦ EaglercraftX 1.8.8, Ea
 clients are coming soon ¦ clients chegam em breve ¦ clientes llegan pronto
 clients on this site ¦ clients neste site ¦ clientes en este sitio
 Go to ¦ Ir para ¦ Ir a
-Friends · CoalLauncher ¦ Amigos · CoalLauncher ¦ Amigos · CoalLauncher
-Settings · CoalLauncher ¦ Configurações · CoalLauncher ¦ Ajustes · CoalLauncher
-Servers · CoalLauncher ¦ Servidores · CoalLauncher ¦ Servidores · CoalLauncher
-Open worlds · CoalLauncher ¦ Mundos abertos · CoalLauncher ¦ Mundos abiertos · CoalLauncher
-Play · CoalLauncher ¦ Jogar · CoalLauncher ¦ Jugar · CoalLauncher
-Play stats · CoalLauncher ¦ Estatísticas · CoalLauncher ¦ Estadísticas · CoalLauncher
-Terms of Use · CoalLauncher ¦ Termos de uso · CoalLauncher ¦ Términos de uso · CoalLauncher
-Privacy Policy · CoalLauncher ¦ Política de privacidade · CoalLauncher ¦ Política de privacidad · CoalLauncher
-CoalLauncher: Play Eaglercraft Free in Your Browser ¦ CoalLauncher: jogue Eaglercraft grátis no navegador ¦ CoalLauncher: juega Eaglercraft gratis en tu navegador
-All Eaglercraft Versions: 26.4, 1.21.11, 1.12.2, 1.8.8 and More · CoalLauncher ¦ Todas as versões de Eaglercraft: 26.4, 1.21.11, 1.12.2, 1.8.8 e mais · CoalLauncher ¦ Todas las versiones de Eaglercraft: 26.4, 1.21.11, 1.12.2, 1.8.8 y más · CoalLauncher
-Eaglercraft Installations: Install Older Versions · CoalLauncher ¦ Instalações de Eaglercraft: instale versões antigas · CoalLauncher ¦ Instalaciones de Eaglercraft: instala versiones antiguas · CoalLauncher
-Eaglercraft Servers, Mods and Texture Packs · CoalLauncher ¦ Servidores, mods e pacotes de textura de Eaglercraft · CoalLauncher ¦ Servidores, mods y paquetes de texturas de Eaglercraft · CoalLauncher
-Eaglercraft Skins · CoalLauncher ¦ Skins de Eaglercraft · CoalLauncher ¦ Skins de Eaglercraft · CoalLauncher
-Back Up Eaglercraft Worlds · CoalLauncher ¦ Backup de mundos de Eaglercraft · CoalLauncher ¦ Copias de mundos de Eaglercraft · CoalLauncher
-About CoalLauncher: Eaglercraft Help and FAQ ¦ Sobre o CoalLauncher: ajuda e perguntas sobre Eaglercraft ¦ Acerca de CoalLauncher: ayuda y preguntas sobre Eaglercraft
+Friends · SwordLauncher ¦ Amigos · SwordLauncher ¦ Amigos · SwordLauncher
+Settings · SwordLauncher ¦ Configurações · SwordLauncher ¦ Ajustes · SwordLauncher
+Servers · SwordLauncher ¦ Servidores · SwordLauncher ¦ Servidores · SwordLauncher
+Open worlds · SwordLauncher ¦ Mundos abertos · SwordLauncher ¦ Mundos abiertos · SwordLauncher
+Play · SwordLauncher ¦ Jogar · SwordLauncher ¦ Jugar · SwordLauncher
+Play stats · SwordLauncher ¦ Estatísticas · SwordLauncher ¦ Estadísticas · SwordLauncher
+Terms of Use · SwordLauncher ¦ Termos de uso · SwordLauncher ¦ Términos de uso · SwordLauncher
+Privacy Policy · SwordLauncher ¦ Política de privacidade · SwordLauncher ¦ Política de privacidad · SwordLauncher
+SwordLauncher: Play Eaglercraft Free in Your Browser ¦ SwordLauncher: jogue Eaglercraft grátis no navegador ¦ SwordLauncher: juega Eaglercraft gratis en tu navegador
+All Eaglercraft Versions: 26.4, 1.21.11, 1.12.2, 1.8.8 and More · SwordLauncher ¦ Todas as versões de Eaglercraft: 26.4, 1.21.11, 1.12.2, 1.8.8 e mais · SwordLauncher ¦ Todas las versiones de Eaglercraft: 26.4, 1.21.11, 1.12.2, 1.8.8 y más · SwordLauncher
+Eaglercraft Installations: Install Older Versions · SwordLauncher ¦ Instalações de Eaglercraft: instale versões antigas · SwordLauncher ¦ Instalaciones de Eaglercraft: instala versiones antiguas · SwordLauncher
+Eaglercraft Servers, Mods and Texture Packs · SwordLauncher ¦ Servidores, mods e pacotes de textura de Eaglercraft · SwordLauncher ¦ Servidores, mods y paquetes de texturas de Eaglercraft · SwordLauncher
+Eaglercraft Skins · SwordLauncher ¦ Skins de Eaglercraft · SwordLauncher ¦ Skins de Eaglercraft · SwordLauncher
+Back Up Eaglercraft Worlds · SwordLauncher ¦ Backup de mundos de Eaglercraft · SwordLauncher ¦ Copias de mundos de Eaglercraft · SwordLauncher
+About SwordLauncher: Eaglercraft Help and FAQ ¦ Sobre o SwordLauncher: ajuda e perguntas sobre Eaglercraft ¦ Acerca de SwordLauncher: ayuda y preguntas sobre Eaglercraft
 `;
 var rows = [];
 T.split("\n").forEach(function (l) { var p = l.split(" ¦ "); if (p.length === 3) rows.push([p[0].trim(), p[1].trim(), p[2].trim()]); });

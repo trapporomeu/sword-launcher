@@ -1,4 +1,4 @@
-/* CoalLauncher game settings: one set of vanilla options (mouse, video, sound, keybinds) shared by every client.
+/* SwordLauncher game settings: one set of vanilla options (mouse, video, sound, keybinds) shared by every client.
    Every Java Minecraft version, from Classic to 26.x, keeps its options as "name:value" lines (options.txt).
    The clients here keep that text in one of two places on this site:
      - localStorage "<namespace>.g", base64 and usually gzipped (Eaglercraft 1.8.8, 1.12.2, 1.13, 1.14, 1.20, 26.x and their clients)

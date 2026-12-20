@@ -2,19 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=1"></script><script src="js/i18n.js?v=1"></script>
+<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Play · CoalLauncher</title>
+<title>Play · SwordLauncher</title>
 <!-- seo -->
 <meta name="robots" content="noindex">
-<link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/satoshi-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1b1816">
+<meta name="theme-color" content="#171b1f">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=53">
+<link rel="stylesheet" href="css/launcher.css?v=54">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 </head>
 <body data-page="play" data-bg="images/home-bg.png">
@@ -59,7 +58,7 @@
 </div>
 <script src="js/clients.js"></script>
 <script src="js/plays.js?v=4"></script>
-<script src="js/launcher.js?v=44"></script>
+<script src="js/launcher.js?v=45"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script src="js/client-sizes.js"></script>
 <script src="js/gameload.js?v=2"></script>
@@ -76,7 +75,7 @@ if (!hit){
   const {v, b} = hit;
   /* no game running in the box (coming soon / plays on eaglercraft.com): only the buttons that still make sense */
   const gameOff = () => { $("#gFull").hidden = $("#gKeys").hidden = $("#gReload").hidden = true; $("#gQuit").querySelector("span").textContent = "Back"; };
-  document.title = `${v.name} · CoalLauncher`;
+  document.title = `${v.name} · SwordLauncher`;
   $("#gTitle").textContent = v.name;
   $("#gSub").textContent = [b.ver, L.bName(b)].filter(Boolean).join(" · ") || "Runs in this launcher";
   if (v.icon || v.image){ $("#gIco").src = v.icon || v.image; $("#gIco").hidden = false; }
@@ -91,7 +90,7 @@ if (!hit){
     $("#gBar").hidden = true;
     location.replace(L_isoHref(b));
   } else if (b.local){
-    /* CoalLauncher loading screen while the game downloads and starts (js/gameload.js) */
+    /* SwordLauncher loading screen while the game downloads and starts (js/gameload.js) */
     L_countPlay(v, b);
     const frame = L_mountGame(wrap, {name: v.name, sub: L.bName(b), src});
     $("#gNew").href = "launch" + (join ? "?join=" + encodeURIComponent(join) : "") + "#" + buildSlug(v, b);

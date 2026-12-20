@@ -1,4 +1,4 @@
-/* CoalLauncher language: English by default, Português and Español picked in Settings.
+/* SwordLauncher language: English by default, Português and Español picked in Settings.
    The pages are written in English; this file swaps the text on screen (and tooltips, placeholders,
    the tab title and confirm/prompt boxes) for the chosen language, also for text added later.
    Names of versions, servers, mods and packs are left as they are. Strings live in js/i18n-strings.js. */
@@ -17,14 +17,16 @@
   if (lang === "en") return;
 
   var D = {}, RULES = [];
+  var DONE = Object.create(null);   /* finished translations: the patterns must not change them again ("Tipo de build") */
   var rows = window.I18N_STRINGS || [], col = lang === "pt" ? 1 : 2;
-  for (var i = 0; i < rows.length; i++) if (rows[i][col]) D[rows[i][0]] = rows[i][col];
+  for (var i = 0; i < rows.length; i++) if (rows[i][col]) { D[rows[i][0]] = rows[i][col]; DONE[rows[i][col]] = 1; }
   var rr = (window.I18N_RULES || []);
   for (var j = 0; j < rr.length; j++) RULES.push([rr[j][0], rr[j][col]]);
 
   /* one string: exact match, then a pattern, then piece by piece (" · " and sentences) */
   function one(s) {
     if (Object.prototype.hasOwnProperty.call(D, s)) return D[s];
+    if (DONE[s]) return null;
     for (var k = 0; k < RULES.length; k++) {
       var m = s.match(RULES[k][0]);
       if (m) { var f = RULES[k][1]; return typeof f === "function" ? f.apply(null, m.slice(1).map(function (x) { if (x === undefined) return ""; var y = one(x); return y == null ? x : y; }).concat([m])) : f; }

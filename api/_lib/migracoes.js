@@ -37,7 +37,7 @@ const COMANDOS = [
      expira_em   timestamptz not null
    )`,
   `create index if not exists mundos_expira on mundos (expira_em)`,
-  // v5: CoalLauncher world backups (one world per backup, with its name and version in meta)
+  // v5: SwordLauncher world backups (one world per backup, with its name and version in meta)
   `alter table saves add column if not exists meta text`
 ];
 

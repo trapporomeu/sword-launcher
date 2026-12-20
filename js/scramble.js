@@ -1,4 +1,4 @@
-/* Home page title "unscramble" intro (COALLAUNCHER and its tagline only).
+/* Home page title "unscramble" intro (SWORDLAUNCHER and its tagline only).
    The real words are always in the HTML (search engines and screen readers get them as-is);
    this only swaps letters for random ones for under half a second, then puts the real ones back.
    Only in the OLED theme. Skipped for reduced motion, performance (lite) mode, and crawlers. */

@@ -1,4 +1,4 @@
-/* CoalLauncher account: our own accounts (api/conta.js), with Google sign-in (api/google.js) or email + password.
+/* SwordLauncher account: our own accounts (api/conta.js), with Google sign-in (api/google.js) or email + password.
    Loaded by launcher.js on every page. Signed out, everything still works: settings stay in this browser.
    window.EAG_ACCOUNT keeps the shape the launcher pages expect:
      {enabled, ready, user: {uid, name, email, photo, google} | null, result, signIn(), signInRedirect(), signOut(), signOutNow()}

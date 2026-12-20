@@ -79,4 +79,4 @@ createServer(async (req, res) => {
     console.error(e);
     if (!res.headersSent) res.status(e.status || 500).json({ erro: e.message });
   }
-}).listen(PORTA, () => console.log(`CoalLauncher rodando em http://localhost:${PORTA}/`));
+}).listen(PORTA, () => console.log(`SwordLauncher rodando em http://localhost:${PORTA}/`));

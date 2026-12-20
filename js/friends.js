@@ -39,9 +39,9 @@
   };
   /* the number on the Friends button in the sidebar: new messages and friend requests */
   async function badge() {
-    const el = document.getElementById("frBadge"), a = window.EAG_ACCOUNT;
-    if (!el || !a || !a.user || document.hidden) { if (el && a && a.ready && !a.user) el.hidden = true; return; }
-    try { const d = await api("amigos"), n = (d.naoLidas || 0) + (d.pedidos || []).length; el.hidden = !n; el.textContent = n > 9 ? "9+" : n; } catch (e) {}
+    const els = document.querySelectorAll("[data-frbadge]"), a = window.EAG_ACCOUNT, show = n => els.forEach(el => { el.hidden = !n; el.textContent = n > 9 ? "9+" : n; });
+    if (!els.length || !a || !a.user || document.hidden) { if (a && a.ready && !a.user) show(0); return; }
+    try { const d = await api("amigos"), n = (d.naoLidas || 0) + (d.pedidos || []).length; show(n); } catch (e) {}
   }
   window.EAG_FRIENDS.badge = badge;
   document.addEventListener("eag-account", badge);

@@ -102,36 +102,60 @@ const ICON = {
   search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
   log:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m8 1.8V8h4.2zM7.5 11v2h9v-2zm0 4v2h9v-2zm0-8v2h5V7z"/></svg>',
   lan:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20m6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8M12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4M4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16M8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.3 6.7 8 8m4 12c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4m2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4m.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6m1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4z"/></svg>',
+  menu:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18v3H3zm0 5.5h18v3H3zM3 16h18v3H3z"/></svg>',
   dl:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13zM4 19h16v2H4z"/></svg>'
 };
-const cur = p => page === p ? ' aria-current="page"' : "";
+const cur = (...p) => p.includes(page) ? ' aria-current="page"' : "";
 const app = $(".app");
+/* the menu: every page by name, in three groups */
+const item = (href, icon, label, on, extra) => `<a class="sitem" href="${href}"${on || ""}${page === "play" ? ` title="${label}"` : ""}>${ICON[icon]}<span>${label}</span>${extra || ""}</a>`;
 app.insertAdjacentHTML("afterbegin", `
   <div class="bg" aria-hidden="true"><canvas id="bgA"></canvas><canvas id="bgB" style="opacity:0"></canvas></div>
-  <nav class="rail" aria-label="Launcher">
-    <a href="./" aria-label="CoalLauncher home"><img class="logo" src="images/logo.png" alt="CoalLauncher"></a>
-    <div class="rgroup"><a class="ibtn" href="settings#profile" aria-label="Settings" data-tip="Settings"${cur("settings")}>${ICON.gear}</a><button class="ibtn" type="button" id="railSearch" aria-label="Search (Ctrl K)" data-tip="Search  ·  Ctrl K" aria-keyshortcuts="Control+K /">${ICON.search}</button></div>
-    <div class="navg">
-    <div class="rgroup"><a class="ibtn" href="./" aria-label="Home" data-tip="Home"${cur("home")}>${ICON.home}</a></div>
-    <div class="rgroup">
-      <a class="ibtn" href="versions" aria-label="All versions" data-tip="All versions"${cur("versions") || cur("client") || cur("installations")}>${ICON.grid}</a>
-      <button class="ibtn" type="button" id="railNews" aria-label="Update log" data-tip="Update log">${ICON.log}</button>
-      <a class="ibtn" href="discover" aria-label="Discover mods, texture packs and servers" data-tip="Discover content"${cur("discover")}>${ICON.discover}</a>
+  <nav class="side" id="side" aria-label="Launcher">
+    <a class="brand" href="./" aria-label="SwordLauncher home"><img src="images/logo.png" alt=""><span translate="no">Sword<br><b>Launcher</b></span></a>
+    <div class="sgroup"><small>Play</small>
+      ${item("./", "home", "Home", cur("home"))}
+      ${item("versions", "grid", "Versions", cur("versions", "client", "installations"))}
+      ${item("servers", "server", "Servers", cur("servers"))}
+      ${item("open-worlds", "lan", "Open worlds", cur("open-worlds"))}
     </div>
-    <div class="rgroup"><a class="ibtn" href="servers" aria-label="Servers" data-tip="Servers"${cur("servers")}>${ICON.server}</a><a class="ibtn" href="open-worlds" aria-label="Open worlds" data-tip="Open worlds"${cur("open-worlds")}>${ICON.lan}</a></div>
-    <div class="rgroup"><a class="ibtn" href="friends" aria-label="Friends" data-tip="Friends"${cur("friends")}>${ICON.friends}<em class="rbadge" id="frBadge" hidden></em></a></div>
-    <div class="rgroup"><a class="ibtn" href="skins" aria-label="Skins" data-tip="Skins"${cur("skins")}>${ICON.skin}</a><a class="ibtn" href="worlds" aria-label="World backups" data-tip="World backups"${cur("worlds")}>${ICON.world}</a></div>
+    <div class="sgroup"><small>Customize</small>
+      ${item("skins", "skin", "Skins", cur("skins"))}
+      ${item("discover", "discover", "Mods and packs", cur("discover"))}
     </div>
-    <div class="rgroup bottom"><button class="ibtn danger" type="button" id="railOut" aria-label="Sign out" data-tip="Sign out" hidden>${ICON.out}</button><a class="ibtn" href="about" aria-label="About and help" data-tip="About and help"${cur("about")}>${ICON.info}</a></div>
+    <div class="sgroup"><small>Your stuff</small>
+      ${item("friends", "friends", "Friends", cur("friends"), '<em class="rbadge" data-frbadge hidden></em>')}
+      ${item("worlds", "world", "World backups", cur("worlds"))}
+      ${item("settings#profile", "gear", "Settings", cur("settings"))}
+    </div>
+    <div class="sgroup sfoot">
+      <button class="sitem" type="button" id="railNews"${page === "play" ? ' title="What\'s new"' : ""}>${ICON.log}<span>What's new</span></button>
+      ${item("about", "info", "About and help", cur("about"))}
+      <button class="sitem danger" type="button" id="railOut"${page === "play" ? ' title="Sign out"' : ""} hidden>${ICON.out}<span>Sign out</span></button>
+    </div>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+  <nav class="tabbar" aria-label="Main pages">
+    <a class="tab" href="./"${cur("home")}>${ICON.home}<span>Home</span></a>
+    <a class="tab" href="versions"${cur("versions", "client", "installations")}>${ICON.grid}<span>Versions</span></a>
+    <a class="tab" href="servers"${cur("servers")}>${ICON.server}<span>Servers</span></a>
+    <a class="tab" href="friends"${cur("friends")}>${ICON.friends}<span>Friends</span><em class="rbadge" data-frbadge hidden></em></a>
+    <button class="tab" type="button" id="menuBtn" aria-expanded="false" aria-controls="side">${ICON.menu}<span>Menu</span></button>
   </nav>`);
 $(".main").insertAdjacentHTML("afterbegin", `
   <header class="top">
-    <div class="pill"><img class="pillicon" src="images/pill-icon.png" alt=""><div><small>Eaglercraft clients</small><b>${list.reduce((n, v) => n + v.builds.length, 0)} builds, ${list.length} versions</b></div></div>
-    <div class="pill status" id="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8"/><path d="M12 12v7m-3-3 3 3 3-3"/></svg><div><b id="stTitle">Ready</b><small id="stSub">Runs in this launcher</small></div><span class="spin"></span></div>
-    <button class="pill sbtn" type="button" id="searchBtn" aria-label="Search versions, clients, servers and mods" aria-keyshortcuts="Control+K /"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><div><small>Versions, servers, mods</small><b>Search</b></div><kbd>Ctrl K</kbd></button>
-    ${APP ? "" : `<button class="inst" type="button" id="instApp" data-tip="Installs CoalLauncher as an app on this device.&#10;&#10;It opens in its own window, like a normal app. Every version you play is saved, so it works without the internet next time." aria-label="Install app: CoalLauncher in its own window, and versions you've played work offline">${ICON.app}<div><small>Own window, plays offline</small><b>Install app</b></div></button>`}
+    <button class="pill sbtn" type="button" id="searchBtn" aria-label="Search versions, clients, servers and mods" aria-keyshortcuts="Control+K /">${ICON.search}<span>Search versions, servers and mods</span><kbd>Ctrl K</kbd></button>
+    <div class="pill status" id="status"><div><b id="stTitle">Ready</b><small id="stSub">Runs in this launcher</small></div><span class="spin"></span></div>
+    ${APP ? "" : `<button class="inst" type="button" id="instApp" data-tip="Installs SwordLauncher as an app on this device.&#10;&#10;It opens in its own window, like a normal app. Every version you play is saved, so it works without the internet next time." aria-label="Install app: SwordLauncher in its own window, and versions you've played work offline">${ICON.dl}<div><b>Install app</b></div></button>`}
     <a class="user" href="settings#profile" aria-label="Edit profile"><span><b id="uName"></b><small id="uSub"></small></span><span class="avatar"><canvas id="ava" width="8" height="8"></canvas><img id="avaImg" alt="" referrerpolicy="no-referrer" hidden></span></a>
   </header>`);
+/* phones and tablets: Menu slides the full menu in; a tap outside, Esc or picking something closes it */
+const setMenu = on => { document.documentElement.classList.toggle("menu", on); $("#menuBtn").setAttribute("aria-expanded", on);
+  if (on) $(".brand").focus({preventScroll: true}); };
+$("#menuBtn").addEventListener("click", () => setMenu(!document.documentElement.classList.contains("menu")));
+$("#scrim").addEventListener("click", () => setMenu(false));
+$("#side").addEventListener("click", e => { if (e.target.closest("a,button")) setMenu(false); });
+addEventListener("keydown", e => { if (e.key === "Escape" && document.documentElement.classList.contains("menu")){ setMenu(false); $("#menuBtn").focus(); } });
 /* credit at the end of every page (not over the game) */
 if (document.body.dataset.page !== "play")
   $(".main").insertAdjacentHTML("beforeend", `<p class="createdby">Created by <a href="https://trapporomeu.github.io" target="_blank" rel="noopener">Romeu Carvalho</a> · <a href="terms">Terms</a> · <a href="privacy">Privacy</a></p>`);
@@ -384,7 +408,7 @@ let installPrompt = null;
    A browser that offers the install prompt again means the app isn't installed (any more). */
 const INST = "featherapp.installed";
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installPrompt = e; try { localStorage.removeItem(INST); } catch (err) {} });
-addEventListener("appinstalled", () => { store.set(INST, "1"); installPrompt = null; const b = $("#instApp"); if (b) b.hidden = true; toast("Installed. Open CoalLauncher from your apps"); });
+addEventListener("appinstalled", () => { store.set(INST, "1"); installPrompt = null; const b = $("#instApp"); if (b) b.hidden = true; toast("Installed. Open SwordLauncher from your apps"); });
 if ($("#instApp")) $("#instApp").addEventListener("click", async () => {
   const slow = m => { toast(m); clearTimeout(toast.t); toast.t = setTimeout(() => $("#toast").classList.remove("show"), 7000); };
   if (installPrompt){ const p = installPrompt; installPrompt = null; p.prompt(); const r = await p.userChoice.catch(() => null); if (r && r.outcome !== "accepted") installPrompt = p; return; }
@@ -392,20 +416,20 @@ if ($("#instApp")) $("#instApp").addEventListener("click", async () => {
   /* Arc looks like Chrome but adds its own --arc-palette-* colours to the page; Opera and Opera GX say OPR */
   const arc = !!getComputedStyle(document.documentElement).getPropertyValue("--arc-palette-title").trim();
   const cant = "This browser can't install apps. Open the site in Chrome or Edge to install it";
-  if (store.get(INST)) slow("CoalLauncher is already installed. Open it from your apps");
+  if (store.get(INST)) slow("SwordLauncher is already installed. Open it from your apps");
   else if (/iPhone|iPad|iPod/.test(ua)) slow("Tap the Share button, then Add to Home Screen");
   else if (/Safari/.test(ua) && !/Chrome|Chromium|Edg|OPR/.test(ua)) slow("In Safari, open the File menu and pick Add to Dock");
   else if (arc || /OPR\/|Opera|Firefox|FxiOS/.test(ua)) slow(cant);
   else slow("Use the install icon in the address bar, or the browser menu's Install option. If your browser has neither, open the site in Chrome or Edge");
 });
 /* search (Ctrl K), What's new and Report a problem: js/extras.js */
-{ const sc = document.createElement("script"); sc.src = "js/extras.js?v=8"; document.head.appendChild(sc); }
+{ const sc = document.createElement("script"); sc.src = "js/extras.js?v=9"; document.head.appendChild(sc); }
 /* play counter (js/plays.js) */
 if (!window.L_countPlay) { const sc = document.createElement("script"); sc.src = "js/plays.js?v=4"; document.head.appendChild(sc); }
 /* friends and online status (js/friends.js) */
-{ const sc = document.createElement("script"); sc.src = "js/friends.js?v=1"; document.head.appendChild(sc); }
+{ const sc = document.createElement("script"); sc.src = "js/friends.js?v=2"; document.head.appendChild(sc); }
 /* skins (js/skins.js): keeps the skin picked on the Skins page in every client's profile */
-if (!window.FSkins) { const sc = document.createElement("script"); sc.src = "js/skins.js?v=2"; document.head.appendChild(sc); }
+if (!window.FSkins) { const sc = document.createElement("script"); sc.src = "js/skins.js?v=3"; document.head.appendChild(sc); }
 /* game settings (js/gamesettings.js): one set of mouse, video, sound and keybind settings in every client */
 if (!window.FGame) { const sc = document.createElement("script"); sc.src = "js/gamesettings.js?v=1"; document.head.appendChild(sc); }
 }

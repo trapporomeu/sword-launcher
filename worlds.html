@@ -2,32 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=1"></script><script src="js/i18n.js?v=1"></script>
+<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Back Up Eaglercraft Worlds · CoalLauncher</title>
+<title>Back Up Eaglercraft Worlds · SwordLauncher</title>
 <!-- seo -->
-<meta name="description" content="Back up your Eaglercraft singleplayer worlds to your CoalLauncher account or a file, and restore them on any device.">
+<meta name="description" content="Back up your Eaglercraft singleplayer worlds to your SwordLauncher account or a file, and restore them on any device.">
 <link rel="canonical" href="https://coal-launcher.vercel.app/worlds">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="CoalLauncher">
-<meta property="og:title" content="Back Up Eaglercraft Worlds · CoalLauncher">
-<meta property="og:description" content="Back up your Eaglercraft singleplayer worlds to your CoalLauncher account or a file, and restore them on any device.">
+<meta property="og:site_name" content="SwordLauncher">
+<meta property="og:title" content="Back Up Eaglercraft Worlds · SwordLauncher">
+<meta property="og:description" content="Back up your Eaglercraft singleplayer worlds to your SwordLauncher account or a file, and restore them on any device.">
 <meta property="og:url" content="https://coal-launcher.vercel.app/worlds">
 <meta property="og:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="760">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Back Up Eaglercraft Worlds · CoalLauncher">
-<meta name="twitter:description" content="Back up your Eaglercraft singleplayer worlds to your CoalLauncher account or a file, and restore them on any device.">
+<meta name="twitter:title" content="Back Up Eaglercraft Worlds · SwordLauncher">
+<meta name="twitter:description" content="Back up your Eaglercraft singleplayer worlds to your SwordLauncher account or a file, and restore them on any device.">
 <meta name="twitter:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
-<link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/satoshi-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1b1816">
+<meta name="theme-color" content="#171b1f">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=53">
+<link rel="stylesheet" href="css/launcher.css?v=54">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 <style>
 body[data-page="worlds"] .page{margin-inline:auto;width:100%;max-width:1150px}
@@ -38,8 +37,8 @@ body[data-page="worlds"] .page{margin-inline:auto;width:100%;max-width:1150px}
 .whead small{color:var(--mute);font-size:14px}
 .wrow{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
 .wrow:first-child{border-top:0}
-.wico{width:44px;height:44px;border-radius:12px;flex:none;display:grid;place-items:center;background:linear-gradient(#5aa83a 0 38%,#8a5a34 38%);box-shadow:inset 0 0 0 1px #0004;image-rendering:pixelated}
-.wico.cloud{background:#312d29;color:var(--acc2)}
+.wico{width:44px;height:44px;border-radius:6px;flex:none;display:grid;place-items:center;background:linear-gradient(#5aa83a 0 38%,#8a5a34 38%);box-shadow:inset 0 0 0 1px #0004;image-rendering:pixelated}
+.wico.cloud{background:#2f3237;color:var(--acc2)}
 .wico svg{width:24px;height:24px}
 .wtxt{flex:1;min-width:0}
 .wtxt b{display:block;font-weight:800;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -63,7 +62,7 @@ body[data-page="worlds"] .page{margin-inline:auto;width:100%;max-width:1150px}
 .wmsg.bad{color:#ffb4b4}
 .wmsg.ok{color:#86efac}
 .wtools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.xbtn{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;display:grid;place-items:center;flex:none}
+.xbtn{width:38px;height:38px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;display:grid;place-items:center;flex:none}
 .xbtn:hover{color:#ffb4b4;border-color:#ef444480}
 .xbtn svg{width:17px;height:17px}
 @media (max-width:900px){.wgrid{grid-template-columns:minmax(0,1fr)}}
@@ -75,14 +74,14 @@ body[data-page="worlds"] .page{margin-inline:auto;width:100%;max-width:1150px}
   <div class="main">
     <section class="page">
       <h1 class="h">Worlds</h1>
-      <p class="lead">Back up your singleplayer worlds to your CoalLauncher account, then get them back on any device, or after clearing your browser.</p>
+      <p class="lead">Back up your singleplayer worlds to your SwordLauncher account, then get them back on any device, or after clearing your browser.</p>
       <div class="wgrid">
         <div class="panel">
           <div class="whead"><h2>On this device</h2><small id="locN"></small></div>
           <div id="locList" aria-live="polite"><p class="wempty">Looking for worlds...</p></div>
           <p class="wmsg" id="locMsg" role="status" hidden></p>
           <p class="wnote">Close any game tab before backing up or restoring. Worlds from clients that open on eaglercraft.com or another site are saved there, so they don't show up here. <a href="#" id="howWhy">Why?</a></p>
-          <p class="wnote" id="whyMore" hidden>Your browser keeps each website's saves separate. This page can see the worlds of every client that runs inside CoalLauncher on <b id="siteNm"></b>. Worlds on another website are separate too, and a cloud backup is the easy way to move them over.</p>
+          <p class="wnote" id="whyMore" hidden>Your browser keeps each website's saves separate. This page can see the worlds of every client that runs inside SwordLauncher on <b id="siteNm"></b>. Worlds on another website are separate too, and a cloud backup is the easy way to move them over.</p>
         </div>
         <div class="panel" id="cloudP">
           <div class="whead"><h2>In your account</h2><small id="cloudN"></small></div>
@@ -91,7 +90,7 @@ body[data-page="worlds"] .page{margin-inline:auto;width:100%;max-width:1150px}
             <ul class="wperks" id="gatePerks">
               <li>Back up any world in one click</li>
               <li>Get it back on any computer or Chromebook</li>
-              <li>Free, saved in your CoalLauncher account</li>
+              <li>Free, saved in your SwordLauncher account</li>
               <li>The same account as your friends and servers</li>
             </ul>
             <p id="gateP" hidden></p>
@@ -100,7 +99,7 @@ body[data-page="worlds"] .page{margin-inline:auto;width:100%;max-width:1150px}
           <div id="cloudMain" hidden>
             <div id="cloudList" aria-live="polite"></div>
             <p class="wmsg" id="cloudMsg" role="status" hidden></p>
-            <p class="wnote" id="cloudNote">Backups are kept in your CoalLauncher account, up to 60 MB each. The newest 3 backups of each world are kept, and 60 in all.</p>
+            <p class="wnote" id="cloudNote">Backups are kept in your SwordLauncher account, up to 60 MB each. The newest 3 backups of each world are kept, and 60 in all.</p>
           </div>
           <div class="wtools">
             <button class="btn ghost sm" type="button" id="fileIn">Restore from a file</button><input type="file" id="fileInp" accept=".flworld,application/octet-stream" class="sr">
@@ -111,10 +110,10 @@ body[data-page="worlds"] .page{margin-inline:auto;width:100%;max-width:1150px}
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/skins.js?v=2"></script>
+<script src="js/skins.js?v=3"></script>
 <script src="js/worlds.js?v=1"></script>
 <script src="js/worlds-cloud.js?v=1"></script>
-<script src="js/launcher.js?v=44"></script>
+<script src="js/launcher.js?v=45"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {
@@ -137,7 +136,7 @@ const latest = w => cloud && cloud.find(b => b.db === w.db && b.root === w.root)
 /* ---------- this device ---------- */
 function renderLocal(){
   $("#locN").textContent = local.length ? local.length + (local.length === 1 ? " world" : " worlds") : "";
-  if (!local.length) { $("#locList").innerHTML = `<p class="wempty">No singleplayer worlds here yet. Make one in any version that runs in CoalLauncher and it shows up here.</p>`; return; }
+  if (!local.length) { $("#locList").innerHTML = `<p class="wempty">No singleplayer worlds here yet. Make one in any version that runs in SwordLauncher and it shows up here.</p>`; return; }
   let html = "", last = "";
   for (const [i, w] of local.entries()) {
     if (w.label !== last) { html += `<p class="wgroup">${esc(w.label)}</p>`; last = w.label; }
@@ -154,14 +153,14 @@ async function loadLocal(){
   renderLocal();
 }
 
-/* ---------- cloud backups (your CoalLauncher account, js/worlds-cloud.js) ---------- */
+/* ---------- cloud backups (your SwordLauncher account, js/worlds-cloud.js) ---------- */
 function renderCloud(){
   const a = window.EAG_ACCOUNT, on = signedIn();
   $("#cloudGate").hidden = on; $("#cloudMain").hidden = !on;
   const gate = (title, text, perks, btn) => { $("#gateT").textContent = title; $("#gatePerks").hidden = !perks; $("#gateIn").hidden = !btn;
     const p = $("#gateP"); p.hidden = !text; p.textContent = text || ""; };
   if (!a || !a.ready) return gate("Checking your account...", "", false, false);
-  if (!a.enabled) return gate("Cloud backups aren't available", "Sign-in is turned off on this copy of CoalLauncher. You can still save worlds as files.", false, false);
+  if (!a.enabled) return gate("Cloud backups aren't available", "Sign-in is turned off on this copy of SwordLauncher. You can still save worlds as files.", false, false);
   if (!on && a.error) return gate("Sign-in couldn't load", "If you use an ad blocker, turn it off for this site and reload. You can still save worlds as files.", false, false);
   if (!on) return gate("Sign in to back up your worlds", "", true, true);
   if (!cloud) {

@@ -7,7 +7,7 @@
 (function () {
   if (window.__barraBlocario) return;
   window.__barraBlocario = true;
-  // Inside CoalLauncher (play / launch) the launcher has its own bar under the game, and friends,
+  // Inside SwordLauncher (play / launch) the launcher has its own bar under the game, and friends,
   // messages and backups are on their own pages: this old bar stays hidden there.
   try { if (window.top !== window && /\/(play|launch)(\.html)?$/.test(window.top.location.pathname)) return; } catch (e) {}
 

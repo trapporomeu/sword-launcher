@@ -2,32 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=1"></script><script src="js/i18n.js?v=1"></script>
+<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eaglercraft Skins · CoalLauncher</title>
+<title>Eaglercraft Skins · SwordLauncher</title>
 <!-- seo -->
-<meta name="description" content="Pick a skin once and CoalLauncher puts it in every Eaglercraft client that supports skins.">
+<meta name="description" content="Pick a skin once and SwordLauncher puts it in every Eaglercraft client that supports skins.">
 <link rel="canonical" href="https://coal-launcher.vercel.app/skins">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="CoalLauncher">
-<meta property="og:title" content="Eaglercraft Skins · CoalLauncher">
-<meta property="og:description" content="Pick a skin once and CoalLauncher puts it in every Eaglercraft client that supports skins.">
+<meta property="og:site_name" content="SwordLauncher">
+<meta property="og:title" content="Eaglercraft Skins · SwordLauncher">
+<meta property="og:description" content="Pick a skin once and SwordLauncher puts it in every Eaglercraft client that supports skins.">
 <meta property="og:url" content="https://coal-launcher.vercel.app/skins">
 <meta property="og:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="760">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Eaglercraft Skins · CoalLauncher">
-<meta name="twitter:description" content="Pick a skin once and CoalLauncher puts it in every Eaglercraft client that supports skins.">
+<meta name="twitter:title" content="Eaglercraft Skins · SwordLauncher">
+<meta name="twitter:description" content="Pick a skin once and SwordLauncher puts it in every Eaglercraft client that supports skins.">
 <meta name="twitter:image" content="https://coal-launcher.vercel.app/images/app/icon-512.png">
-<link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/satoshi-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1b1816">
+<meta name="theme-color" content="#171b1f">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=53">
+<link rel="stylesheet" href="css/launcher.css?v=54">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 <style>
 body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
@@ -35,7 +34,7 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
 .skgrid .panel{margin-bottom:0}
 .skcol{display:grid;gap:16px}
 .skmine{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.skstage{position:relative;width:200px;height:260px;flex:none;border-radius:16px;border:1px solid var(--line);background:radial-gradient(120% 90% at 50% 20%,#ffffff14,#0000 70%),#12100f;display:grid;place-items:center;cursor:pointer}
+.skstage{position:relative;width:200px;height:260px;flex:none;border-radius:8px;border:1px solid var(--line);background:radial-gradient(120% 90% at 50% 20%,#ffffff14,#0000 70%),#111419;display:grid;place-items:center;cursor:pointer}
 .skstage canvas{image-rendering:pixelated;width:112px;height:224px;margin-bottom:18px}
 .skstage small{position:absolute;bottom:8px;left:0;right:0;text-align:center;color:var(--mute);font-size:12px}
 .skstage.empty canvas{opacity:.25;filter:grayscale(1)}
@@ -46,7 +45,7 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
 .skrow{display:flex;gap:8px}
 .skrow input{flex:1;min-width:0}
 .skpre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.skpre button{border:1px solid var(--line);background:#12100f;border-radius:14px;padding:10px 6px 8px;cursor:pointer;display:grid;justify-items:center;gap:6px;color:inherit;font:inherit}
+.skpre button{border:1px solid var(--line);background:#111419;border-radius:8px;padding:10px 6px 8px;cursor:pointer;display:grid;justify-items:center;gap:6px;color:inherit;font:inherit}
 .skpre button:hover,.skpre button:focus-visible{border-color:var(--acc2)}
 .skpre button[aria-pressed=true]{border-color:var(--acc2);box-shadow:0 0 0 2px var(--acc2) inset}
 .skpre canvas{image-rendering:pixelated;width:48px;height:96px}
@@ -54,10 +53,10 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
 .skwhere h3{font-size:15px;margin:16px 0 8px;display:flex;align-items:center;gap:8px}
 .skwhere h3:first-of-type{margin-top:8px}
 .skwhere h3 i{width:10px;height:10px;border-radius:50%;background:#4ade80;flex:none}
-.skwhere h3 i.no{background:#726e6b}
+.skwhere h3 i.no{background:#6c6f75}
 .skwhere h3 i.away{background:#f5b453}
 .skchips{display:flex;flex-wrap:wrap;gap:6px}
-.skchips a,.skchips span{font-size:13px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:#ffffff08}
+.skchips a,.skchips span{font-size:13px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:#ffffff08}
 .skchips a:hover{border-color:var(--acc2)}
 .skwhere p{color:var(--mute);font-size:14px;margin:6px 0 0}
 .sktips{color:var(--mute);font-size:14px;margin:0;padding-left:18px;display:grid;gap:6px}
@@ -69,7 +68,7 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
   <div class="main">
     <section class="page">
       <h1 class="h">Skins</h1>
-      <p class="lead">Pick a skin once and CoalLauncher puts it in every client that supports skins. In the game it shows up as <b>CoalLauncher</b> in Edit Profile.</p>
+      <p class="lead">Pick a skin once and SwordLauncher puts it in every client that supports skins. In the game it shows up as <b>SwordLauncher</b> in Edit Profile.</p>
       <div class="skgrid">
         <div class="skcol">
           <div class="panel">
@@ -117,7 +116,7 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
             <div class="skpre" id="skPre"></div>
           </div>
           <div class="panel">
-            <h2>CoalLauncher skins</h2>
+            <h2>SwordLauncher skins</h2>
             <p class="lead" style="font-size:15px;margin-bottom:14px">50 skins drawn for this site, from knights and ninjas to a capoeira player and a gaúcho.</p>
             <div class="skpre" id="skOurs"></div>
           </div>
@@ -130,9 +129,9 @@ body[data-page="skins"] .page{margin-inline:auto;width:100%;max-width:1100px}
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/skins.js?v=2"></script>
+<script src="js/skins.js?v=3"></script>
 <script src="assets/js/skins-gerador.js?v=3"></script>
-<script src="js/launcher.js?v=44"></script>
+<script src="js/launcher.js?v=45"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {

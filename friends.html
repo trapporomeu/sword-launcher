@@ -2,19 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script src="js/i18n-strings.js?v=1"></script><script src="js/i18n.js?v=1"></script>
+<script src="js/i18n-strings.js?v=2"></script><script src="js/i18n.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Friends · CoalLauncher</title>
+<title>Friends · SwordLauncher</title>
 <!-- seo -->
 <meta name="robots" content="noindex">
-<link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/silkscreen-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/satoshi-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pixel-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1b1816">
+<meta name="theme-color" content="#171b1f">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="stylesheet" href="css/launcher.css?v=53">
+<link rel="stylesheet" href="css/launcher.css?v=54">
 <script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 <style>
 .fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
@@ -26,14 +25,14 @@
 .frow{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
 .frow:first-of-type{border-top:0}
 .fava{position:relative;width:48px;height:48px;flex:none}
-.fava img,.fava i{width:48px;height:48px;border-radius:50%;object-fit:cover;display:block;background:#312d29 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23a99cc4'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 20c0-4 3.6-6 8-6s8 2 8 6z'/%3E%3C/svg%3E") center/60% no-repeat}
-.fava b{position:absolute;right:-1px;bottom:-1px;width:15px;height:15px;border-radius:50%;border:3px solid #1b1816;background:#726e6b}
+.fava img,.fava i{width:48px;height:48px;border-radius:6px;object-fit:cover;display:block;background:#2f3237 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23a99cc4'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 20c0-4 3.6-6 8-6s8 2 8 6z'/%3E%3C/svg%3E") center/60% no-repeat}
+.fava b{position:absolute;right:-1px;bottom:-1px;width:15px;height:15px;border-radius:6px;border:3px solid #1a1d22;background:#6c6f75}
 .fava b.online{background:#4ade80}
 .chatbtn{position:relative}
 .chatbtn svg{width:17px;height:17px}
-.chatbtn em{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--acc);color:#fff;font:700 11px/18px var(--font,inherit);font-style:normal;padding:0 4px}
+.chatbtn em{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:6px;background:var(--acc);color:#fff;font:700 11px/18px var(--font,inherit);font-style:normal;padding:0 4px}
 .chatlog{max-height:340px;overflow:auto;display:flex;flex-direction:column;gap:8px;margin:6px 0 12px;padding-right:4px}
-.cmsg{margin:0;max-width:80%;align-self:flex-start;background:#312d29;border-radius:14px 14px 14px 4px;padding:8px 12px}
+.cmsg{margin:0;max-width:80%;align-self:flex-start;background:#2f3237;border-radius:14px 14px 14px 4px;padding:8px 12px}
 .cmsg.mine{align-self:flex-end;background:var(--acc);color:#fff;border-radius:14px 14px 4px 14px}
 .cmsg span{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
 .cmsg small{display:block;font-size:11px;opacity:.7;margin-top:2px}
@@ -47,15 +46,15 @@ html[data-theme="oled"] .fava b.playing{background:#60a5fa}
 .ftxt small.playing{color:var(--acc2);font-weight:600}
 html[data-theme="oled"] .ftxt small.playing{color:#93c5fd}
 .fbtns{display:flex;gap:8px;flex:none}
-.xbtn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;display:grid;place-items:center;flex:none}
+.xbtn{width:40px;height:40px;border-radius:6px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;display:grid;place-items:center;flex:none}
 .xbtn:hover{color:#ffb4b4;border-color:#ef444480}
 .xbtn svg{width:18px;height:18px}
 .fempty{color:var(--mute);margin:8px 0 0}
 .code{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 4px}
-.code output{font-family:"Silkscreen",monospace;font-size:30px;letter-spacing:.14em;background:#12100f;border:1px solid var(--line);border-radius:14px;padding:6px 16px;min-width:6.5ch;text-align:center}
+.code output{font-family:Blade,monospace;font-size:30px;letter-spacing:.14em;background:#111419;border:1px solid var(--line);border-radius:8px;padding:6px 16px;min-width:6.5ch;text-align:center}
 html[data-theme="oled"] .code output{background:#000}
 .addf{display:flex;gap:10px;flex-wrap:wrap}
-.addf input{flex:1;min-width:150px;min-height:48px;border-radius:12px;border:1px solid #ffffff22;background:#12100f;padding:0 14px;font-size:18px;text-transform:uppercase;letter-spacing:.12em}
+.addf input{flex:1;min-width:150px;min-height:48px;border-radius:6px;border:1px solid #ffffff22;background:#111419;padding:0 14px;font-size:18px;text-transform:uppercase;letter-spacing:.12em}
 html[data-theme="oled"] .addf input{background:#000}
 .panel>p{color:var(--mute);margin:6px 0 0;font-size:14px}
 .fmsg{margin:12px 0 0!important;font-weight:600;font-size:14px}
@@ -75,7 +74,7 @@ html[data-theme="oled"] .addf input{background:#000}
       <p class="lead" id="fLead">See which friends are online, what they're playing, and send them messages.</p>
       <div class="panel fgate" id="gate" hidden>
         <h2 id="gateT">Sign in to add friends</h2>
-        <p id="gateP">Friends use your CoalLauncher account, so they can find you on any device. Only your friends see when you're online.</p>
+        <p id="gateP">Friends use your SwordLauncher account, so they can find you on any device. Only your friends see when you're online.</p>
         <button class="btn play sm" type="button" id="gateIn">Sign in</button>
       </div>
       <div class="fgrid" id="fMain" hidden>
@@ -122,7 +121,7 @@ html[data-theme="oled"] .addf input{background:#000}
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=44"></script>
+<script src="js/launcher.js?v=45"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {
@@ -168,7 +167,7 @@ async function refresh(){
   const a = window.EAG_ACCOUNT;
   if (!a || !a.ready) return;
   $("#gateIn").hidden = !!a.user;
-  if (!a.user) return gate("Sign in to add friends", "Friends use your CoalLauncher account, so they can find you on any device. Only your friends see when you're online.");
+  if (!a.user) return gate("Sign in to add friends", "Friends use your SwordLauncher account, so they can find you on any device. Only your friends see when you're online.");
   if (!F() || busy) return;
   busy = true;
   try { data = await F().load(); render(); }

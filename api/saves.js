@@ -1,6 +1,6 @@
 // /api/saves  (backup dos mundos na nuvem; precisa estar logado)
 //   GET                               -> { saves: [{id, jogo, tamanho, partes, meta, criado_em}] }  every backup that has meta
-//                                        (CoalLauncher's Worlds page: one world per backup, jogo = "fw-<hash of the world>")
+//                                        (SwordLauncher's Worlds page: one world per backup, jogo = "fw-<hash of the world>")
 //   GET ?jogo=26.3                    -> { saves: [{id, tamanho, partes, mundos, criado_em}] }
 //   GET ?jogo=26.3&id=7&parte=0       -> { dados: "<base64>" }
 //   POST { acao: "iniciar", jogo, tamanho, partes, mundos, meta? } -> { id }
@@ -14,7 +14,7 @@ import { garantirTabelas } from "./_lib/migracoes.js";
 const MAX_TOTAL = 60 * 1024 * 1024;   // 60 MB por backup (compactado)
 const MAX_PARTE = 3 * 1024 * 1024;    // 3 MB por parte (cabe no limite da Vercel em base64)
 const GUARDAR = 3;                    // quantos backups manter por jogo (ou por mundo)
-const MAX_COM_META = 60;              // backups de mundos (CoalLauncher) por conta, no total
+const MAX_COM_META = 60;              // backups de mundos (SwordLauncher) por conta, no total
 
 async function saveDoUsuario(id, usuario) {
   const s = await um("select * from saves where id = $1 and usuario_id = $2", [Number(id) || 0, usuario.id]);

@@ -1,4 +1,4 @@
-/* CoalLauncher skins: one skin, saved into every client that keeps its skin where the launcher can reach it.
+/* SwordLauncher skins: one skin, saved into every client that keeps its skin where the launcher can reach it.
    Eaglercraft clients keep the player profile (username, chosen skin, custom skins, capes) in localStorage under
    "<namespace>.p" as base64 NBT: gzipped in EaglercraftX 1.8.8 / 1.12.2 and their clients, plain in Eaglercraft 26.x.
    Fields: presetSkin (int, -1 = use a custom skin), customSkin (int, index in skins), username (string),
@@ -7,7 +7,9 @@
    github.io address) share it. Clients that open on eaglercraft.com or other sites keep their own skins. */
 (function () {
   if (window.FSkins) return;
-  const SKIN_NAME = "CoalLauncher";
+  const SKIN_NAME = "SwordLauncher";
+  /* the site's earlier name: a skin saved under it is replaced, not left behind as a second copy */
+  const ourSkin = s => s.t === 10 && s.v.get("name") && (s.v.get("name").v === SKIN_NAME || s.v.get("name").v === "CoalLauncher");
   /* ---------- NBT ---------- */
   function readNBT(bytes) {
     const dv = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength); let p = 0;
@@ -116,7 +118,7 @@
     const m = root.v;
     let list = m.get("skins");
     if (!list || list.t !== 9) { list = {t: 9, et: 10, v: []}; m.set("skins", list); }
-    let i = list.v.findIndex(s => s.t === 10 && s.v.get("name") && s.v.get("name").v === SKIN_NAME);
+    let i = list.v.findIndex(ourSkin);
     const entry = {t: 10, v: new Map([["name", {t: 8, v: SKIN_NAME}], ["data", {t: 7, v: skin.data}], ["model", {t: 1, v: skin.slim ? 1 : 0}]])};
     if (i < 0) { list.v.push(entry); i = list.v.length - 1; } else list.v[i] = entry;
     m.set("presetSkin", {t: 3, v: -1});
@@ -126,13 +128,13 @@
     if (prof ? prof.gz : t.gz) bytes = await gzip(bytes);
     localStorage.setItem(t.ns + ".p", toB64(bytes));
   }
-  /* takes the CoalLauncher skin back out of one client family's profile */
+  /* takes the SwordLauncher skin back out of one client family's profile */
   async function removeFrom(t) {
     let prof; try { prof = await readProfile(t.ns); } catch (e) { return; }
     if (!prof) return;
     const m = prof.root.v, list = m.get("skins");
     if (!list || list.t !== 9) return;
-    const i = list.v.findIndex(s => s.t === 10 && s.v.get("name") && s.v.get("name").v === SKIN_NAME);
+    const i = list.v.findIndex(ourSkin);
     if (i < 0) return;
     list.v.splice(i, 1);
     const cur = m.get("customSkin") ? m.get("customSkin").v : -1, pre = m.get("presetSkin") ? m.get("presetSkin").v : 0;
