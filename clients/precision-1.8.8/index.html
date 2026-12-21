@@ -128,9 +128,9 @@ window.eaglercraftXOpts = {
 		{ addr: "wss://relay.shhnowisnottheti.me/", comment: "ayunami relay #1", primary: relayId == 2 }
 	]
 };
-		// Feather Launcher: use the launcher's username in this client (see scripts/add-profile-sync-pc.py).
-		/*feather-profile-pc*/ (function () {
-			var name = "", KEY = "featherapp.namePC";
+		// SwordLauncher: use the launcher's username in this client (see scripts/add-profile-sync-pc.py).
+		/*sword-profile-pc*/ (function () {
+			var name = "", KEY = "sword.namePC";
 			try { name = (localStorage.getItem("eag.name") || "").trim().replace(/[^A-Za-z0-9_]/g, "_").slice(0, 16); if (!name || localStorage.getItem(KEY) === name) return; } catch (e) { return; }
 			var LS = (window.eaglercraftXOpts && window.eaglercraftXOpts.localStorageNamespace || "_eaglercraftX") + ".pc";
 			function pipe(b, s) { return new Response(new Blob([b]).stream().pipeThrough(s)).arrayBuffer().then(function (a) { return new Uint8Array(a); }); }
@@ -203,7 +203,7 @@ window.eaglercraftXOpts = {
 				for (var i = 0; i < z.length; i++) bin += String.fromCharCode(z[i]);
 				localStorage.setItem(LS, btoa(bin));
 				localStorage.setItem(KEY, name);
-			})().catch(function (e) { try { console.warn("[feather] profile", e); } catch (x) {} });
+			})().catch(function (e) { try { console.warn("[sword] profile", e); } catch (x) {} });
 			// hold the game's start until the name is written
 			document.addEventListener("DOMContentLoaded", function () {
 				var m = window.main;
@@ -212,8 +212,8 @@ window.eaglercraftXOpts = {
 			});
 		})();
 
-		// Feather Launcher: ?joinServer=wss://... in the address joins that server when the game starts.
-		/*feather-join*/ (function () { try { var j = new URLSearchParams(location.search).get("joinServer"); if (j && /^wss?:\/\//i.test(j)) window.eaglercraftXOpts.joinServer = j; } catch (e) {} })();
+		// SwordLauncher: ?joinServer=wss://... in the address joins that server when the game starts.
+		/*sword-join*/ (function () { try { var j = new URLSearchParams(location.search).get("joinServer"); if (j && /^wss?:\/\//i.test(j)) window.eaglercraftXOpts.joinServer = j; } catch (e) {} })();
 
 
 // %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

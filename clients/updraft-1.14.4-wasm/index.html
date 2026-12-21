@@ -50,9 +50,9 @@ window.eaglercraftXOpts = {
 		{ addr: "wss://relay.shhnowisnottheti.me/", comment: "ayunami relay #1", primary: relayId == 2 }
 	]
 };
-		// Feather Launcher: use the launcher's username in this 1.14.4 client (see scripts/add-profile-sync-114.py).
-		/*feather-profile114*/ (function () {
-			var name = "", KEY = "featherapp.name114";
+		// SwordLauncher: use the launcher's username in this 1.14.4 client (see scripts/add-profile-sync-114.py).
+		/*sword-profile114*/ (function () {
+			var name = "", KEY = "sword.name114";
 			try { name = (localStorage.getItem("eag.name") || "").trim().replace(/[^A-Za-z0-9_]/g, "_").slice(0, 16); if (!name || localStorage.getItem(KEY) === name) return; } catch (e) { return; }
 			var done = new Promise(function (ok) {
 				try {
@@ -87,8 +87,8 @@ window.eaglercraftXOpts = {
 			});
 		})();
 
-		// Feather Launcher: ?joinServer=wss://... in the address joins that server when the game starts.
-		/*feather-join*/ (function () { try { var j = new URLSearchParams(location.search).get("joinServer"); if (j && /^wss?:\/\//i.test(j)) window.eaglercraftXOpts.joinServer = j; } catch (e) {} })();
+		// SwordLauncher: ?joinServer=wss://... in the address joins that server when the game starts.
+		/*sword-join*/ (function () { try { var j = new URLSearchParams(location.search).get("joinServer"); if (j && /^wss?:\/\//i.test(j)) window.eaglercraftXOpts.joinServer = j; } catch (e) {} })();
 
 
 // %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
