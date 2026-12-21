@@ -19,7 +19,7 @@
 <meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="css/launcher.css?v=57">
-<script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
+<script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var s=localStorage;["perf","slow","slowcount","installed","gsSeen","skinApplied","lastreport"].forEach(function(k){var o=s.getItem("featherapp."+k);if(o!==null){if(s.getItem("sword."+k)===null)s.setItem("sword."+k,o);s.removeItem("featherapp."+k)}});s.removeItem("featherfriends.on")}catch(e){}try{var n=navigator,pf=localStorage.getItem("sword.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("sword.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 <style>
 .fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
 .fgrid .panel{margin-bottom:0}
@@ -126,7 +126,7 @@ html[data-theme="oled"] .addf input{background:#000}
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=48"></script>
+<script src="js/launcher.js?v=49"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {

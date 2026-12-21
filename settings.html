@@ -19,7 +19,7 @@
 <meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="css/launcher.css?v=57">
-<script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var n=navigator,pf=localStorage.getItem("featherapp.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("featherapp.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
+<script>document.documentElement.classList.add("boot");setTimeout(function(){document.documentElement.classList.remove("boot")},2500);try{var s=localStorage;["perf","slow","slowcount","installed","gsSeen","skinApplied","lastreport"].forEach(function(k){var o=s.getItem("featherapp."+k);if(o!==null){if(s.getItem("sword."+k)===null)s.setItem("sword."+k,o);s.removeItem("featherapp."+k)}});s.removeItem("featherfriends.on")}catch(e){}try{var n=navigator,pf=localStorage.getItem("sword.perf")||"auto";if(pf==="on"||pf==="auto"&&(localStorage.getItem("sword.slow")==="1"||n.deviceMemory&&n.deviceMemory<=4||n.hardwareConcurrency&&n.hardwareConcurrency<=2||n.connection&&n.connection.saveData))document.documentElement.classList.add("lite")}catch(e){}try{if(localStorage.getItem("eag.theme")==="oled")document.documentElement.setAttribute("data-theme","oled");var b=localStorage.getItem("eag.bg");if(b&&b!=="classic")document.documentElement.setAttribute("data-bg",b)}catch(e){}</script>
 </head>
 <body data-page="settings" data-bg="images/home-bg.png">
 <div class="app">
@@ -111,7 +111,7 @@
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=48"></script>
+<script src="js/launcher.js?v=49"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {
@@ -181,8 +181,8 @@ function renderPerf(){
 }
 $("#perfPick").addEventListener("click", e => {
   const t = e.target.closest("[data-perf]"); if (!t) return;
-  store.set("featherapp.perf", t.dataset.perf);
-  if (t.dataset.perf !== "auto") ["featherapp.slow", "featherapp.slowcount"].forEach(k => localStorage.removeItem(k));  /* picking yourself resets what Auto measured */
+  store.set("sword.perf", t.dataset.perf);
+  if (t.dataset.perf !== "auto") ["sword.slow", "sword.slowcount"].forEach(k => localStorage.removeItem(k));  /* picking yourself resets what Auto measured */
   window.L.applyPerf(); renderPerf(); toast("Performance mode saved");
 });
 renderPerf();
@@ -335,7 +335,7 @@ renderPfp();
   $("#gsKeys").addEventListener("contextmenu", e => { if (e.target.closest("[data-key]")) e.preventDefault(); });
   $("#gsReset").addEventListener("click", () => { G().reset().then(r => { draw(); note(r); toast("Game settings reset"); }); });
   const go = () => { draw(); G().ready.then(r => { draw(); note(r); }); document.addEventListener("sword-gamesettings", draw); };
-  if (window.FGame) go(); else { const sc = document.querySelector('script[src^="js/gamesettings.js"]'); (sc || document.head).addEventListener("load", go, {once: true}); if (!sc) { const s2 = document.createElement("script"); s2.src = "js/gamesettings.js?v=1"; s2.onload = go; document.head.appendChild(s2); } }
+  if (window.FGame) go(); else { const sc = document.querySelector('script[src^="js/gamesettings.js"]'); (sc || document.head).addEventListener("load", go, {once: true}); if (!sc) { const s2 = document.createElement("script"); s2.src = "js/gamesettings.js?v=3"; s2.onload = go; document.head.appendChild(s2); } }
 }
 /* your SwordLauncher account (js/account.js) */
 function renderAcct(){

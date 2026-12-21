@@ -36,7 +36,7 @@
     : u.startsWith(V1) ? "clients/_v1/" + u.slice(V1.length) : u.startsWith(V2) ? "clients/_v2/" + u.slice(V2.length)
     : u.startsWith(MODPACKS) ? "clients/_modpacks/" + u.slice(MODPACKS.length) : u;
   /* the shared game settings: also on pages that don't load launcher.js (launch) */
-  if (!window.FGame && document.currentScript) { const sc = document.createElement("script"); sc.src = document.currentScript.src.replace(/gameload\.js.*$/, "gamesettings.js?v=2"); document.head.appendChild(sc); }
+  if (!window.FGame && document.currentScript) { const sc = document.createElement("script"); sc.src = document.currentScript.src.replace(/gameload\.js.*$/, "gamesettings.js?v=3"); document.head.appendChild(sc); }
   /* "Clear game cache" (play's ... menu): drops this client's downloaded game files from the app's saved
      copy (sw.js, coal-games-v1), so the next start downloads them fresh. Worlds, settings and the profile live in
      the browser's own storage (IndexedDB / localStorage) and are left alone. Resolves with how many files were removed. */

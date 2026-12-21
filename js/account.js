@@ -27,7 +27,7 @@ function setUser(u) {
   /* the player name in games follows the account's name (it's checked to be unique), unless one was picked here */
   try {
     if (u && (!localStorage.getItem("eag.name") || localStorage.getItem("eag.name") === "Player")) localStorage.setItem("eag.name", u.nome);
-    u ? localStorage.setItem("featherfriends.on", String(u.id)) : localStorage.removeItem("featherfriends.on");
+    u ? localStorage.setItem("sword.friendsOn", String(u.id)) : localStorage.removeItem("sword.friendsOn");
   } catch (e) {}
   if (L && L.state) L.state.name = localStorage.getItem("eag.name") || "Player";
 }

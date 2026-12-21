@@ -262,10 +262,10 @@ $("#repForm").addEventListener("submit", async e => {
   const r = report(), btn = $("#repSend");
   if (btn.dataset.gh){ window.open(githubUrl(r), "_blank", "noopener"); close(rep); toast("Thanks! Press Submit on GitHub to send it"); return; }
   /* one report a minute from this browser */
-  const last = +store.get("featherapp.lastreport") || 0;
+  const last = +store.get("sword.lastreport") || 0;
   if (Date.now() - last < 60000){ toast("You just sent a report. Wait a minute before sending another"); return; }
   btn.disabled = true; btn.textContent = "Sending...";
-  try { await sendReport(r); store.set("featherapp.lastreport", Date.now()); close(rep); toast("Thanks! Your report was sent"); }
+  try { await sendReport(r); store.set("sword.lastreport", Date.now()); close(rep); toast("Thanks! Your report was sent"); }
   catch (err) { console.warn("[report]", err); failed(true); }
   finally { btn.disabled = false; if (!btn.dataset.gh) btn.textContent = "Send report"; }
 });

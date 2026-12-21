@@ -3,7 +3,7 @@
 {
 /* css/extras.css (favorites, search, What's new, Report a problem) loads with launcher.css through @import */
 /* a brand-new visitor (nothing saved yet), checked before any page saves something; js/extras.js uses it for What's new */
-try { window.L_fresh = !Object.keys(localStorage).some(k => k.startsWith("eag.") || k.startsWith("featherapp.")); } catch (e) { window.L_fresh = false; }
+try { window.L_fresh = !Object.keys(localStorage).some(k => k.startsWith("eag.") || k.startsWith("sword.")); } catch (e) { window.L_fresh = false; }
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
@@ -366,15 +366,15 @@ addEventListener("pageshow", () => { document.body.classList.remove("leaving"); 
 if (!isLite()) (window.requestIdleCallback || setTimeout)(() => list.forEach(v => { if (v.image) new Image().src = v.image; }));
 
 /* ---------- Performance mode ----------
-   "featherapp.perf" (this device only, not synced): auto (default), on or off. The snippet at the top of every page
+   "sword.perf" (this device only, not synced): auto (default), on or off. The snippet at the top of every page
    adds html.lite before anything draws: always when on; when auto, on devices with 4 GB of memory or less, 2 CPU cores
-   or less, Data Saver on, or when this check found the launcher running slowly here before ("featherapp.slow"). */
+   or less, Data Saver on, or when this check found the launcher running slowly here before ("sword.slow"). */
 function isLite(){ return document.documentElement.classList.contains("lite"); }
-function perfPref(){ const p = store.get("featherapp.perf"); return p === "on" || p === "off" ? p : "auto"; }
+function perfPref(){ const p = store.get("sword.perf"); return p === "on" || p === "off" ? p : "auto"; }
 function applyPerf(){
   const p = perfPref(), n = navigator;
   const low = !!(n.deviceMemory && n.deviceMemory <= 4 || n.hardwareConcurrency && n.hardwareConcurrency <= 2 || n.connection && n.connection.saveData);
-  document.documentElement.classList.toggle("lite", p === "on" || p === "auto" && (low || store.get("featherapp.slow") === "1"));
+  document.documentElement.classList.toggle("lite", p === "on" || p === "auto" && (low || store.get("sword.slow") === "1"));
 }
 /* auto: a couple of seconds after the page settles, time the frames. If the launcher is drawing under ~30 frames
    a second on two page loads in a row, turn Performance mode on for this device (not on game pages, where the game is what's busy) */
@@ -388,9 +388,9 @@ if (perfPref() === "auto" && !isLite() && !/^(play|launch)$/.test(document.body.
     else if (!hidden && gaps.length >= 60){
       gaps.sort((a, b) => a - b);
       /* two slow checks in a row (on different page loads) before switching, so one busy moment doesn't count */
-      const slow = gaps[gaps.length >> 1] > 33, n = slow ? (+store.get("featherapp.slowcount") || 0) + 1 : 0;
-      store.set("featherapp.slowcount", n);
-      if (n >= 2){ store.set("featherapp.slow", "1"); applyPerf(); toast("Performance mode is on to keep things smooth. Change it in Settings."); }
+      const slow = gaps[gaps.length >> 1] > 33, n = slow ? (+store.get("sword.slowcount") || 0) + 1 : 0;
+      store.set("sword.slowcount", n);
+      if (n >= 2){ store.set("sword.slow", "1"); applyPerf(); toast("Performance mode is on to keep things smooth. Change it in Settings."); }
     }
   };
   requestAnimationFrame(tick);
@@ -414,13 +414,13 @@ renderUser(); setBg(state.home.scene); setStatus(state.home, build(state.home));
 document.documentElement.classList.remove("boot");
 $("#railOut").addEventListener("click", () => window.EAG_ACCOUNT && window.EAG_ACCOUNT.signOut());
 /* Google sign-in + settings sync (does nothing until js/account-config.js is filled in) */
-{ const sc = document.createElement("script"); sc.type = "module"; sc.src = "js/account.js?v=16"; document.head.appendChild(sc); }
+{ const sc = document.createElement("script"); sc.type = "module"; sc.src = "js/account.js?v=17"; document.head.appendChild(sc); }
 /* the app: saves the launcher and the games you play so they work offline (sw.js), and the "Install app" button */
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) navigator.serviceWorker.register("sw.js").catch(e => console.warn("[app]", e));
 let installPrompt = null;
-/* "featherapp.installed" (not "eag.", so it isn't synced to other devices) remembers an install from this browser.
+/* "sword.installed" (not "eag.", so it isn't synced to other devices) remembers an install from this browser.
    A browser that offers the install prompt again means the app isn't installed (any more). */
-const INST = "featherapp.installed";
+const INST = "sword.installed";
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installPrompt = e; try { localStorage.removeItem(INST); } catch (err) {} });
 addEventListener("appinstalled", () => { store.set(INST, "1"); installPrompt = null; const b = $("#instApp"); if (b) b.hidden = true; toast("Installed. Open SwordLauncher from your apps"); });
 if ($("#instApp")) $("#instApp").addEventListener("click", async () => {
@@ -467,13 +467,13 @@ if (IOS && !APP) addEventListener("load", () => setTimeout(() => {
   img.src = "images/logo.png";
 }, 800));
 /* search (Ctrl K), What's new and Report a problem: js/extras.js */
-{ const sc = document.createElement("script"); sc.src = "js/extras.js?v=10"; document.head.appendChild(sc); }
+{ const sc = document.createElement("script"); sc.src = "js/extras.js?v=11"; document.head.appendChild(sc); }
 /* play counter (js/plays.js) */
 if (!window.L_countPlay) { const sc = document.createElement("script"); sc.src = "js/plays.js?v=4"; document.head.appendChild(sc); }
 /* friends and online status (js/friends.js) */
 { const sc = document.createElement("script"); sc.src = "js/friends.js?v=2"; document.head.appendChild(sc); }
 /* skins (js/skins.js): keeps the skin picked on the Skins page in every client's profile */
-if (!window.FSkins) { const sc = document.createElement("script"); sc.src = "js/skins.js?v=3"; document.head.appendChild(sc); }
+if (!window.FSkins) { const sc = document.createElement("script"); sc.src = "js/skins.js?v=4"; document.head.appendChild(sc); }
 /* game settings (js/gamesettings.js): one set of mouse, video, sound and keybind settings in every client */
-if (!window.FGame) { const sc = document.createElement("script"); sc.src = "js/gamesettings.js?v=2"; document.head.appendChild(sc); }
+if (!window.FGame) { const sc = document.createElement("script"); sc.src = "js/gamesettings.js?v=3"; document.head.appendChild(sc); }
 }

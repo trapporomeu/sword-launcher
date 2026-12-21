@@ -16,7 +16,7 @@
    localStorage and IndexedDB belong to one site: clients that open on other sites keep their own settings. */
 (function () {
   if (window.FGame) return;
-  const KEY = "eag.gamesettings", SEEN = "featherapp.gsSeen";
+  const KEY = "eag.gamesettings", SEEN = "sword.gsSeen";
 
   /* ---------- keys: LWJGL 2 codes (1.12.2 and older) <-> 1.13+ names ---------- */
   const LW = {1: "escape", 2: "1", 3: "2", 4: "3", 5: "4", 6: "5", 7: "6", 8: "7", 9: "8", 10: "9", 11: "0", 12: "minus", 13: "equal", 14: "backspace", 15: "tab",

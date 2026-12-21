@@ -147,7 +147,7 @@
 
   /* the launcher's own copy: {png: data URL of the 64x64 skin, slim, name, at}.
      "eag." so a signed-in player's skin follows them to other devices (js/account.js). */
-  const KEY = "eag.skin", APPLIED = "featherapp.skinApplied";
+  const KEY = "eag.skin", APPLIED = "sword.skinApplied";
   const saved = () => { try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { return null; } };
   async function fromSrc(src) { return to64(await loadImg(src)); }
   /* (re)writes the saved skin into every profile */
