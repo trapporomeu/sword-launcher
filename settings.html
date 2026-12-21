@@ -111,7 +111,7 @@
   </div>
 </div>
 <script src="js/clients.js"></script>
-<script src="js/launcher.js?v=47"></script>
+<script src="js/launcher.js?v=48"></script>
 <script src="js/dropdown.js?v=1"></script>
 <script>
 {
@@ -334,7 +334,7 @@ renderPfp();
   }, true);
   $("#gsKeys").addEventListener("contextmenu", e => { if (e.target.closest("[data-key]")) e.preventDefault(); });
   $("#gsReset").addEventListener("click", () => { G().reset().then(r => { draw(); note(r); toast("Game settings reset"); }); });
-  const go = () => { draw(); G().ready.then(r => { draw(); note(r); }); document.addEventListener("feather-gamesettings", draw); };
+  const go = () => { draw(); G().ready.then(r => { draw(); note(r); }); document.addEventListener("sword-gamesettings", draw); };
   if (window.FGame) go(); else { const sc = document.querySelector('script[src^="js/gamesettings.js"]'); (sc || document.head).addEventListener("load", go, {once: true}); if (!sc) { const s2 = document.createElement("script"); s2.src = "js/gamesettings.js?v=1"; s2.onload = go; document.head.appendChild(s2); } }
 }
 /* your SwordLauncher account (js/account.js) */

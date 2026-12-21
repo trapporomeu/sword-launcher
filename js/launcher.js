@@ -475,5 +475,5 @@ if (!window.L_countPlay) { const sc = document.createElement("script"); sc.src =
 /* skins (js/skins.js): keeps the skin picked on the Skins page in every client's profile */
 if (!window.FSkins) { const sc = document.createElement("script"); sc.src = "js/skins.js?v=3"; document.head.appendChild(sc); }
 /* game settings (js/gamesettings.js): one set of mouse, video, sound and keybind settings in every client */
-if (!window.FGame) { const sc = document.createElement("script"); sc.src = "js/gamesettings.js?v=1"; document.head.appendChild(sc); }
+if (!window.FGame) { const sc = document.createElement("script"); sc.src = "js/gamesettings.js?v=2"; document.head.appendChild(sc); }
 }

@@ -1,7 +1,7 @@
 /* ============================================================
    VERSION LIST, made by scripts/gerar-versoes.mjs. Don't edit by hand.
-   FeatherLauncher's list (scripts/fonte/feather-clients.js) with its games hosted here in clients/,
-   plus our own games (games/, "npm run lista"). Fields are FeatherLauncher's (see that file);
+   The base version list (scripts/fonte/) with its games hosted here in clients/,
+   plus our own games (games/, "npm run lista"). Fields follow the base list (see that folder);
    our builds also have gid (our game id: cloud backups and play stats) and nuvem (which browser databases hold the worlds).
    ============================================================ */
 window.GROUPS = [{"id":"vanilla","title":"Vanilla clients","blurb":"Every vanilla client from eaglercraft.com."},{"id":"modded","title":"Modded clients","blurb":"PvP and modded Eaglercraft clients made by the community."}];

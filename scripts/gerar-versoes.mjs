@@ -1,8 +1,8 @@
 // Generates js/clients.js (the launcher's version list) and js/client-sizes.js.
-// The base is FeatherLauncher's own list (scripts/fonte/feather-clients.js, unchanged), with its game files
-// hosted here in clients/ (scripts/fonte/feather-arquivos.json says where each one went). Our own games
+// The base is the version list in scripts/fonte/ (unchanged), with its game files
+// hosted here in clients/ (scripts/fonte/ says where each one went). Our own games
 // (games/jogos.js and games/lista.js, made by "npm run lista") are added on top:
-//   - a game of a version Feather already has joins that version's card as another build;
+//   - a game of a version the base list already has joins that version's card as another build;
 //   - any other game gets a card of its own.
 // Links have no ".html" (vercel.json has cleanUrls), and a game in its own folder is linked as the folder ("clients/x/").
 // Run after adding or removing a game:  npm run versoes   ("npm run lista" runs it too)
@@ -11,7 +11,7 @@ import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 const rodar = (arquivo) => { const window = {}; new Function("window", readFileSync(arquivo, "utf8"))(window); return window; };
 const F = rodar("scripts/fonte/feather-clients.js");
 const FS = rodar("scripts/fonte/feather-client-sizes.js");
-const ARQ = JSON.parse(readFileSync("scripts/fonte/feather-arquivos.json", "utf8"));   // Feather link -> our copy
+const ARQ = JSON.parse(readFileSync("scripts/fonte/feather-arquivos.json", "utf8"));   // original link -> our copy
 const jogos = [...(rodar("games/jogos.js").BLOCARIO_JOGOS || []), ...(rodar("games/lista.js").BLOCARIO_JOGOS || [])];
 
 /* "clients/x/index.html" -> "clients/x/", "games/lista/a b.html" -> "games/lista/a%20b" */
@@ -19,8 +19,8 @@ const limpo = (p) => encodeURI((p = decodeURI(p)).endsWith("/index.html") ? p.sl
 /* the file a link opens, for its size */
 const arquivo = (link) => { const p = decodeURI(link); return p.endsWith("/") ? p + "index.html" : p + ".html"; };
 
-/* ---------- Feather's versions, with their files here ---------- */
-const novoLink = {};   // Feather's link -> ours (for CLIENT_FILES / CLIENT_JOIN)
+/* ---------- the base list's versions, with their files here ---------- */
+const novoLink = {};   // original link -> ours (for CLIENT_FILES / CLIENT_JOIN)
 const versoes = F.VERSIONS.map((v) => ({ ...v, builds: (v.builds || []).map((b) => {
   if (!b.local || !ARQ[b.local]) return { ...b };
   const local = limpo(ARQ[b.local]);
@@ -28,7 +28,7 @@ const versoes = F.VERSIONS.map((v) => ({ ...v, builds: (v.builds || []).map((b) 
   return { ...b, local };
 }) }));
 const porId = new Map(versoes.map((v) => [v.id, v]));
-/* WASM or JS, for a build that has no label (Feather leaves it out when a card has one build) */
+/* WASM or JS, for a build that has no label (the base list leaves it out when a card has one build) */
 const tecDe = (texto, id) => /wasm/i.test(texto) || /^26[.-]/.test(id || "") ? "WASM" : "JS";
 /* "c0.0.12a_03" and "0.0.12a_3" are the same version: compare the numbers, without leading zeros */
 const chaveVer = (s) => (String(s).match(/\d+/g) || []).map(Number).filter((n, i, a) => n || a.slice(0, i + 1).some(Boolean)).join(".");
@@ -59,7 +59,7 @@ const DESC = {
 const EDICAO = { "Cliente": "modded", "Wispcraft": "wispcraft", "Especial": "special" };
 const CAPAS = { "1.17": "1-16-5", "1.11.2": "1-12-2", "1.7": "1-8-8" };
 
-/* which Feather card one of our games joins, and its "ver" there (for cards that hold several game versions) */
+/* which base-list card one of our games joins, and its "ver" there (for cards that hold several game versions) */
 function alvo(titulo) {
   let m;
   const direto = { "Indev": ["indev", "Original"], "Alpha 1.2.6": ["a1.2.6"], "Beta 1.7.3": ["b1.7.3"], "Beta 1.3": ["b1.3"],
@@ -103,10 +103,10 @@ for (const [nome, lista] of grupos) {
   const titulo = nome.replace(/^Eaglercraft (?=\S)/, "") || nome;
   const a = alvo(titulo), v = a && porId.get(a[0]);
   if (v) {
-    // joins Feather's card; WASM-GC counts as WASM for the launcher's WASM/JS choice
+    // joins the base list's card; WASM-GC counts as WASM for the launcher's WASM/JS choice
     let ver = a[1] !== undefined ? a[1] : (v.builds.some((b) => b.ver) ? v.builds[0].ver : undefined);
     if (ver !== undefined) { const igual = v.builds.find((b) => b.ver && chaveVer(b.ver) === chaveVer(ver)); if (igual) ver = igual.ver; }
-    // Feather's builds with no label get one first, so ours can be told apart
+    // the base list's builds with no label get one first, so ours can be told apart
     for (const b of v.builds) if (!b.label && b.local) b.label = tecDe(b.local, v.id);
     for (const g of lista) {
       const n = nossa(g);
@@ -134,15 +134,15 @@ for (const [nome, lista] of grupos) {
   }
   extras.push(card);
 }
-// our own cards go after Feather's, most played first
+// our own cards go after the base list's, most played first
 extras.sort((a, b) => b._pop - a._pop || a.name.localeCompare(b.name, "en", { numeric: true }));
 let pop = Math.max(0, ...versoes.map((v) => v.pop || 0));
 for (const c of extras) { c.pop = ++pop; delete c._pop; versoes.push(c); }
 
 const cabeca = `/* ============================================================
    VERSION LIST, made by scripts/gerar-versoes.mjs. Don't edit by hand.
-   FeatherLauncher's list (scripts/fonte/feather-clients.js) with its games hosted here in clients/,
-   plus our own games (games/, "npm run lista"). Fields are FeatherLauncher's (see that file);
+   The base version list (scripts/fonte/) with its games hosted here in clients/,
+   plus our own games (games/, "npm run lista"). Fields follow the base list (see that folder);
    our builds also have gid (our game id: cloud backups and play stats) and nuvem (which browser databases hold the worlds).
    ============================================================ */
 window.GROUPS = ${JSON.stringify(F.GROUPS)};
@@ -158,9 +158,9 @@ const tamanhos = {};
 const original = Object.fromEntries(Object.entries(novoLink).map(([de, para]) => [para, de]));
 for (const v of versoes) for (const b of v.builds) {
   if (!b.local || /^https?:/.test(b.local)) continue;
-  // Feather's own number when it has one (for games split into several files it is the whole download)
-  const doFeather = (FS.CLIENT_SIZES || {})[original[b.local]];
-  try { tamanhos[b.local] = doFeather || statSync(arquivo(b.local)).size; } catch (e) { console.warn("missing file:", b.local); }
+  // the base list's own number when it has one (for games split into several files it is the whole download)
+  const doOriginal = (FS.CLIENT_SIZES || {})[original[b.local]];
+  try { tamanhos[b.local] = doOriginal || statSync(arquivo(b.local)).size; } catch (e) { console.warn("missing file:", b.local); }
 }
 const troca = (obj) => Object.fromEntries(Object.entries(obj || {}).map(([k, x]) => [novoLink[k] || k, x]));
 const join = Array.isArray(FS.CLIENT_JOIN) ? FS.CLIENT_JOIN.map((k) => novoLink[k] || k) : troca(FS.CLIENT_JOIN);
@@ -170,7 +170,7 @@ writeFileSync("js/client-sizes.js", "/* Made by scripts/gerar-versoes.mjs: sizes
   "window.CLIENT_JOIN = " + JSON.stringify(join, null, 1) + ";\n");
 
 const builds = versoes.reduce((n, v) => n + v.builds.length, 0);
-console.log(`${versoes.length} versions, ${builds} builds (${juntados} of ours joined Feather's cards, ${proprios} on cards of their own)`);
+console.log(`${versoes.length} versions, ${builds} builds (${juntados} of ours joined base-list cards, ${proprios} on cards of their own)`);
 const porEd = {};
 for (const v of versoes) porEd[v.edition || "java"] = (porEd[v.edition || "java"] || 0) + 1;
 console.log(porEd, "on Installations only:", versoes.filter((v) => v.catalog).length);

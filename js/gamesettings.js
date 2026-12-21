@@ -326,7 +326,7 @@
       seen[p.id] = read(p.p.map);
     }
     localStorage.setItem(SEEN, JSON.stringify(seen));
-    if (changed || wrote) document.dispatchEvent(new CustomEvent("feather-gamesettings", {detail: {vals: get()}}));
+    if (changed || wrote) document.dispatchEvent(new CustomEvent("sword-gamesettings", {detail: {vals: get()}}));
     return {places: places.length, wrote, ids: places.map(p => p.id)};
   }
   /* the Settings page: change shared settings, then write them into every client */
